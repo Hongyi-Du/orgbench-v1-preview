@@ -1,0 +1,20 @@
+[
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenCauchyPowersCancellation.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenCauchyPowersCancellation.lean",
+"sha256": "8232c086220d3424eddafc47b15052f98a8e9fbe94e149c0e294a0e55e81d6c5",
+"size": 13111
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenCausalEnergyUniform.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenCausalEnergyUniform.lean",
+"sha256": "42a89128fe4863e01792b14257b34d4aebbdbfcae54c75d799c670d8f2dc7398",
+"size": 23673
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenCausalExponentialTransform.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenCausalExponentialTransform.lean",
+"sha256": "501272adf6cae759d97e25cae0c11d44cb953b81ccffe969f6ae1d463b16d518",
+"size": 11036
+}
+]

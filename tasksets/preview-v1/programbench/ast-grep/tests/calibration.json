@@ -1,0 +1,14 @@
+{
+ "task": "ast-grep",
+ "runs": 1,
+ "tests": 877,
+ "left_out": 2,
+ "share_passed": 0.9977,
+ "fits": true,
+ "not_passed": {
+  "5946c18eda4c": [
+   "eval.tests.test_verify_reporter.test_missing_case_reports_expected_match_not_found",
+   "eval.tests.test_verify_reporter.test_multiple_rules_with_mixed_status_summary"
+  ]
+ }
+}

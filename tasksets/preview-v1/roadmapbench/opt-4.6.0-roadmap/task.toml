@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "opt-4.6.0-roadmap"
+description = "Accelerate GP sampler with batched optimization, modernize GP regressor internals, update trial state representation, and improve storage backends"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-opt-4.6.0-roadmap@sha256:6fea6ebaef802f366d956f7d8f759b2a52daf54444276389fd7edc145e40427a"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/fzf"
+description = "Rebuild junegunn/fzf from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "junegunn__fzf.b56d614"
+repo = "junegunn/fzf"
+commit = "b56d614ba2f901c64eed454f181badec0b1cedff"
+language = "go"
+difficulty = "medium"
+tests = 1856
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/junegunn_1776_fzf.b56d614@sha256:75134f4d0080e22a733b1a6982fb50ffcc4c905e1e5b58d279b2282ec9addefe"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/junegunn_1776_fzf.b56d614@sha256:75134f4d0080e22a733b1a6982fb50ffcc4c905e1e5b58d279b2282ec9addefe"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 7
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "b61f1dec0b32d244ff78f9018087459f01a17cccf6cbe7b24789e6158a7202d2"

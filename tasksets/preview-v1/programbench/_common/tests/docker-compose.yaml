@@ -1,0 +1,8 @@
+services:
+  main:
+    pull_policy: missing
+    volumes:
+      - type: bind
+        source: .
+        target: /tests
+        read_only: true

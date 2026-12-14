@@ -1,0 +1,116 @@
+[
+{
+"path": "environment/Dockerfile",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/environment/Dockerfile",
+"sha256": "8f6d5f35c6e8847825a3df271f99d05e7a8d0d8832bb271d4092d71d273f6eeb",
+"size": 7021
+},
+{
+"path": "environment/docker-compose.yaml",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/environment/docker-compose.yaml",
+"sha256": "dfd79201e6da19fa738a8f5d7e7c829a3ff573d7637ebfb6044422219a7ccb0a",
+"size": 43
+},
+{
+"path": "environment/lolbench-submit",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/environment/lolbench-submit",
+"sha256": "b4e0347333024f4d4ab0b277e828d6ad414841f6ffb2bc8e0dfa3c858351176d",
+"size": 712
+},
+{
+"path": "environment/metadata.json",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/environment/metadata.json",
+"sha256": "c435dfc0e71552a7f1829dd3b6ed3694bc693ac5ad65fc387a789b5c65aab8cd",
+"size": 829
+},
+{
+"path": "environment/source_audit.json",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/environment/source_audit.json",
+"sha256": "aaf279239f79535984367d63f262f3cefafd1227536ad16e9a8c685e62a3d6e1",
+"size": 536
+},
+{
+"path": "solution/solution.patch",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/solution/solution.patch",
+"sha256": "c6a1bca3a3434f8e99cd7ecf1e48e9adb309854cc9a045414c5f9d1d48855428",
+"size": 174115
+},
+{
+"path": "solution/solve.sh",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/solution/solve.sh",
+"sha256": "65a4339a006173a2fc59b827b74a5277d063feb10a2c0f62ff74913243ac6256",
+"size": 153
+},
+{
+"path": "tests/docker-compose.yaml",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/docker-compose.yaml",
+"sha256": "e6885ca38cc4526581492d62d11d7416a3962fe9035d36a0b4dd4fec077a80bc",
+"size": 344
+},
+{
+"path": "tests/private/eval_tests.patch",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/eval_tests.patch",
+"sha256": "769632149440dda6f11c781b69b178c01228ad8f40bfd7532f1f636c4c731467",
+"size": 102454
+},
+{
+"path": "tests/private/eval_tests_aug.patch",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/eval_tests_aug.patch",
+"sha256": "b11faa93efecb446a9ce757b17338b9607396db3a15805718c2467498703c5bc",
+"size": 19423
+},
+{
+"path": "tests/private/f2p.txt",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/f2p.txt",
+"sha256": "bf3472a4cd2236a8ff1f04ac11556f374ded56fe51ce9f8dccb7f14d66592cb9",
+"size": 8435
+},
+{
+"path": "tests/private/f2p_aug.txt",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/f2p_aug.txt",
+"sha256": "dc895db03b06a939238fe9532a49b78f9a2e2a73b2fe578998bfa093b8e315c8",
+"size": 1769
+},
+{
+"path": "tests/private/omitted.patch",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/omitted.patch",
+"sha256": "758580ccd0afcd78e359ebb361cdcf1278b872b7795be8db055e75ade5a3ab1e",
+"size": 22797
+},
+{
+"path": "tests/private/p2p.txt",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/p2p.txt",
+"sha256": "3f6c821d8e09c08c143b5f58c340f2efcb44089ddbac353fc281382cb97aa3b1",
+"size": 9681
+},
+{
+"path": "tests/private/p2p_aug.txt",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/p2p_aug.txt",
+"sha256": "fdbca5f3b18a9ae2548ea1c5a32f1d02fb59dc17e392d52229ca6a539f9ba192",
+"size": 551
+},
+{
+"path": "tests/private/run_tests.sh",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/run_tests.sh",
+"sha256": "4c7f9f07bbf86b201dbec357e950d2e11ef61fb6e3ea6c361a093e703b391551",
+"size": 17928
+},
+{
+"path": "tests/private/spec.json",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/private/spec.json",
+"sha256": "707a3fed23ff56c0a7d8c11e7c2496a6438db474b635fb34b27d67954a3b1713",
+"size": 199464
+},
+{
+"path": "tests/report_to_reward.py",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/report_to_reward.py",
+"sha256": "10a71f316781b13794a358f842f51ea98e4b473eac7b6ad13e762ea14035857b",
+"size": 2967
+},
+{
+"path": "tests/test.sh",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/cpython_17/tests/test.sh",
+"sha256": "521986f11a29151c4812e04b1c5fd0be914c5a58ad8730b8120448da19220bbb",
+"size": 1282
+}
+]

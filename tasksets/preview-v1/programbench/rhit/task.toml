@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/rhit"
+description = "Rebuild Canop/rhit from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "canop__rhit.ae90bcb"
+repo = "Canop/rhit"
+commit = "ae90bcb7bac7a3558dfad90b3e97d8a1955f18dd"
+language = "rs"
+difficulty = "medium"
+tests = 817
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/canop_1776_rhit.ae90bcb@sha256:ecc2a002228ab6a47a18db18ef4a99498d8a7dbe977bd45cc501069869bdd164"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/canop_1776_rhit.ae90bcb@sha256:ecc2a002228ab6a47a18db18ef4a99498d8a7dbe977bd45cc501069869bdd164"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 7
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "31033da443f1d81cdf5b1df49c8c226d9929a3dcbbbaaf044ff9d104051f9ac1"

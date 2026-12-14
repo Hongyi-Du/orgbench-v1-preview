@@ -1,0 +1,20 @@
+[
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenTensorCornerCancellation.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenTensorCornerCancellation.lean",
+"sha256": "6de3c82b7b965c8830718a2e1ecfb6e050233d327780008672fc175173b58bcf",
+"size": 8553
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenTensorFullCornerOverlap.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenTensorFullCornerOverlap.lean",
+"sha256": "d9ebb5d5e503b4d8ef0375579459545e50757f7cfe9c9623b703355a313315e4",
+"size": 9041
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenTensorSevenCornerCost.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenTensorSevenCornerCost.lean",
+"sha256": "f09b15f31f7277d757e2581b195a2873e3e59c1249516407b358857dd6e6b579",
+"size": 14276
+}
+]

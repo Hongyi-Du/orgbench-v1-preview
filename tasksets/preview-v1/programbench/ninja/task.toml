@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/ninja"
+description = "Rebuild ninja-build/ninja from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "ninja-build__ninja.cc60300"
+repo = "ninja-build/ninja"
+commit = "cc60300ab94dae9bb28fece3c9b7c397235b17de"
+language = "cpp"
+difficulty = "medium"
+tests = 1438
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/ninja-build_1776_ninja.cc60300@sha256:6c8c26ed999202f052f4aa949d4d2d2968d6b0f65f2f8a88f4bc8ca075a953c8"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/ninja-build_1776_ninja.cc60300@sha256:6c8c26ed999202f052f4aa949d4d2d2968d6b0f65f2f8a88f4bc8ca075a953c8"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "5d3b8af99e331a1829e0499f76050d508ff96ded96ea54a5fc522ed97085d8f9"

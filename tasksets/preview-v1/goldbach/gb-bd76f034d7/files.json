@@ -1,0 +1,20 @@
+[
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/Helfgott2013MinorArcPrimeExponentialSum.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/Helfgott2013MinorArcPrimeExponentialSum.lean",
+"sha256": "5edf5f26ef30b6e39fef60f6bc0e61371ae8e6a3a31930f77d1039e5578b4b62",
+"size": 10429
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/Ms03RoughVaughanIdentityAndShiftDivisorTail.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/Ms03RoughVaughanIdentityAndShiftDivisorTail.lean",
+"sha256": "042a835fcc8aaf9c5a06b7a4918788d74c989558bef72ec0172fd6e8dac6410b",
+"size": 17884
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/Vaughan1977IdentityVonMangoldtDecomposition.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/Vaughan1977IdentityVonMangoldtDecomposition.lean",
+"sha256": "878aca73ee170e49e3d8724e547f5c9997f1ef0dff7bcfe008b596979f20971b",
+"size": 3550
+}
+]

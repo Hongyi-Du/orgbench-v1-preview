@@ -1,0 +1,76 @@
+schema_version = "1.3"
+
+[task]
+name = "lolbench/vitess_1"
+description = "Implement Vitess."
+authors = [{ name = "LoLBench maintainers" }]
+keywords = ["lolbench", "coding-agent", "vitess", "go"]
+
+[metadata]
+instance_id = "vitess_1"
+source_instance_id = "Vitess_PR-11456_viper-config-framework"
+source_slug = "Vitess_PR-11456_viper-config-framework"
+docker_slug = "Vitess_PR-11456_viper-config-framework"
+dockerhub_image = "smartdub26/lolbench-linux:vitess_1-1.0.0"
+project = "vitess"
+repo = "vitessio/vitess"
+requirement_doc = "https://github.com/vitessio/vitess/pull/11456"
+pr_link = "https://github.com/vitessio/vitess/pull/11456"
+base_commit = "0c704233069d6aa2a7ebc989235a08713ba0b4e6"
+merge_commit = "0da240ee0658566169113f9989590cca18e92316"
+test_level = "system"
+source_history_policy = "ancestors-only"
+lolbench_test_modes = ["orig", "aug", "union"]
+default_lolbench_suite = "union"
+canonical_lolbench_suite = "union"
+augmentation_available = true
+verifier_network_policy = "public"
+verifier_network_reason = "The Harbor verifier runs in a separate container and may use network access; migrated LoLBench verifier assets are mounted only in the verifier phase."
+
+[environment]
+workdir = "/workspace/vitess"
+build_timeout_sec = 3600.0
+docker_image = "smartdub26/lolbench-linux@sha256:0115b724c33cb35acf0fe64c3a13d6d46a86853ff7562c569952bcd481a755a8"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 7200.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+LOLBENCH_SUITE = "union"
+
+[verifier.environment]
+docker_image = "smartdub26/lolbench-linux@sha256:0115b724c33cb35acf0fe64c3a13d6d46a86853ff7562c569952bcd481a755a8"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "cd /workspace/vitess && { [ -s /logs/artifacts/solution.patch ] || lolbench-submit; }"
+timeout_sec = 900.0
+user = "agent"
+
+[metadata.orgbench_port]
+source = "huggingface.co/datasets/lolbench26/LoLBench"
+revision = "058ab63ebdd62f9e6b5f012f244e6a25abf181c5"
+repository = "/workspace/vitess"
+forbidden_commits = ["0da240ee0658566169113f9989590cca18e92316"]
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "8fb864f479f5a282c651aa5a5a920e97b03605fbf8efc5f508393a2d031f39cc"

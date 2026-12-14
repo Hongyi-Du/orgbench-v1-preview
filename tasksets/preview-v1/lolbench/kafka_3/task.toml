@@ -1,0 +1,76 @@
+schema_version = "1.3"
+
+[task]
+name = "lolbench/kafka_3"
+description = "Implement Apache Kafka - KIP-820: Extend KStream process with new Processor API."
+authors = [{ name = "LoLBench maintainers" }]
+keywords = ["lolbench", "coding-agent", "apache", "kafka", "java"]
+
+[metadata]
+instance_id = "kafka_3"
+source_instance_id = "Apache-Kafka_KIP-820-Extend-KStream-process-with-new-Processor-API_PR-11993"
+source_slug = "Apache-Kafka_KIP-820-Extend-KStream-process-with-new-Processor-API_PR-11993"
+docker_slug = "Apache-Kafka_KIP-820-Extend-KStream-process-with-new-Processor-API_PR-11993"
+dockerhub_image = "smartdub26/lolbench-linux:kafka_3-1.0.0"
+project = "kafka"
+repo = "apache/kafka"
+requirement_doc = "https://cwiki.apache.org/confluence/display/KAFKA/KIP-820"
+pr_link = "https://github.com/apache/kafka/pull/11993"
+base_commit = "9ec232fde850fc410d4adb07e1f259cab21336ad"
+merge_commit = "fa0324485b1e76388bb15ea98170cfb9202aab1f"
+test_level = "system"
+source_history_policy = "ancestors-only"
+lolbench_test_modes = ["orig", "aug", "union"]
+default_lolbench_suite = "union"
+canonical_lolbench_suite = "union"
+augmentation_available = true
+verifier_network_policy = "public"
+verifier_network_reason = "The Harbor verifier runs in a separate container and may use network access; migrated LoLBench verifier assets are mounted only in the verifier phase."
+
+[environment]
+workdir = "/workspace/kafka"
+build_timeout_sec = 3600.0
+docker_image = "smartdub26/lolbench-linux@sha256:8f52f0c14975c99d824949865c64afdbe8d9fd64e925e42cbcf606f731226c5c"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 5400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "public"
+
+[verifier.env]
+LOLBENCH_SUITE = "union"
+
+[verifier.environment]
+docker_image = "smartdub26/lolbench-linux@sha256:8f52f0c14975c99d824949865c64afdbe8d9fd64e925e42cbcf606f731226c5c"
+network_mode = "public"
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "cd /workspace/kafka && { [ -s /logs/artifacts/solution.patch ] || lolbench-submit; }"
+timeout_sec = 900.0
+user = "agent"
+
+[metadata.orgbench_port]
+source = "huggingface.co/datasets/lolbench26/LoLBench"
+revision = "058ab63ebdd62f9e6b5f012f244e6a25abf181c5"
+repository = "/workspace/kafka"
+forbidden_commits = ["0e0319421cf1954ec83aac00381d151f6ad33a49", "fa0324485b1e76388bb15ea98170cfb9202aab1f"]
+
+[metadata.orgbench_parts]
+parts = 4
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "8295edd63f36cf8b8d29bfbcdf64e0820f8c587a30fb57732cf4bfb89c066044"

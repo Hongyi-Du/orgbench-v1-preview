@@ -1,0 +1,39 @@
+{
+ "task": "dua-cli",
+ "runs": 1,
+ "tests": 709,
+ "left_out": 27,
+ "share_passed": 0.9619,
+ "fits": true,
+ "not_passed": {
+  "f4db9bade42b": [
+   "tests.test_aggregate.test_aggregate_directory_with_subdirectories_only",
+   "tests.test_aggregate.test_aggregate_empty_directory_shows_zero_bytes",
+   "tests.test_aggregate.test_aggregate_multiple_paths_default_sorted",
+   "tests.test_aggregate.test_aggregate_single_directory_sorted_by_size",
+   "tests.test_aggregate_advanced.test_deep_directory_hierarchy",
+   "tests.test_aggregate_advanced.test_ignore_dirs_flag_skips_traversed_directories",
+   "tests.test_aggregate_advanced.test_ignore_dirs_multiple_directories",
+   "tests.test_aggregate_advanced.test_multiple_roots_all_valid",
+   "tests.test_aggregate_advanced.test_symlink_handling",
+   "tests.test_edge_cases.test_empty_directory_no_entries",
+   "tests.test_harvest.test_aggregate_no_sort",
+   "tests.test_harvest.test_aggregate_subcommand_no_sorting",
+   "tests.test_harvest.test_format_variants[binary]",
+   "tests.test_harvest.test_format_variants[bytes]",
+   "tests.test_harvest.test_format_variants[mb]",
+   "tests.test_harvest.test_format_variants[metric]",
+   "tests.test_harvest.test_format_variants[mib]",
+   "tests.test_harvest.test_multiple_paths_aggregate",
+   "tests.test_harvest.test_multiple_paths_broken_link",
+   "tests.test_harvest.test_multiple_paths_no_sort",
+   "tests.test_harvest.test_multiple_paths_no_subcommand",
+   "tests.test_harvest.test_multiple_paths_no_total",
+   "tests.test_harvest.test_multiple_paths_some_not_existing",
+   "tests.test_harvest.test_multiple_paths_statistics",
+   "tests.test_harvest.test_no_arguments",
+   "tests.test_interactive.test_interactive_basic_launch",
+   "tests.test_interactive.test_multiple_directories_launch"
+  ]
+ }
+}

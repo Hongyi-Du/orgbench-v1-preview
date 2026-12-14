@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/git-trim"
+description = "Rebuild foriequal0/git-trim from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "foriequal0__git-trim.07c2f50"
+repo = "foriequal0/git-trim"
+commit = "07c2f508308a4a59dfb333969518d02f8e328983"
+language = "rs"
+difficulty = "medium"
+tests = 496
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/foriequal0_1776_git-trim.07c2f50@sha256:c10a8d80274c949e2b5bd982de94bdcd25fe26c7cfb2dc9d77dde1c60e73b251"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/foriequal0_1776_git-trim.07c2f50@sha256:c10a8d80274c949e2b5bd982de94bdcd25fe26c7cfb2dc9d77dde1c60e73b251"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "0b8cdd676a9958d2129699be7fe1a115d0988ba91270b67c5f58606c0b1a7389"

@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "pyg-2.7.0-roadmap"
+description = "Implement link prediction metrics suite, hash tensor, new graph transformer models, and graph analysis utilities"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-pyg-2.7.0-roadmap@sha256:e089e9ac0cfa5c3f3c18e748ffcc3254bb20c5116b0e91bb9f5e15541849b666"
+build_timeout_sec = 1800
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

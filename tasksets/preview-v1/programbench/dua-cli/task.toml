@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/dua-cli"
+description = "Rebuild Byron/dua-cli from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "byron__dua-cli.8570c15"
+repo = "Byron/dua-cli"
+commit = "8570c1543e3cd0983725f6e1938bf3e73442678a"
+language = "rs"
+difficulty = "medium"
+tests = 682
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/byron_1776_dua-cli.8570c15@sha256:95f50c9c4931ea8d8a885cfd3b6660df72eedf98fe25cc53bf36fabf41757aee"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/byron_1776_dua-cli.8570c15@sha256:95f50c9c4931ea8d8a885cfd3b6660df72eedf98fe25cc53bf36fabf41757aee"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "261f9cc7f91d6097369be98fdad75eb487fadfe80413ccab32fa60ff2724e4f9"

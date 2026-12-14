@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/gdu"
+description = "Rebuild dundee/gdu from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "dundee__gdu.ede21d2"
+repo = "dundee/gdu"
+commit = "ede21d2933e3d620566532314d8411c14f4a3be9"
+language = "go"
+difficulty = "medium"
+tests = 1160
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/dundee_1776_gdu.ede21d2@sha256:36d15b711627fe700b817e349b3383e15ddebed31759198b526bac417655e181"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/dundee_1776_gdu.ede21d2@sha256:36d15b711627fe700b817e349b3383e15ddebed31759198b526bac417655e181"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 7
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "326409f5ce5bfa24cd04c3c3924cb4ef127bd836b76330e6438988a66f9b5e78"

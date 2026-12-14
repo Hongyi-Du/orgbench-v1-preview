@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/hwatch"
+description = "Rebuild blacknon/hwatch from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "blacknon__hwatch.edfcb62"
+repo = "blacknon/hwatch"
+commit = "edfcb629bea6487880d9b9971814d09702077665"
+language = "rs"
+difficulty = "medium"
+tests = 1016
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/blacknon_1776_hwatch.edfcb62@sha256:224b93c2368e7410cd203ca95ac2a31f9ab93e492e71edf528c7ce1fabb15f53"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/blacknon_1776_hwatch.edfcb62@sha256:224b93c2368e7410cd203ca95ac2a31f9ab93e492e71edf528c7ce1fabb15f53"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "5976de35415c2b5e414fd9e4ee9a870163374607a3391d79cf6f5d88615a4387"

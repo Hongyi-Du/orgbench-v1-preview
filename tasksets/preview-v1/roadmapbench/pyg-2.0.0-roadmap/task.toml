@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "pyg-2.0.0-roadmap"
+description = "Implement heterogeneous graph support infrastructure with new data storage, convolution operators, model conversion utilities, and profiling tools"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-pyg-2.0.0-roadmap@sha256:8e723d0bb91416d09a40c6d0c7b34eb3b1b13d39bf66cad99f393bbc06665fa4"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

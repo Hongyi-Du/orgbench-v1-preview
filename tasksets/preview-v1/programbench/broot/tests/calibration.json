@@ -1,0 +1,16 @@
+{
+ "task": "broot",
+ "runs": 1,
+ "tests": 538,
+ "left_out": 4,
+ "share_passed": 0.9926,
+ "fits": true,
+ "not_passed": {
+  "92f620e1a32a": [
+   "tests.test_display_flags_behavior.test_permissions_flag_shows_permission_column",
+   "tests.test_filesystems.test_filesystem_filter_partial_match",
+   "tests.test_panel_state.test_sort_by_size_option",
+   "tests.test_panel_state.test_toggle_permissions_option"
+  ]
+ }
+}

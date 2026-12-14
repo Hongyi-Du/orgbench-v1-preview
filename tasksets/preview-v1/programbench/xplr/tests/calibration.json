@@ -1,0 +1,13 @@
+{
+ "task": "xplr",
+ "runs": 1,
+ "tests": 419,
+ "left_out": 1,
+ "share_passed": 0.9976,
+ "fits": true,
+ "not_passed": {
+  "8229e0a9c4bd": [
+   "tests.test_file_ops_advanced.test_directory_size_is_metadata_size_not_contents"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "rat-0.27.0-roadmap"
+description = "Enhance TUI library with gauge styling, list navigation, display conversion traits, border sets, and cell helpers"
+category    = "software_engineering"
+difficulty  = "medium"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-rat-0.27.0-roadmap@sha256:f432c849452b525b19b68662537e9ee625e0850415d11f96478c4eecbc7072d8"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

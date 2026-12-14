@@ -1,0 +1,50 @@
+[
+{
+"path": "environment/Dockerfile",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/glz-7.0.2-roadmap/environment/Dockerfile",
+"sha256": "182ef977f2e51890e1a66d2b3a00c02e98f11b53c0461b20976fbfe8a90227b7",
+"size": 514
+},
+{
+"path": "instruction.md",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/glz-7.0.2-roadmap/instruction.md",
+"sha256": "a3c125ae375d5ba71d017832ef8ad8f8e4836e6da3e4ffcce06ca5425d90db09",
+"size": 14359
+},
+{
+"path": "solution/changes.patch",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/glz-7.0.2-roadmap/solution/changes.patch",
+"sha256": "7b7f5185c3c40bfd424895b60461f902fbb9dfdef386b99acfdf400b8587167e",
+"size": 207105
+},
+{
+"path": "solution/solve.sh",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/glz-7.0.2-roadmap/solution/solve.sh",
+"sha256": "407a1ef2431cd622db8e3889cdff3047b89ca44949cb0091c27cddab8b5873e9",
+"size": 54
+},
+{
+"path": "tests/test.sh",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/glz-7.0.2-roadmap/tests/test.sh",
+"sha256": "5e6dd08e462e8066ad9b31f0e6d380a7d09d237e2e558337f0d156c7eb1aaf3a",
+"size": 1350
+},
+{
+"path": "tests/test_01_yaml.cpp",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/glz-7.0.2-roadmap/tests/test_01_yaml.cpp",
+"sha256": "923953b74b3d2386a550bf0dc715b560ecbe4b2c475558d619bb0d4a847ece69",
+"size": 24442
+},
+{
+"path": "tests/test_02_expected.cpp",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/glz-7.0.2-roadmap/tests/test_02_expected.cpp",
+"sha256": "372508ec8bf870a2b0534521d4e4b7cb15935c98921e167cae877049da15a6f0",
+"size": 6341
+},
+{
+"path": "tests/test_03_enum.cpp",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/glz-7.0.2-roadmap/tests/test_03_enum.cpp",
+"sha256": "0fc2cc90dfe4a9465b46b5af3579fffaf95ac38617be61e76a541f0a9bfd2f5a",
+"size": 13718
+}
+]

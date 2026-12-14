@@ -1,0 +1,116 @@
+[
+{
+"path": "tests/ATTRIBUTION.md",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/samtools__samtools.aa823b5/ATTRIBUTION.md",
+"sha256": "ce4d80806ad93144df65be12950b62b41fb2de464feef19d0ba18c2cb462f78a",
+"size": 461
+},
+{
+"path": "tests/LICENSE",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/samtools__samtools.aa823b5/LICENSE",
+"sha256": "5a603d20a81ea814c11076bcc4c0321e9f90142c8992409f0796f038aedc7131",
+"size": 1706
+},
+{
+"path": "tests/groups/60fc4d786b87.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/samtools__samtools.aa823b5/tests/60fc4d786b87.tar.gz",
+"sha256": "61d5576061c3233ccff92b5e83963bb3e9e8765e4f18b02941b8fafb67d43e01",
+"size": 5739400
+},
+{
+"path": "tests/groups/a71ea420de7f.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/samtools__samtools.aa823b5/tests/a71ea420de7f.tar.gz",
+"sha256": "3a6fde67f3308e0478cffe7b24685c24b0d657ed9e1485925ea99fc58f71a28c",
+"size": 8632318
+},
+{
+"path": "tests/wheels/beautifulsoup4-4.15.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl",
+"sha256": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9",
+"size": 109924
+},
+{
+"path": "tests/wheels/exceptiongroup-1.3.2-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/a0/7d/0fb19ccdf794c448141461180d5992c50402f69f8515a801bfac7ad65f45/exceptiongroup-1.3.2-py3-none-any.whl",
+"sha256": "41c6a70dfec22050d3d8b43386b059a4dc0bca3f3d40a40971cb206fff1785af",
+"size": 16854
+},
+{
+"path": "tests/wheels/execnet-2.1.2-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/ab/84/02fc1827e8cdded4aa65baef11296a9bbe595c474f0d6d758af082d849fd/execnet-2.1.2-py3-none-any.whl",
+"sha256": "67fba928dd5a544b783f6056f449e5e3931a5c378b128bc18501f7ea79e296ec",
+"size": 40708
+},
+{
+"path": "tests/wheels/iniconfig-2.3.1-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl",
+"sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+"size": 7552
+},
+{
+"path": "tests/wheels/lxml-6.2.1-cp310-cp310-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+"url": "https://files.pythonhosted.org/packages/c3/47/597af724134f95149e77f931804a4f5554b61166d0712ac8c45ef0c1df45/lxml-6.2.1-cp310-cp310-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+"sha256": "735564c383517655a51d758f4159667e9d678881f9619c6f22714f43bc42630e",
+"size": 5340095
+},
+{
+"path": "tests/wheels/packaging-26.4-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+"sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+"size": 140049
+},
+{
+"path": "tests/wheels/pluggy-1.7.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl",
+"sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+"size": 27082
+},
+{
+"path": "tests/wheels/pygments-2.21.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl",
+"sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+"size": 1250147
+},
+{
+"path": "tests/wheels/pytest-9.2.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl",
+"sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+"size": 411776
+},
+{
+"path": "tests/wheels/pytest_rerunfailures-16.4-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/ce/93/3cdcc4033444e822e01b573414b03fd37fd5533070c750477b8f5fa5224b/pytest_rerunfailures-16.4-py3-none-any.whl",
+"sha256": "f69b5beb39622c90d1e44bd945d826eff6db545dcf0b68f52b7e4ad15eaf6d6c",
+"size": 16955
+},
+{
+"path": "tests/wheels/pytest_timeout-2.4.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/fa/b6/3127540ecdf1464a00e5a01ee60a1b09175f6913f0644ac748494d9c4b21/pytest_timeout-2.4.0-py3-none-any.whl",
+"sha256": "c42667e5cdadb151aeb5b26d114aff6bdf5a907f176a007a30b940d3d865b5c2",
+"size": 14382
+},
+{
+"path": "tests/wheels/pytest_xdist-3.9.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/65/9e/9993bf7c539a34201a31328348358bab41816f938a448eb59f25b31a2f73/pytest_xdist-3.9.0-py3-none-any.whl",
+"sha256": "e382b84c0dbd00d6183b03ca2e10a1f39778e0fadc9f36a50096417bbb577186",
+"size": 48406
+},
+{
+"path": "tests/wheels/soupsieve-2.10-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/66/87/5ed59e1d0290564e2027ed066c52b059892c4637741337fc0967183c8d4d/soupsieve-2.10-py3-none-any.whl",
+"sha256": "8596eb8967d744174820280fa62b4542a2e955bfaccca73ed8a13c6eb8e9b502",
+"size": 38019
+},
+{
+"path": "tests/wheels/tomli-2.5.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/60/3f/3e3f8fd0919249b0200c80fbc4f9a1e70be19f9883da71dfb7f8b9ab8aca/tomli-2.5.0-py3-none-any.whl",
+"sha256": "32a7b79ac57a2e83670ce329ccf675798bc5a2094783a63676866b70503f2e2b",
+"size": 14765
+},
+{
+"path": "tests/wheels/typing_extensions-4.16.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+"sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+"size": 45571
+}
+]

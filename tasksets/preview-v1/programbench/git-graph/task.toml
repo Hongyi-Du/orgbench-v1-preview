@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/git-graph"
+description = "Rebuild git-bahn/git-graph from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "git-bahn__git-graph.87b4473"
+repo = "git-bahn/git-graph"
+commit = "87b4473aed75eb908bff600c2e77f1f577b660bb"
+language = "rs"
+difficulty = "medium"
+tests = 552
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/git-bahn_1776_git-graph.87b4473@sha256:bfe660811ecf75e8dc4b378a4026e005f06f99e6fa1f3f39f0f46d9a4b9d685f"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/git-bahn_1776_git-graph.87b4473@sha256:bfe660811ecf75e8dc4b378a4026e005f06f99e6fa1f3f39f0f46d9a4b9d685f"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 7
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "09c64d89b9e33393bda3480f86c0a2a0512d8ddd434f56ad5fb0775315644c09"

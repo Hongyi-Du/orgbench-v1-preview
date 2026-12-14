@@ -1,0 +1,38 @@
+{
+ "tree": "gb-91c708ffbe",
+ "root": "L-goldbach-ms04-gaussian-unit-compatibility-and-modp-conic",
+ "remove": [],
+ "nodes": [
+  {
+   "id": "L-goldbach-polya-vinogradov-1918-character-sum-bound",
+   "module": "Conjectures.Goldbach.PolyaVinogradov1918CharacterSumBound",
+   "file": "Conjectures/Goldbach/PolyaVinogradov1918CharacterSumBound.lean",
+   "statement": "letI := Classical.propDecidable;\n∃ C : ℝ, 0 < C ∧\n  ∀ q : ℕ, 2 ≤ q →\n    ∀ χ : ℕ → ℂ,\n      χ 1 = 1 →\n      (∀ m n : ℕ, χ (m * n) = χ m * χ n) →\n      (∀ n : ℕ, χ (n + q) = χ n) →\n      (∀ n : ℕ, Nat.Coprime n q → ‖χ n‖ = 1) →\n      (∀ n : ℕ, ¬Nat.Coprime n q → χ n = 0) →\n      Finset.sum (Finset.Icc 1 q) χ = 0 →\n      ∀ M N : ℕ,\n        ‖Finset.sum (Finset.Icc (M + 1) (M + N)) χ‖ ≤\n          C * Real.sqrt (q : ℝ) * Real.log (q : ℝ)",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\n\ntheorem Conjectures.Goldbach.PolyaVinogradov1918CharacterSumBound : (letI := Classical.propDecidable;\n∃ C : ℝ, 0 < C ∧\n  ∀ q : ℕ, 2 ≤ q →\n    ∀ χ : ℕ → ℂ,\n      χ 1 = 1 →\n      (∀ m n : ℕ, χ (m * n) = χ m * χ n) →\n      (∀ n : ℕ, χ (n + q) = χ n) →\n      (∀ n : ℕ, Nat.Coprime n q → ‖χ n‖ = 1) →\n      (∀ n : ℕ, ¬Nat.Coprime n q → χ n = 0) →\n      Finset.sum (Finset.Icc 1 q) χ = 0 →\n      ∀ M N : ℕ,\n        ‖Finset.sum (Finset.Icc (M + 1) (M + N)) χ‖ ≤\n          C * Real.sqrt (q : ℝ) * Real.log (q : ℝ)) := by\n  sorry\n",
+   "depends_on": [],
+   "statement_file": "01.lean"
+  },
+  {
+   "id": "L-goldbach-gauss-1811-primitive-gauss-sum-modulus-sqrt-q",
+   "module": "Conjectures.Goldbach.Gauss1811PrimitiveGaussSumModulusSqrtQ",
+   "file": "Conjectures/Goldbach/Gauss1811PrimitiveGaussSumModulusSqrtQ.lean",
+   "statement": "letI := Classical.propDecidable;\n∀ q : ℕ, 2 ≤ q →\n  ∀ χ : ℕ → ℂ,\n    χ 1 = 1 →\n    (∀ m n : ℕ, χ (m * n) = χ m * χ n) →\n    (∀ n : ℕ, χ (n + q) = χ n) →\n    (∀ n : ℕ, Nat.Coprime n q → ‖χ n‖ = 1) →\n    (∀ n : ℕ, ¬Nat.Coprime n q → χ n = 0) →\n    (∀ d : ℕ, 1 ≤ d → d ∣ q → d < q →\n      ∃ a : ℕ, Nat.Coprime a q ∧ a % d = 1 % d ∧ χ a ≠ 1) →\n    ‖Finset.sum (Finset.Icc 1 q) (fun a : ℕ =>\n      χ a * Complex.exp (2 * Real.pi * Complex.I * ((a : ℝ) / (q : ℝ))))‖ =\n      Real.sqrt (q : ℝ)",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\nimport Conjectures.Goldbach.PolyaVinogradov1918CharacterSumBound\n\ntheorem Conjectures.Goldbach.Gauss1811PrimitiveGaussSumModulusSqrtQ : (letI := Classical.propDecidable;\n∀ q : ℕ, 2 ≤ q →\n  ∀ χ : ℕ → ℂ,\n    χ 1 = 1 →\n    (∀ m n : ℕ, χ (m * n) = χ m * χ n) →\n    (∀ n : ℕ, χ (n + q) = χ n) →\n    (∀ n : ℕ, Nat.Coprime n q → ‖χ n‖ = 1) →\n    (∀ n : ℕ, ¬Nat.Coprime n q → χ n = 0) →\n    (∀ d : ℕ, 1 ≤ d → d ∣ q → d < q →\n      ∃ a : ℕ, Nat.Coprime a q ∧ a % d = 1 % d ∧ χ a ≠ 1) →\n    ‖Finset.sum (Finset.Icc 1 q) (fun a : ℕ =>\n      χ a * Complex.exp (2 * Real.pi * Complex.I * ((a : ℝ) / (q : ℝ))))‖ =\n      Real.sqrt (q : ℝ)) := by\n  sorry\n",
+   "depends_on": [
+    "Conjectures.Goldbach.PolyaVinogradov1918CharacterSumBound"
+   ],
+   "statement_file": "02.lean"
+  },
+  {
+   "id": "L-goldbach-ms04-gaussian-unit-compatibility-and-modp-conic",
+   "module": "Conjectures.Goldbach.Ms04GaussianUnitCompatibilityAndModpConic",
+   "file": "Conjectures/Goldbach/Ms04GaussianUnitCompatibilityAndModpConic.lean",
+   "statement": "letI := Classical.propDecidable;\n(∀ (zeta : ℂ) (k : ℤ),\n  zeta ^ (4 : ℕ) = 1 →\n  let w : ℂ := zeta * (Complex.I ^ k)\n  w ^ (4 : ℕ) = 1 ∧\n  (Finset.range 4).sum (fun j => w ^ j) = (if w = 1 then 4 else 0)) ∧\n(∀ (p : ℕ) [NeZero p],\n  p.Prime → 3 ≤ p →\n  (((Finset.univ : Finset (ZMod p × ZMod p)).filter\n    (fun uv => uv.2 ^ 2 = uv.1 * (uv.1 + 1))).card = p - 1) ∧\n  (p % 8 = 1 → ∃ zeta : ZMod p, zeta ^ 2 = -1 ∧ IsSquare zeta))",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\nimport Conjectures.Goldbach.Gauss1811PrimitiveGaussSumModulusSqrtQ\n\ntheorem Conjectures.Goldbach.Ms04GaussianUnitCompatibilityAndModpConic : (letI := Classical.propDecidable;\n(∀ (zeta : ℂ) (k : ℤ),\n  zeta ^ (4 : ℕ) = 1 →\n  let w : ℂ := zeta * (Complex.I ^ k)\n  w ^ (4 : ℕ) = 1 ∧\n  (Finset.range 4).sum (fun j => w ^ j) = (if w = 1 then 4 else 0)) ∧\n(∀ (p : ℕ) [NeZero p],\n  p.Prime → 3 ≤ p →\n  (((Finset.univ : Finset (ZMod p × ZMod p)).filter\n    (fun uv => uv.2 ^ 2 = uv.1 * (uv.1 + 1))).card = p - 1) ∧\n  (p % 8 = 1 → ∃ zeta : ZMod p, zeta ^ 2 = -1 ∧ IsSquare zeta))) := by\n  sorry\n",
+   "depends_on": [
+    "Conjectures.Goldbach.Gauss1811PrimitiveGaussSumModulusSqrtQ"
+   ],
+   "statement_file": "03.lean"
+  }
+ ]
+}

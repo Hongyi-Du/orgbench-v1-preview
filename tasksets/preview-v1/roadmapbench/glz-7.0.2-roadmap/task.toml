@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "glz-7.0.2-roadmap"
+description = "Implement YAML 1.2 support, extend std::expected to binary formats, and improve enum hashing fallbacks"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-glz-7.0.2-roadmap@sha256:fefdabbf51775adb4cbf2868d46b150ff245c6a46d3ee9629bfc921fedfc75f2"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

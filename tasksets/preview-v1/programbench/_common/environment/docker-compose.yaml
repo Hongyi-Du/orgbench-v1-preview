@@ -1,0 +1,6 @@
+services:
+  main:
+    pull_policy: missing
+    post_start:
+      - command: ["install", "-D", "-m", "0111", "/workspace/executable", "/opt/reference/executable"]
+        user: root

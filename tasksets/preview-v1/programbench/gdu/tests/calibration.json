@@ -1,0 +1,13 @@
+{
+ "task": "gdu",
+ "runs": 1,
+ "tests": 1161,
+ "left_out": 1,
+ "share_passed": 0.9991,
+ "fits": true,
+ "not_passed": {
+  "abd9c19cdfc1": [
+   "tests.test_cli_gaps.test_gitannex_without_flags_shows_zero_usage"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "tree": "gb-36660094f1",
+ "root": "L-goldbach-fixed-even-causal-energy-uniform",
+ "remove": [],
+ "nodes": [
+  {
+   "id": "L-goldbach-fixed-even-cauchy-powers-cancellation",
+   "module": "Conjectures.Goldbach.FixedEvenCauchyPowersCancellation",
+   "file": "Conjectures/Goldbach/FixedEvenCauchyPowersCancellation.lean",
+   "statement": "by\n  classical\n  exact ∀ (h : ℝ → ℝ), Measurable h → HasCompactSupport h →\n    (∀ v, 0 ≤ h v) → (∃ M : ℝ, ∀ v, h v ≤ M) →\n    let P : ℝ → ℝ → ℂ := fun δ u =>\n      (∫ v : ℝ, (h v : ℂ) / ((δ : ℂ) + Complex.I * ((u - v : ℝ) : ℂ))) / (Real.pi : ℂ)\n    let A : ℝ → ℝ → ℂ := fun δ u => Complex.exp (-P δ u)\n    ∀ δ : ℝ, 0 < δ →\n    (∀ j : ℕ, 2 ≤ j → MeasureTheory.Integrable (fun u => P δ u ^ j) ∧\n      (∫ u : ℝ, P δ u ^ j) = 0) ∧\n    (∃ C : ℝ, 0 ≤ C ∧ ∀ u : ℝ, ‖A δ u - 1 + P δ u‖ ≤ C * ‖P δ u‖ ^ 2)",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\n\ntheorem Conjectures.Goldbach.FixedEvenCauchyPowersCancellation : (by\n  classical\n  exact ∀ (h : ℝ → ℝ), Measurable h → HasCompactSupport h →\n    (∀ v, 0 ≤ h v) → (∃ M : ℝ, ∀ v, h v ≤ M) →\n    let P : ℝ → ℝ → ℂ := fun δ u =>\n      (∫ v : ℝ, (h v : ℂ) / ((δ : ℂ) + Complex.I * ((u - v : ℝ) : ℂ))) / (Real.pi : ℂ)\n    let A : ℝ → ℝ → ℂ := fun δ u => Complex.exp (-P δ u)\n    ∀ δ : ℝ, 0 < δ →\n    (∀ j : ℕ, 2 ≤ j → MeasureTheory.Integrable (fun u => P δ u ^ j) ∧\n      (∫ u : ℝ, P δ u ^ j) = 0) ∧\n    (∃ C : ℝ, 0 ≤ C ∧ ∀ u : ℝ, ‖A δ u - 1 + P δ u‖ ≤ C * ‖P δ u‖ ^ 2)) := by\n  sorry\n",
+   "depends_on": [],
+   "statement_file": "01.lean"
+  },
+  {
+   "id": "L-goldbach-fixed-even-causal-exponential-transform",
+   "module": "Conjectures.Goldbach.FixedEvenCausalExponentialTransform",
+   "file": "Conjectures/Goldbach/FixedEvenCausalExponentialTransform.lean",
+   "statement": "by\n  classical\n  exact ∀ (h : ℝ → ℝ), Measurable h → HasCompactSupport h →\n    (∀ v, 0 ≤ h v) → (∃ M : ℝ, ∀ v, h v ≤ M) →\n    let P : ℝ → ℝ → ℂ := fun δ u =>\n      (∫ v : ℝ, (h v : ℂ) / ((δ : ℂ) + Complex.I * ((u - v : ℝ) : ℂ))) / (Real.pi : ℂ)\n    let A : ℝ → ℝ → ℂ := fun δ u => Complex.exp (-P δ u)\n    ∀ δ : ℝ, 0 < δ → ∃ a : ℝ → ℂ,\n      MeasureTheory.Integrable a ∧ MeasureTheory.Integrable (fun t => ‖a t‖ ^ 2) ∧\n      (∀ t : ℝ, t < 0 → a t = 0) ∧\n      (∀ u : ℝ, A δ u - 1 =\n        ∫ t in Set.Ici (0 : ℝ), a t * Complex.exp (-Complex.I * ((u * t : ℝ) : ℂ)))",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\n\ntheorem Conjectures.Goldbach.FixedEvenCausalExponentialTransform : (by\n  classical\n  exact ∀ (h : ℝ → ℝ), Measurable h → HasCompactSupport h →\n    (∀ v, 0 ≤ h v) → (∃ M : ℝ, ∀ v, h v ≤ M) →\n    let P : ℝ → ℝ → ℂ := fun δ u =>\n      (∫ v : ℝ, (h v : ℂ) / ((δ : ℂ) + Complex.I * ((u - v : ℝ) : ℂ))) / (Real.pi : ℂ)\n    let A : ℝ → ℝ → ℂ := fun δ u => Complex.exp (-P δ u)\n    ∀ δ : ℝ, 0 < δ → ∃ a : ℝ → ℂ,\n      MeasureTheory.Integrable a ∧ MeasureTheory.Integrable (fun t => ‖a t‖ ^ 2) ∧\n      (∀ t : ℝ, t < 0 → a t = 0) ∧\n      (∀ u : ℝ, A δ u - 1 =\n        ∫ t in Set.Ici (0 : ℝ), a t * Complex.exp (-Complex.I * ((u * t : ℝ) : ℂ)))) := by\n  sorry\n",
+   "depends_on": [],
+   "statement_file": "02.lean"
+  },
+  {
+   "id": "L-goldbach-fixed-even-causal-energy-uniform",
+   "module": "Conjectures.Goldbach.FixedEvenCausalEnergyUniform",
+   "file": "Conjectures/Goldbach/FixedEvenCausalEnergyUniform.lean",
+   "statement": "by\n  classical\n  exact ∀ (h : ℝ → ℝ), Measurable h → HasCompactSupport h →\n    (∀ v, 0 ≤ h v) → (∃ M : ℝ, ∀ v, h v ≤ M) →\n    let P : ℝ → ℝ → ℂ := fun δ u =>\n      (∫ v : ℝ, (h v : ℂ) / ((δ : ℂ) + Complex.I * ((u - v : ℝ) : ℂ))) / (Real.pi : ℂ)\n    let A : ℝ → ℝ → ℂ := fun δ u => Complex.exp (-P δ u)\n    ∀ δ : ℝ, 0 < δ → ∀ a : ℝ → ℂ,\n    (MeasureTheory.Integrable a ∧ MeasureTheory.Integrable (fun t => ‖a t‖ ^ 2) ∧\n      (∀ t : ℝ, t < 0 → a t = 0) ∧\n      (∀ u : ℝ, A δ u - 1 =\n        ∫ t in Set.Ici (0 : ℝ), a t * Complex.exp (-Complex.I * ((u * t : ℝ) : ℂ)))) →\n    MeasureTheory.Integrable (fun u => (1 - A δ u).re) ∧\n    (∫ u : ℝ, (1 - A δ u).re) = (∫ v : ℝ, h v) ∧\n    (∫ t : ℝ, ‖a t‖ ^ 2) ≤ (∫ v : ℝ, h v) / Real.pi",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\nimport Conjectures.Goldbach.FixedEvenCausalExponentialTransform\nimport Conjectures.Goldbach.FixedEvenCauchyPowersCancellation\n\ntheorem Conjectures.Goldbach.FixedEvenCausalEnergyUniform : (by\n  classical\n  exact ∀ (h : ℝ → ℝ), Measurable h → HasCompactSupport h →\n    (∀ v, 0 ≤ h v) → (∃ M : ℝ, ∀ v, h v ≤ M) →\n    let P : ℝ → ℝ → ℂ := fun δ u =>\n      (∫ v : ℝ, (h v : ℂ) / ((δ : ℂ) + Complex.I * ((u - v : ℝ) : ℂ))) / (Real.pi : ℂ)\n    let A : ℝ → ℝ → ℂ := fun δ u => Complex.exp (-P δ u)\n    ∀ δ : ℝ, 0 < δ → ∀ a : ℝ → ℂ,\n    (MeasureTheory.Integrable a ∧ MeasureTheory.Integrable (fun t => ‖a t‖ ^ 2) ∧\n      (∀ t : ℝ, t < 0 → a t = 0) ∧\n      (∀ u : ℝ, A δ u - 1 =\n        ∫ t in Set.Ici (0 : ℝ), a t * Complex.exp (-Complex.I * ((u * t : ℝ) : ℂ)))) →\n    MeasureTheory.Integrable (fun u => (1 - A δ u).re) ∧\n    (∫ u : ℝ, (1 - A δ u).re) = (∫ v : ℝ, h v) ∧\n    (∫ t : ℝ, ‖a t‖ ^ 2) ≤ (∫ v : ℝ, h v) / Real.pi) := by\n  sorry\n",
+   "depends_on": [
+    "Conjectures.Goldbach.FixedEvenCausalExponentialTransform",
+    "Conjectures.Goldbach.FixedEvenCauchyPowersCancellation"
+   ],
+   "statement_file": "03.lean"
+  }
+ ]
+}

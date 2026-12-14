@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/chafa"
+description = "Rebuild hpjansson/chafa from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "hpjansson__chafa.dd4d4c1"
+repo = "hpjansson/chafa"
+commit = "dd4d4c1956ba0978eef89b00aa3bfebafc1d9428"
+language = "c"
+difficulty = "medium"
+tests = 1931
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/hpjansson_1776_chafa.dd4d4c1@sha256:a61ba8da5a2599d86ef8874c19d2d8ec0eb20f34c6367041739bcc3f8ead5bb7"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/hpjansson_1776_chafa.dd4d4c1@sha256:a61ba8da5a2599d86ef8874c19d2d8ec0eb20f34c6367041739bcc3f8ead5bb7"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "92c517c34f3f15716217a2189cf26ea522f3443d629aca8eb1ed6a51ac4b8427"

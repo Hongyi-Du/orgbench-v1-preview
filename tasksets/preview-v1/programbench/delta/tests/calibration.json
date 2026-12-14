@@ -1,0 +1,21 @@
+{
+ "task": "delta",
+ "runs": 1,
+ "tests": 949,
+ "left_out": 9,
+ "share_passed": 0.9905,
+ "fits": true,
+ "not_passed": {
+  "3c702ddd0c23": [
+   "tests.test_grep.test_git_grep_after_context_only",
+   "tests.test_grep.test_git_grep_multiple_files",
+   "tests.test_grep.test_git_grep_separator_keep_option",
+   "tests.test_grep.test_git_grep_show_function_flag",
+   "tests.test_grep.test_git_grep_with_function_context",
+   "tests.test_grep.test_grep_with_multiple_patterns",
+   "tests.test_grep_gaps.test_git_grep_file_with_hyphens_in_path",
+   "tests.test_grep_gaps.test_git_grep_file_with_long_extension",
+   "tests.test_grep_gaps.test_git_grep_show_function_p_flag"
+  ]
+ }
+}

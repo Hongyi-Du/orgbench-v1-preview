@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "opt-4.5.0-roadmap"
+description = "Implement constrained multi-objective GP optimization and CMA-ES 1D support"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-opt-4.5.0-roadmap@sha256:379cdb01362842cea64336699ea4c8444e195216d1820338b67c9e620d49f5f7"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

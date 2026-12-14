@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/treemd"
+description = "Rebuild Epistates/treemd from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "epistates__treemd.825c6dd"
+repo = "Epistates/treemd"
+commit = "825c6ddc5cbe71d52252107abeff570ab97e0ca0"
+language = "rs"
+difficulty = "medium"
+tests = 1569
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/epistates_1776_treemd.825c6dd@sha256:14b28477d4b748c07b354127f63e518e31802a7289fa99a1523ca5643afd6e05"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/epistates_1776_treemd.825c6dd@sha256:14b28477d4b748c07b354127f63e518e31802a7289fa99a1523ca5643afd6e05"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "e35a870de1f4455184c6295de6a57a26824c6180ebcdb267171aab028ec1fb49"

@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "glz-6.1.0-roadmap"
+description = "Implement byte escape wrapper, field requirement customization, UTF-8 validation, JMESPath tuple slicing, enum reflection fixes, extensible options, and move-only variant support"
+category    = "software_engineering"
+difficulty  = "medium"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-glz-6.1.0-roadmap@sha256:795f92e3d7c807f0609a02b60fe7e3ed15803348f50abb7ff18a50cb966a73c7"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

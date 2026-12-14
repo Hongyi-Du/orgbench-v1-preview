@@ -1,0 +1,20 @@
+[
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/Gauss1811PrimitiveGaussSumModulusSqrtQ.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/Gauss1811PrimitiveGaussSumModulusSqrtQ.lean",
+"sha256": "bf6723f3012c851e6b96170427d17ada00c54378cf849b7d0ec7ca99c497a7e0",
+"size": 7197
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/Ms04GaussianUnitCompatibilityAndModpConic.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/Ms04GaussianUnitCompatibilityAndModpConic.lean",
+"sha256": "02e95e5a90c26af0fb99d2019b7bcb007166da84dac08de3151c55fac77b436a",
+"size": 7699
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/PolyaVinogradov1918CharacterSumBound.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/PolyaVinogradov1918CharacterSumBound.lean",
+"sha256": "ef4a5a3b9ba62c9cc9c6497ddc1480ea75d43d3ca6310538b67029d20d555fc1",
+"size": 5532
+}
+]

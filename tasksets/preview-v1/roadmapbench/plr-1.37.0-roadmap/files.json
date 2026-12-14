@@ -1,0 +1,62 @@
+[
+{
+"path": "environment/Dockerfile",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/environment/Dockerfile",
+"sha256": "8588915e5c79d2f0028b58707ce65ff72eb9512d190b4d11954a356ecaa57259",
+"size": 1479
+},
+{
+"path": "instruction.md",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/instruction.md",
+"sha256": "349076112bf6ba225cfde8c869bb2a900cce58e04a97cb39e1ee80d049213d4c",
+"size": 11404
+},
+{
+"path": "solution/changes.patch",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/solution/changes.patch",
+"sha256": "f094b38478387c2cc0999e5eb1fe46a94c7d2fbe9cd9977a96b4954206257b7f",
+"size": 133000
+},
+{
+"path": "solution/solve.sh",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/solution/solve.sh",
+"sha256": "77629cd36f974b8c107ca3c3dc70937f1984f9d09cfd556c0eb472955fc8636a",
+"size": 98
+},
+{
+"path": "tests/test.sh",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/tests/test.sh",
+"sha256": "fafef1f69be401dd73a08ac38598f6a3b4f9c52e085e4874b60006a1be536b4d",
+"size": 2068
+},
+{
+"path": "tests/test_01_partition_by.py",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/tests/test_01_partition_by.py",
+"sha256": "3c220f0faf19fb7fd683fb88ac465d5a6ef6fc2a45f6cf29002f4ae5979560c9",
+"size": 5222
+},
+{
+"path": "tests/test_02_min_max_by.py",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/tests/test_02_min_max_by.py",
+"sha256": "4f1f09542ceaf4b4d4dc117d757983f1d5c64443aafe9f2161bc37ca629ea330",
+"size": 4153
+},
+{
+"path": "tests/test_03_meta_hash.py",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/tests/test_03_meta_hash.py",
+"sha256": "00b2c8298d98fadb454ab1d5575e678955693d529344e2656b6345ab37db02d6",
+"size": 2830
+},
+{
+"path": "tests/test_04_null_on_oob.py",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/tests/test_04_null_on_oob.py",
+"sha256": "240f417691d73cd2e7323bb6ed5f88da953337aff0a220dd4dead4ffce1fc818",
+"size": 4289
+},
+{
+"path": "tests/test_05_api_additions.py",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/plr-1.37.0-roadmap/tests/test_05_api_additions.py",
+"sha256": "ab9ae7d98ca377563393861d00f4a66948c53400b49eba6abe128e0ba7f6529b",
+"size": 4716
+}
+]

@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "glz-5.6.0-roadmap"
+description = "Implement compile-time key transformers, ambiguous variant resolution, json_t struct assignment, and JSON schema title/required fields"
+category    = "software_engineering"
+difficulty  = "medium"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-glz-5.6.0-roadmap@sha256:3b9c34e1944a96407f50ba08837cbc3db1498f06b9c8146b8f883b79c8eee023"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

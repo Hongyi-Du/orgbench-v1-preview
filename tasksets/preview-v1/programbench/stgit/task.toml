@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/stgit"
+description = "Rebuild stacked-git/stgit from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "stacked-git__stgit.430027d"
+repo = "stacked-git/stgit"
+commit = "430027d67dda84b21fb892660cdbcdaed3bf2a08"
+language = "rs"
+difficulty = "hard"
+tests = 1488
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/stacked-git_1776_stgit.430027d@sha256:2c0390d7459d34f4a5145b033106f8518350f5fe86919a8cb6c81437cc1eb7a7"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/stacked-git_1776_stgit.430027d@sha256:2c0390d7459d34f4a5145b033106f8518350f5fe86919a8cb6c81437cc1eb7a7"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 8
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "e9b0fefe93fe41b52a3a1326e676b655244dba026a789f411d706288df1e4b2a"

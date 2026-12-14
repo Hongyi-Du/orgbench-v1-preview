@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/keifu"
+description = "Rebuild trasta298/keifu from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "trasta298__keifu.3331426"
+repo = "trasta298/keifu"
+commit = "3331426c9c25c06ad3919602e33586041e45c57b"
+language = "rs"
+difficulty = "medium"
+tests = 262
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/trasta298_1776_keifu.3331426@sha256:7c2c61d79f8e6fd8f5224f09598cde496d6af29a838cd7f41c7cf08c315a1b76"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/trasta298_1776_keifu.3331426@sha256:7c2c61d79f8e6fd8f5224f09598cde496d6af29a838cd7f41c7cf08c315a1b76"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "ab78fb21af3db1ed4d7971f64cbfb3efde28e9c70f1785477d4c620d9d5bf486"

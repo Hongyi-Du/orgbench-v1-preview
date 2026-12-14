@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/flamelens"
+description = "Rebuild YS-L/flamelens from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "ys-l__flamelens.0b4dc33"
+repo = "YS-L/flamelens"
+commit = "0b4dc3331422ffca061be48c2e8b6f4057e48152"
+language = "rs"
+difficulty = "medium"
+tests = 223
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/ys-l_1776_flamelens.0b4dc33@sha256:e69130df95d3d306bca1c90e97b56c6dc2e3f8bd753bce53b61ab6731de03f9b"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/ys-l_1776_flamelens.0b4dc33@sha256:e69130df95d3d306bca1c90e97b56c6dc2e3f8bd753bce53b61ab6731de03f9b"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "a1d8a4d4a3ccdc6eb6890a3be03527c53a77fe0fbee84afa90da95d5f25bf1fc"

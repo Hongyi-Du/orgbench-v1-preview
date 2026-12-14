@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/ditaa"
+description = "Rebuild stathissideris/ditaa from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "stathissideris__ditaa.f2286c4"
+repo = "stathissideris/ditaa"
+commit = "f2286c4ddbb4f80e04196be09f4775d227fc9b87"
+language = "java"
+difficulty = ""
+tests = 609
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/stathissideris_1776_ditaa.f2286c4@sha256:6271e5146ae2ded77417a2ce53a549ca93cbf46a85d03e8e6b88e7e58ce891c2"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/stathissideris_1776_ditaa.f2286c4@sha256:6271e5146ae2ded77417a2ce53a549ca93cbf46a85d03e8e6b88e7e58ce891c2"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "5daeb9fc7eed953eb384f53707b5568238954183b9c64f3b666b64317d5e1d43"

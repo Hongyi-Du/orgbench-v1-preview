@@ -1,0 +1,76 @@
+schema_version = "1.3"
+
+[task]
+name = "lolbench/cpython_14"
+description = "Implement PEP 791 \u2014 math.integer submodule."
+authors = [{ name = "LoLBench maintainers" }]
+keywords = ["lolbench", "coding-agent", "cpython", "python"]
+
+[metadata]
+instance_id = "cpython_14"
+source_instance_id = "CPython_PEP-791_math-integer-submodule-for-integer-specific-mathematics-functions_PR-133909"
+source_slug = "CPython_PEP-791_math-integer-submodule-for-integer-specific-mathematics-functions_PR-133909"
+docker_slug = "CPython_PEP-791_math-integer-submodule-for-integer-specific-mathematics-functions_PR-133909"
+dockerhub_image = "smartdub26/lolbench-linux:cpython_14-1.0.0"
+project = "cpython"
+repo = "python/cpython"
+requirement_doc = "https://peps.python.org/pep-0791/"
+pr_link = "https://github.com/python/cpython/pull/133909"
+base_commit = "680a5d070f59798bb88a1bb6eb027482b8d85c34"
+merge_commit = "dcf3cc5796693ba3c3d1ddb8659849635e4fa373"
+test_level = "system"
+source_history_policy = "ancestors-only"
+lolbench_test_modes = ["orig", "aug", "union"]
+default_lolbench_suite = "union"
+canonical_lolbench_suite = "union"
+augmentation_available = true
+verifier_network_policy = "public"
+verifier_network_reason = "The Harbor verifier runs in a separate container and may use network access; migrated LoLBench verifier assets are mounted only in the verifier phase."
+
+[environment]
+workdir = "/workspace/cpython"
+build_timeout_sec = 3600.0
+docker_image = "smartdub26/lolbench-linux@sha256:ce15364d3d605b682748dad9d52f1499a6a64da7bbd5ba8cb5bd471464a2d11f"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 7168
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 7200.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+LOLBENCH_SUITE = "union"
+
+[verifier.environment]
+docker_image = "smartdub26/lolbench-linux@sha256:ce15364d3d605b682748dad9d52f1499a6a64da7bbd5ba8cb5bd471464a2d11f"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 7168
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "cd /workspace/cpython && { [ -s /logs/artifacts/solution.patch ] || lolbench-submit; }"
+timeout_sec = 900.0
+user = "agent"
+
+[metadata.orgbench_port]
+source = "huggingface.co/datasets/lolbench26/LoLBench"
+revision = "058ab63ebdd62f9e6b5f012f244e6a25abf181c5"
+repository = "/workspace/cpython"
+forbidden_commits = ["0f385a5da3edb031def243999e32ae1399c9486a", "dcf3cc5796693ba3c3d1ddb8659849635e4fa373"]
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "1bb316874a0ddbc7b5f735ac53a9be1cbf7ecbdd56f6837f3075b101328ae6ed"

@@ -1,0 +1,26 @@
+[
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/GranvilleDiscreteVarianceBound.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/GranvilleDiscreteVarianceBound.lean",
+"sha256": "73b1dd31e77b3c43df587c668bb8408a5d579a94617e880fc204939da255c1fe",
+"size": 25245
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/GranvilleVarianceComparison.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/GranvilleVarianceComparison.lean",
+"sha256": "81b600ca9f3965b26b4e7a6a5c7a19006341482a43b35cf0ff8b6319bf47da38",
+"size": 3667
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/GranvilleVarianceWindowAdapter.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/GranvilleVarianceWindowAdapter.lean",
+"sha256": "e8dd6b8b8022c3a9b9a63ceecf79f6d3a4c5fd6ce62feb402798fa7bb517abb2",
+"size": 8716
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/GranvilleWindowRounding.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/GranvilleWindowRounding.lean",
+"sha256": "71263ad93b960d759f210f4282dd5d2bbed1e9b6e3e69c5c89b8dfee83f2734e",
+"size": 8348
+}
+]

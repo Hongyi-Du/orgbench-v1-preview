@@ -1,0 +1,29 @@
+{
+ "task": "mdbook",
+ "runs": 1,
+ "tests": 1114,
+ "left_out": 17,
+ "share_passed": 0.9847,
+ "fits": true,
+ "not_passed": {
+  "26df40b96ca8": [
+   "tests.test_cli.test_clean_1023_bytes_below_kib_threshold",
+   "tests.test_cli.test_clean_bytes_formatting_kib",
+   "tests.test_cli.test_clean_bytes_formatting_under_1024",
+   "tests.test_cli.test_clean_combination_files_dirs_symlinks",
+   "tests.test_cli.test_clean_empty_book_directory_zero_bytes",
+   "tests.test_cli.test_clean_empty_subdirectories_multiple_levels",
+   "tests.test_cli.test_clean_exact_1024_bytes_boundary",
+   "tests.test_cli.test_clean_hard_linked_files",
+   "tests.test_cli.test_clean_large_directory_tree",
+   "tests.test_cli.test_clean_mixed_files_and_directories",
+   "tests.test_cli.test_clean_multiple_directories_nested",
+   "tests.test_cli.test_clean_nested_directories_with_files",
+   "tests.test_cli.test_clean_only_directories_no_files_with_bytes",
+   "tests.test_cli.test_clean_single_directory_empty",
+   "tests.test_cli.test_clean_single_file",
+   "tests.test_cli.test_clean_very_small_file_single_byte",
+   "tests.test_cli.test_clean_with_symlinks"
+  ]
+ }
+}

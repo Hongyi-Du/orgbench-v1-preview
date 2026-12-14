@@ -1,0 +1,18 @@
+{
+ "task": "scc",
+ "runs": 1,
+ "tests": 464,
+ "left_out": 6,
+ "share_passed": 0.9871,
+ "fits": true,
+ "not_passed": {
+  "06dabfabaea7": [
+   "tests.test_harvest.test_regular_expression_ignore",
+   "tests.test_special.test_mcp_limit_unlimited",
+   "tests.test_special.test_mcp_sort_by_blank",
+   "tests.test_special.test_mcp_sort_by_code",
+   "tests.test_special.test_mcp_sort_by_comment",
+   "tests.test_special.test_mcp_sort_by_complexity"
+  ]
+ }
+}

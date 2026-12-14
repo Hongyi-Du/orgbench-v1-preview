@@ -1,0 +1,76 @@
+schema_version = "1.3"
+
+[task]
+name = "lolbench/cpython_1"
+description = "Implement CPython - PEP 617: New PEG parser for CPython."
+authors = [{ name = "LoLBench maintainers" }]
+keywords = ["lolbench", "coding-agent", "cpython", "c", "python"]
+
+[metadata]
+instance_id = "cpython_1"
+source_instance_id = "CPython_PEP-617_New-PEG-parser-for-CPython_PR-19503"
+source_slug = "CPython_PEP-617_New-PEG-parser-for-CPython_PR-19503"
+docker_slug = "CPython_PEP-617_New-PEG-parser-for-CPython_PR-19503"
+dockerhub_image = "smartdub26/lolbench-linux:cpython_1-1.0.0"
+project = "cpython"
+repo = "python/cpython"
+requirement_doc = "https://peps.python.org/pep-0617/"
+pr_link = "https://github.com/python/cpython/pull/19503"
+base_commit = "a81849b0315277bb3937271174aaaa5059c0b445"
+merge_commit = "c5fc15685202cda73f7c3f5c6f299b0945f58508"
+test_level = "system"
+source_history_policy = "ancestors-only"
+lolbench_test_modes = ["orig", "aug", "union"]
+default_lolbench_suite = "union"
+canonical_lolbench_suite = "union"
+augmentation_available = true
+verifier_network_policy = "public"
+verifier_network_reason = "The Harbor verifier runs in a separate container and may use network access; migrated LoLBench verifier assets are mounted only in the verifier phase."
+
+[environment]
+workdir = "/workspace/cpython"
+build_timeout_sec = 3600.0
+docker_image = "smartdub26/lolbench-linux@sha256:979a4d07e56b5aecfda28ed4b63a3f5730e9d4b0f5c4ec399ea3fce45ffadced"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 7168
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 5400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+LOLBENCH_SUITE = "union"
+
+[verifier.environment]
+docker_image = "smartdub26/lolbench-linux@sha256:979a4d07e56b5aecfda28ed4b63a3f5730e9d4b0f5c4ec399ea3fce45ffadced"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 7168
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "cd /workspace/cpython && { [ -s /logs/artifacts/solution.patch ] || lolbench-submit; }"
+timeout_sec = 900.0
+user = "agent"
+
+[metadata.orgbench_port]
+source = "huggingface.co/datasets/lolbench26/LoLBench"
+revision = "058ab63ebdd62f9e6b5f012f244e6a25abf181c5"
+repository = "/workspace/cpython"
+forbidden_commits = ["c5fc15685202cda73f7c3f5c6f299b0945f58508"]
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "4715dd528f5c2b2beb41acdb4913d2dc9fdd9c388e5db395dab66325a7b45c04"

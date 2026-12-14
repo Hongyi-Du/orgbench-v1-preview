@@ -1,0 +1,14 @@
+{
+ "task": "zk",
+ "runs": 1,
+ "tests": 1107,
+ "left_out": 2,
+ "share_passed": 0.9982,
+ "fits": true,
+ "not_passed": {
+  "ad0a74fcd352": [
+   "tests.test_harvest.test_tesh_scenario[cmd-list-filter-date_scenario_4]",
+   "tests.test_init.test_init_database_has_required_tables"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task": "xsv",
+ "runs": 1,
+ "tests": 1182,
+ "left_out": 1,
+ "share_passed": 0.9992,
+ "fits": true,
+ "not_passed": {
+  "8b960294e03b": [
+   "tests.test_join_split_partition.test_split_filename_template"
+  ]
+ }
+}

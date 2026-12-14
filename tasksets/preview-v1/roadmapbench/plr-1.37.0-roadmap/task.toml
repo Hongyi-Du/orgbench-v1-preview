@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "plr-1.37.0-roadmap"
+description = "Implement unified partitioned-write API, ordering aggregations, expression meta hashing, and API additions"
+category    = "software_engineering"
+difficulty  = "medium"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-plr-1.37.0-roadmap@sha256:037558dc48d886f6b215e169caba55bd6fce04629bd2e311eccf6c8d953fde91"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

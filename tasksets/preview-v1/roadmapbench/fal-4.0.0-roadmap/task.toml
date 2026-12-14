@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "fal-4.0.0-roadmap"
+description = "Implement native media type utilities, routing converters, and modernize request/response API"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-fal-4.0.0-roadmap@sha256:3de2794bfc211b67a42b563f2e9aa67584765dd97449dc682ff42bebf53fb1ac"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

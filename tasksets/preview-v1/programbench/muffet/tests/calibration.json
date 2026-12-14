@@ -1,0 +1,13 @@
+{
+ "task": "muffet",
+ "runs": 1,
+ "tests": 292,
+ "left_out": 1,
+ "share_passed": 0.9966,
+ "fits": true,
+ "not_passed": {
+  "d6003e5f008b": [
+   "tests.test_filtering.test_scheme_filtering_non_http_schemes_ignored"
+  ]
+ }
+}

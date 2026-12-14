@@ -1,0 +1,30 @@
+{
+ "task": "git-graph",
+ "runs": 1,
+ "tests": 568,
+ "left_out": 16,
+ "share_passed": 0.9718,
+ "fits": true,
+ "not_passed": {
+  "800f83026235": [
+   "eval.tests.test_additional_coverage.test_svg_output_multiple_commits",
+   "eval.tests.test_commit_filtering.test_max_count_100",
+   "eval.tests.test_output_validation.test_graph_structure_multiple_commits"
+  ],
+  "0b06f4c07ef7": [
+   "tests.test_edge_cases.test_local_flag_excludes_remote_branches",
+   "tests.test_edge_cases.test_model_invalid_name_shows_error",
+   "tests.test_models.test_model_case_sensitivity",
+   "tests.test_models.test_model_flag_with_invalid_model",
+   "tests.test_models.test_model_invalid_name",
+   "tests.test_models.test_model_list_order_stability",
+   "tests.test_models.test_model_list_output",
+   "tests.test_models.test_model_list_with_long_flag",
+   "tests.test_models.test_model_subcommand_with_both_flag_and_arg",
+   "tests.test_models.test_model_unicode_name",
+   "tests.test_models.test_model_very_long_name",
+   "tests.test_options.test_ansi_color_structure_validation",
+   "tests.test_options.test_max_count_with_sparse_flag"
+  ]
+ }
+}

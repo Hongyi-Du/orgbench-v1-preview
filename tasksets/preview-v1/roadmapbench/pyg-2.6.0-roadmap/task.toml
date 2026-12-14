@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "pyg-2.6.0-roadmap"
+description = "pytorch_geometric 2.5.0 → 2.6.0 upgrade"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-pyg-2.6.0-roadmap@sha256:60a5048cc63c59558dcb17cef72ead44eef4e12fb3de87be6d537a45fde398ee"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/ast-grep"
+description = "Rebuild ast-grep/ast-grep from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "ast-grep__ast-grep.dde0fe0"
+repo = "ast-grep/ast-grep"
+commit = "dde0fe0855b9985cb89fc73233da1f4ca6121e33"
+language = "rs"
+difficulty = ""
+tests = 875
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/ast-grep_1776_ast-grep.dde0fe0@sha256:7f9f46132189ce0579d0f8d336114ca10858ca310d059ec3294a0f4cc2d1a524"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/ast-grep_1776_ast-grep.dde0fe0@sha256:7f9f46132189ce0579d0f8d336114ca10858ca310d059ec3294a0f4cc2d1a524"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 7
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "32dd3f20efc3853f85d0702ed5440cae0d7f8366b6b1ae8e4d1021c22a182f37"

@@ -1,0 +1,76 @@
+schema_version = "1.3"
+
+[task]
+name = "lolbench/opentofu_1"
+description = "Implement OpenTofu dual output streams."
+authors = [{ name = "LoLBench maintainers" }]
+keywords = ["lolbench", "coding-agent", "opentofu", "go"]
+
+[metadata]
+instance_id = "opentofu_1"
+source_instance_id = "OpenTofu_PR-3606_dual-output-streams"
+source_slug = "OpenTofu_PR-3606_dual-output-streams"
+docker_slug = "OpenTofu_PR-3606_dual-output-streams"
+dockerhub_image = "smartdub26/lolbench-linux:opentofu_1-1.0.0"
+project = "opentofu"
+repo = "opentofu/opentofu"
+requirement_doc = "https://github.com/opentofu/opentofu/pull/3606"
+pr_link = "https://github.com/opentofu/opentofu/pull/3606"
+base_commit = "6b3119c5c71c0383e356819d8e2dc5fb07fa5bf7"
+merge_commit = "ddc95c8676cc3ab174f56cb836768c8b19d7ebdf"
+test_level = "system"
+source_history_policy = "ancestors-only"
+lolbench_test_modes = ["orig", "aug", "union"]
+default_lolbench_suite = "union"
+canonical_lolbench_suite = "union"
+augmentation_available = true
+verifier_network_policy = "public"
+verifier_network_reason = "The Harbor verifier runs in a separate container and may use network access; migrated LoLBench verifier assets are mounted only in the verifier phase."
+
+[environment]
+workdir = "/workspace/opentofu"
+build_timeout_sec = 3600.0
+docker_image = "smartdub26/lolbench-linux@sha256:3fc97e649a50916f4a9511d3c946fb3429d931ac1f52c4b7bb045b69460d6cbf"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 7200.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+LOLBENCH_SUITE = "union"
+
+[verifier.environment]
+docker_image = "smartdub26/lolbench-linux@sha256:3fc97e649a50916f4a9511d3c946fb3429d931ac1f52c4b7bb045b69460d6cbf"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "cd /workspace/opentofu && { [ -s /logs/artifacts/solution.patch ] || lolbench-submit; }"
+timeout_sec = 900.0
+user = "agent"
+
+[metadata.orgbench_port]
+source = "huggingface.co/datasets/lolbench26/LoLBench"
+revision = "058ab63ebdd62f9e6b5f012f244e6a25abf181c5"
+repository = "/workspace/opentofu"
+forbidden_commits = ["ddc95c8676cc3ab174f56cb836768c8b19d7ebdf"]
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "386c6c8c5fe3bbd112ab531f282827920b5333c435e5220581ffeed4645ac7ce"

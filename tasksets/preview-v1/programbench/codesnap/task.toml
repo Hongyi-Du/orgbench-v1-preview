@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/codesnap"
+description = "Rebuild codesnap-rs/codesnap from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "codesnap-rs__codesnap.f81e4f3"
+repo = "codesnap-rs/codesnap"
+commit = "f81e4f3cc1e7db1bd13f4f6ee5bf8f124c3ada9a"
+language = "rs"
+difficulty = "medium"
+tests = 571
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/codesnap-rs_1776_codesnap.f81e4f3@sha256:4a51b85380e777e21e6f1c6834a1596395265d487bea8a2971fb12bef03d22e7"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/codesnap-rs_1776_codesnap.f81e4f3@sha256:4a51b85380e777e21e6f1c6834a1596395265d487bea8a2971fb12bef03d22e7"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "4f87ae95f3f2f09385b869b1d49f554936d4983e8bd9e25d99e3bc715f19230d"

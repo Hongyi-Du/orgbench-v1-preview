@@ -1,0 +1,9 @@
+{
+ "task": "rhit",
+ "runs": 1,
+ "tests": 817,
+ "left_out": 0,
+ "share_passed": 1.0,
+ "fits": true,
+ "not_passed": {}
+}

@@ -1,0 +1,76 @@
+schema_version = "1.3"
+
+[task]
+name = "lolbench/cpython_12"
+description = "Implement PEP 649 \u2014 Deferred Evaluation of Annotations Using Descriptors."
+authors = [{ name = "LoLBench maintainers" }]
+keywords = ["lolbench", "coding-agent", "cpython", "python"]
+
+[metadata]
+instance_id = "cpython_12"
+source_instance_id = "CPython_PEP-649_Deferred-Evaluation-Of-Annotations-Using-Descriptors_PR-119891"
+source_slug = "CPython_PEP-649_Deferred-Evaluation-Of-Annotations-Using-Descriptors_PR-119891"
+docker_slug = "CPython_PEP-649_Deferred-Evaluation-Of-Annotations-Using-Descriptors_PR-119891"
+dockerhub_image = "smartdub26/lolbench-linux:cpython_12-1.0.0"
+project = "cpython"
+repo = "python/cpython"
+requirement_doc = "https://peps.python.org/pep-0649/"
+pr_link = "https://github.com/python/cpython/pull/119891"
+base_commit = "64e221d7ada8f6c20189035c7e81503f4c914f04"
+merge_commit = "7b7b90d1ce5116f29ad6c8120c0490824baa54e0"
+test_level = "public-api"
+source_history_policy = "ancestors-only"
+lolbench_test_modes = ["orig", "aug", "union"]
+default_lolbench_suite = "union"
+canonical_lolbench_suite = "union"
+augmentation_available = true
+verifier_network_policy = "public"
+verifier_network_reason = "The Harbor verifier runs in a separate container and may use network access; migrated LoLBench verifier assets are mounted only in the verifier phase."
+
+[environment]
+workdir = "/workspace/cpython"
+build_timeout_sec = 3600.0
+docker_image = "smartdub26/lolbench-linux@sha256:2dffaf45a872846fd6b0e61e876797fbac31deb0ccfdd86fd3d7bfe40de7111d"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 7168
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 7200.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+LOLBENCH_SUITE = "union"
+
+[verifier.environment]
+docker_image = "smartdub26/lolbench-linux@sha256:2dffaf45a872846fd6b0e61e876797fbac31deb0ccfdd86fd3d7bfe40de7111d"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 7168
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "cd /workspace/cpython && { [ -s /logs/artifacts/solution.patch ] || lolbench-submit; }"
+timeout_sec = 900.0
+user = "agent"
+
+[metadata.orgbench_port]
+source = "huggingface.co/datasets/lolbench26/LoLBench"
+revision = "058ab63ebdd62f9e6b5f012f244e6a25abf181c5"
+repository = "/workspace/cpython"
+forbidden_commits = ["477f8c6fd438c479994717a105dc961dda6cecda", "7b7b90d1ce5116f29ad6c8120c0490824baa54e0"]
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "905d843ecb17eea934560614557d7020da5d0e369b9b2012e38216b4de7cf734"

@@ -1,0 +1,38 @@
+[
+{
+"path": "environment/Dockerfile",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/rat-0.27.0-roadmap/environment/Dockerfile",
+"sha256": "ce66c62804d6e4fa0e32d3bd14fb5a294d86653d4dc323dd00617656aceae5f9",
+"size": 932
+},
+{
+"path": "instruction.md",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/rat-0.27.0-roadmap/instruction.md",
+"sha256": "6e6a45915a1902af3419a963891a6fda681e3ec8fad0662066fcc9e62a41b13c",
+"size": 9739
+},
+{
+"path": "solution/changes.patch",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/rat-0.27.0-roadmap/solution/changes.patch",
+"sha256": "ff1e3518205a194f5a55a9a9df08515565f2645f2178cf3c1bf402a6794f90bc",
+"size": 155249
+},
+{
+"path": "solution/solve.sh",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/rat-0.27.0-roadmap/solution/solve.sh",
+"sha256": "d61e6747a7cce6ca07b1bb4e9eeddda60dda5a09d25ca131f81ef93be1c488c6",
+"size": 1477
+},
+{
+"path": "tests/test.sh",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/rat-0.27.0-roadmap/tests/test.sh",
+"sha256": "3f89a4a5513f6634867e841d2a4e8c743cd97602fd1594c87c5352edba272089",
+"size": 2046
+},
+{
+"path": "tests/tests_bench.rs",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/rat-0.27.0-roadmap/tests/tests_bench.rs",
+"sha256": "703f32e47235199fb5c7df6d016ce4c824136afbf746eb928657f4fdb46f5b8b",
+"size": 15470
+}
+]

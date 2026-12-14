@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/broot"
+description = "Rebuild Canop/broot from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "canop__broot.d6c798e"
+repo = "Canop/broot"
+commit = "d6c798edbd136dbe5b67566ad74a7daa97e8ae49"
+language = "rs"
+difficulty = "hard"
+tests = 534
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/canop_1776_broot.d6c798e@sha256:42e0a407cff6c68cd2322e8cc72c509b4279116bec3a910c5d716ab2391881ee"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/canop_1776_broot.d6c798e@sha256:42e0a407cff6c68cd2322e8cc72c509b4279116bec3a910c5d716ab2391881ee"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 7
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "27041bd0601961e7b5d18dfb36fbeb34185b03a0df4f345d42181c254d50a0fd"

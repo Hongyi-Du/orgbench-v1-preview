@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/scc"
+description = "Rebuild boyter/scc from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "boyter__scc.515f91c"
+repo = "boyter/scc"
+commit = "515f91c0816e47f420323755706859d4b2796bfa"
+language = "go"
+difficulty = ""
+tests = 458
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/boyter_1776_scc.515f91c@sha256:9712191bf631992ff8f8ee2874dc52be9f5444e34f64a1469b9faa0d4b9f284a"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/boyter_1776_scc.515f91c@sha256:9712191bf631992ff8f8ee2874dc52be9f5444e34f64a1469b9faa0d4b9f284a"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 8
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "2fc53e077fe17b1a4e2aa497098f90099b7bbf771efff5f0e87623ffdb3c60f8"

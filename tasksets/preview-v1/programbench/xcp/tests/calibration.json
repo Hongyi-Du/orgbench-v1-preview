@@ -1,0 +1,9 @@
+{
+ "task": "xcp",
+ "runs": 1,
+ "tests": 1184,
+ "left_out": 9,
+ "share_passed": 0.9924,
+ "fits": true,
+ "not_passed": {}
+}

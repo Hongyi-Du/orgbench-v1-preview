@@ -1,0 +1,15 @@
+{
+ "task": "tparse",
+ "runs": 1,
+ "tests": 425,
+ "left_out": 3,
+ "share_passed": 0.9929,
+ "fits": true,
+ "not_passed": {
+  "f2d92adaccd5": [
+   "eval.tests.test_edge_cases.test_skip_with_coverage_data",
+   "eval.tests.test_parsing.test_parse_coverage_data",
+   "eval.tests.test_summary_table.test_summary_coverage_column"
+  ]
+ }
+}

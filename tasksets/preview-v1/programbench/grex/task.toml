@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/grex"
+description = "Rebuild pemistahl/grex from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "pemistahl__grex.fa3e8ed"
+repo = "pemistahl/grex"
+commit = "fa3e8ed71c43ea92f9f0e43ab31e1c82d006d5dd"
+language = "rs"
+difficulty = "medium"
+tests = 1312
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/pemistahl_1776_grex.fa3e8ed@sha256:6a43ae6468ea23da191483471e3de5ea839e3199a15f9ae56fc2afa02687aa66"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/pemistahl_1776_grex.fa3e8ed@sha256:6a43ae6468ea23da191483471e3de5ea839e3199a15f9ae56fc2afa02687aa66"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "d28234c4bb7ffd9cc2d1b21942061662374ea48983b7aabe0c1f86d66fb463c3"

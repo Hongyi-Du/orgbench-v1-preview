@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "glz-3.0.0-roadmap"
+description = "Upgrade from v2.9.5 to v3.0.0: unified reflection architecture, escaped key registration, and unicode key conversion option"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-glz-3.0.0-roadmap@sha256:5a644c408e59ce2e365390718feb1c678809acfc47686808663aaa126101595f"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

@@ -1,0 +1,116 @@
+[
+{
+"path": "environment/Dockerfile",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/environment/Dockerfile",
+"sha256": "2cb793c15bb9cb7710c8ed0b09e63cc6f31ff16240793da85c755e9986f42bc4",
+"size": 3391
+},
+{
+"path": "environment/docker-compose.yaml",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/environment/docker-compose.yaml",
+"sha256": "dfd79201e6da19fa738a8f5d7e7c829a3ff573d7637ebfb6044422219a7ccb0a",
+"size": 43
+},
+{
+"path": "environment/lolbench-submit",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/environment/lolbench-submit",
+"sha256": "ab82e539e98d7848ab6be69eb9efedad32e62013c01f71f3935dfc0bfad6eb7a",
+"size": 1379
+},
+{
+"path": "environment/metadata.json",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/environment/metadata.json",
+"sha256": "b9afea3235ae4406dcba63a5125a8b31513c8b882429b5aec6ef6b37a854478f",
+"size": 810
+},
+{
+"path": "environment/source_audit.json",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/environment/source_audit.json",
+"sha256": "c0402feeb950159bec0b5300ef97de9ef92abcc14d2d2837b03fb9fd5b33dacc",
+"size": 364
+},
+{
+"path": "solution/solution.patch",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/solution/solution.patch",
+"sha256": "530dc9486ca311635e17a114ab4d12c590b31aad73b323059bf7e9adf5739678",
+"size": 84802
+},
+{
+"path": "solution/solve.sh",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/solution/solve.sh",
+"sha256": "ada30f091b5e66b8f5376f5b030d6377ffd3afcc6e5f1dca87c0e83f51d0102f",
+"size": 152
+},
+{
+"path": "tests/docker-compose.yaml",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/docker-compose.yaml",
+"sha256": "e6885ca38cc4526581492d62d11d7416a3962fe9035d36a0b4dd4fec077a80bc",
+"size": 344
+},
+{
+"path": "tests/private/eval_tests.patch",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/eval_tests.patch",
+"sha256": "910d2a015739c04bbf38ddc487d1348d673d439c8de970aafbb9cf96a6e35a2e",
+"size": 18912
+},
+{
+"path": "tests/private/eval_tests_aug.patch",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/eval_tests_aug.patch",
+"sha256": "459946735520e75aeb77cf449c4e8b8aa2eb3e512694ee49be9dc4beb7db4433",
+"size": 26560
+},
+{
+"path": "tests/private/f2p.txt",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/f2p.txt",
+"sha256": "18396c935e817576afa5c6ab181bdcd9c782014d503124bf7fbd8f001294b77f",
+"size": 50
+},
+{
+"path": "tests/private/f2p_aug.txt",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/f2p_aug.txt",
+"sha256": "9d605feecfebe106d569e531c36a96a9ab3d2dc6e6fcda743d2f680031a2104c",
+"size": 534
+},
+{
+"path": "tests/private/omitted.patch",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/omitted.patch",
+"sha256": "2caf3630eca2f5de43b15bdfcfbc765daee452fd1f50c30ba31a477dbd7fd0f8",
+"size": 17059
+},
+{
+"path": "tests/private/p2p.txt",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/p2p.txt",
+"sha256": "9dad72fb16abf3354a6ffb45e700a1af00d99ed36129ea483f81d153efb51c59",
+"size": 2295
+},
+{
+"path": "tests/private/p2p_aug.txt",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/p2p_aug.txt",
+"sha256": "16dde912b12dd67dbb848b82fd71f185a29117ce747354fc900ab6a325f358fa",
+"size": 204
+},
+{
+"path": "tests/private/run_tests.sh",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/run_tests.sh",
+"sha256": "1128d0401ae3ea6039755e6cd7feeb769ade5c18c45216a0b082f5d91ebec394",
+"size": 14675
+},
+{
+"path": "tests/private/spec.json",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/private/spec.json",
+"sha256": "68e98579294f6b37bcd95b8e2d2e187c15e8808986a76cb331f7a70594a35252",
+"size": 19786
+},
+{
+"path": "tests/report_to_reward.py",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/report_to_reward.py",
+"sha256": "e9581d68ff743565abd67cf27ee87205e3116744e76d005f97dd430dcce31f52",
+"size": 2963
+},
+{
+"path": "tests/test.sh",
+"url": "https://huggingface.co/datasets/lolbench26/LoLBench/resolve/058ab63ebdd62f9e6b5f012f244e6a25abf181c5/vitess_1/tests/test.sh",
+"sha256": "521986f11a29151c4812e04b1c5fd0be914c5a58ad8730b8120448da19220bbb",
+"size": 1282
+}
+]

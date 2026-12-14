@@ -1,0 +1,32 @@
+[
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/Vdp2CompositeConductorWaring.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/Vdp2CompositeConductorWaring.lean",
+"sha256": "a704ad5a12289dd90976c2d8bbdf46cd643b09b7c96e3b36d0ec76bc47583d9c",
+"size": 51913
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/Vdp2L2BilinearMaster.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/Vdp2L2BilinearMaster.lean",
+"sha256": "bdcfea1a373c26d9fa164122db6b3313c0d5b2bc04e085172dfb160fd7a76cb4",
+"size": 8954
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/VdpBAdicInverseDigitStep.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/VdpBAdicInverseDigitStep.lean",
+"sha256": "9da14ef7f644125231c67b529f491aed53a1024d36e4fa9b35bd91b8974d93f9",
+"size": 8066
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/VdpMidpointLinearization.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/VdpMidpointLinearization.lean",
+"sha256": "5fb8b570fb3adae49df4136f602b0bac84fdab15691dce4c7d6758e0ccfd5873",
+"size": 5146
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/VdpPairingStepContraction.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/VdpPairingStepContraction.lean",
+"sha256": "244b3bf5f98c08b26e1603a6c54a5a0254f56ef90371f2f6ebe54612a96d5d62",
+"size": 9844
+}
+]

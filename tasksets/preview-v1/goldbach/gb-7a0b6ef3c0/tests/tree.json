@@ -1,0 +1,38 @@
+{
+ "tree": "gb-7a0b6ef3c0",
+ "root": "L-goldbach-poly-noetherian-two-irreducibles",
+ "remove": [],
+ "nodes": [
+  {
+   "id": "L-goldbach-poly-int-linear-two-irreducibles",
+   "module": "Conjectures.Goldbach.PolyIntLinearTwoIrreducibles",
+   "file": "Conjectures/Goldbach/PolyIntLinearTwoIrreducibles.lean",
+   "statement": "by\n    classical\n    exact ∀ f : Polynomial ℤ, f.degree = 1 →\n      ∃ g h : Polynomial ℤ, Irreducible g ∧ Irreducible h ∧\n        g.degree = 1 ∧ h.degree = 1 ∧ f = g + h",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\n\ntheorem Conjectures.Goldbach.PolyIntLinearTwoIrreducibles : (by\n    classical\n    exact ∀ f : Polynomial ℤ, f.degree = 1 →\n      ∃ g h : Polynomial ℤ, Irreducible g ∧ Irreducible h ∧\n        g.degree = 1 ∧ h.degree = 1 ∧ f = g + h) := by\n  sorry\n",
+   "depends_on": [],
+   "statement_file": "01.lean"
+  },
+  {
+   "id": "L-goldbach-poly-int-two-irreducibles",
+   "module": "Conjectures.Goldbach.PolyIntTwoIrreducibles",
+   "file": "Conjectures/Goldbach/PolyIntTwoIrreducibles.lean",
+   "statement": "by\n    classical\n    exact ∀ f : Polynomial ℤ, 1 ≤ f.degree →\n      ∃ g h : Polynomial ℤ, Irreducible g ∧ Irreducible h ∧\n        g.degree = f.degree ∧ h.degree = f.degree ∧ f = g + h",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\nimport Conjectures.Goldbach.PolyIntLinearTwoIrreducibles\n\ntheorem Conjectures.Goldbach.PolyIntTwoIrreducibles : (by\n    classical\n    exact ∀ f : Polynomial ℤ, 1 ≤ f.degree →\n      ∃ g h : Polynomial ℤ, Irreducible g ∧ Irreducible h ∧\n        g.degree = f.degree ∧ h.degree = f.degree ∧ f = g + h) := by\n  sorry\n",
+   "depends_on": [
+    "Conjectures.Goldbach.PolyIntLinearTwoIrreducibles"
+   ],
+   "statement_file": "02.lean"
+  },
+  {
+   "id": "L-goldbach-poly-noetherian-two-irreducibles",
+   "module": "Conjectures.Goldbach.PolyNoetherianTwoIrreducibles",
+   "file": "Conjectures/Goldbach/PolyNoetherianTwoIrreducibles.lean",
+   "statement": "by\n    classical\n    exact ∀ (R : Type) [CommRing R] [IsDomain R] [IsNoetherianRing R],\n      (∃ m : ℕ → Ideal R, (∀ k, (m k).IsMaximal) ∧ Function.Injective m) →\n      ∀ f : Polynomial R, 1 ≤ f.degree →\n        ∃ g h : Polynomial R, Irreducible g ∧ Irreducible h ∧\n          g.degree = f.degree ∧ h.degree = f.degree ∧ f = g + h",
+   "stub": "import Mathlib\nimport ResearchSupport.Defs\nimport Conjectures.Goldbach.PolyIntTwoIrreducibles\n\ntheorem Conjectures.Goldbach.PolyNoetherianTwoIrreducibles : (by\n    classical\n    exact ∀ (R : Type) [CommRing R] [IsDomain R] [IsNoetherianRing R],\n      (∃ m : ℕ → Ideal R, (∀ k, (m k).IsMaximal) ∧ Function.Injective m) →\n      ∀ f : Polynomial R, 1 ≤ f.degree →\n        ∃ g h : Polynomial R, Irreducible g ∧ Irreducible h ∧\n          g.degree = f.degree ∧ h.degree = f.degree ∧ f = g + h) := by\n  sorry\n",
+   "depends_on": [
+    "Conjectures.Goldbach.PolyIntTwoIrreducibles"
+   ],
+   "statement_file": "03.lean"
+  }
+ ]
+}

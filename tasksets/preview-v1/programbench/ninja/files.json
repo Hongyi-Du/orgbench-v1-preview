@@ -1,0 +1,224 @@
+[
+{
+"path": "tests/ATTRIBUTION.md",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/ATTRIBUTION.md",
+"sha256": "383d3df7b23686663246f61ce2d4f3104bd3d67558bf6121f2e34f8a2e020bc3",
+"size": 468
+},
+{
+"path": "tests/LICENSE",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/LICENSE",
+"sha256": "eb7e9ab9690124c5c9f42bdc81383d886a3dede26345b6ed15bbad7caf81f7ea",
+"size": 11358
+},
+{
+"path": "tests/groups/0f64b6f5d88b.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/0f64b6f5d88b.tar.gz",
+"sha256": "a2f62a546a42796502f72471c17d04f9bccde6089d41528602389a3050b20dc5",
+"size": 349701
+},
+{
+"path": "tests/groups/346faa0164c5.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/346faa0164c5.tar.gz",
+"sha256": "ad3eec9506b6da7d9731671151b40a9f7e60b974e1ef14e11be9b5d020cf2f6a",
+"size": 296554
+},
+{
+"path": "tests/groups/370e7de6c46b.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/370e7de6c46b.tar.gz",
+"sha256": "4da2e4e8e0530222453f3c456f92c7e9f85a60b0abe5620289f10ec4da6166cb",
+"size": 302039
+},
+{
+"path": "tests/groups/3ca3ae9cb669.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/3ca3ae9cb669.tar.gz",
+"sha256": "26956643f05efc6736dec3b2089cb0643601469761ce8c0e5752877e3fd2740b",
+"size": 296079
+},
+{
+"path": "tests/groups/470d1be7dca2.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/470d1be7dca2.tar.gz",
+"sha256": "85962b76f9c700936deb46dcf0926d1702225cad4eac18c03082f731da7ffbd6",
+"size": 312591
+},
+{
+"path": "tests/groups/47d26601bd52.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/47d26601bd52.tar.gz",
+"sha256": "604763f98b39dafc1bea85640d0a3e7156843ed493fa5bda9bc99b779e537933",
+"size": 295973
+},
+{
+"path": "tests/groups/4f1adf8644e5.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/4f1adf8644e5.tar.gz",
+"sha256": "f46eb46c557d7df453206a090c339379c3007064c561b7ea47b0fd5c2cc74ad5",
+"size": 51959867
+},
+{
+"path": "tests/groups/5ee94aa606bc.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/5ee94aa606bc.tar.gz",
+"sha256": "41746e9ae2a57d194ec1e3ae67c8da331996b7bc4940736fbd7c53a0f3ea2cf3",
+"size": 297508
+},
+{
+"path": "tests/groups/7fa649ab1be5.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/7fa649ab1be5.tar.gz",
+"sha256": "d37762b6539d55088dc9f6cab4118561ab6bd078625d94912fa8024b6c0e0cea",
+"size": 293149
+},
+{
+"path": "tests/groups/bd2c312c2869.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/bd2c312c2869.tar.gz",
+"sha256": "ecfedb090c9080be8ea6f57b448741efeb393a114799415ab24f61f17e4165e8",
+"size": 298656
+},
+{
+"path": "tests/groups/c2acb379c244.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/c2acb379c244.tar.gz",
+"sha256": "5891cfb696f1c5a97ec24428b889bcd1b1bdf312ea9905550d91b5a80374e283",
+"size": 293308
+},
+{
+"path": "tests/groups/c8cbe415e02d.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/c8cbe415e02d.tar.gz",
+"sha256": "57c6597a2fe8dd9fbc5d02cfdd3ef9a92d89565fd25d58318f5873cf668d239e",
+"size": 294970
+},
+{
+"path": "tests/groups/d9239cbe3771.tar.gz",
+"url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/resolve/5954a1957b5e0d770ec2c5523506abd212806315/ninja-build__ninja.cc60300/tests/d9239cbe3771.tar.gz",
+"sha256": "b676f84ba9ad6e02b8acb60d0eb6899f69354a37805a6e059eb9a5764ba592eb",
+"size": 293553
+},
+{
+"path": "tests/wheels/beautifulsoup4-4.15.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl",
+"sha256": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9",
+"size": 109924
+},
+{
+"path": "tests/wheels/certifi-2026.11.20-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+"sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+"size": 127913
+},
+{
+"path": "tests/wheels/charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+"url": "https://files.pythonhosted.org/packages/78/60/6a73c07dfefc15b909895383e1d01ea98ebb064d57621f6b9d8d4e606e4e/charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+"sha256": "b6dad86d938104f9d43404029e5fc8392f82762d171933be4f192a6008bffa53",
+"size": 263930
+},
+{
+"path": "tests/wheels/exceptiongroup-1.3.2-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/a0/7d/0fb19ccdf794c448141461180d5992c50402f69f8515a801bfac7ad65f45/exceptiongroup-1.3.2-py3-none-any.whl",
+"sha256": "41c6a70dfec22050d3d8b43386b059a4dc0bca3f3d40a40971cb206fff1785af",
+"size": 16854
+},
+{
+"path": "tests/wheels/execnet-2.1.2-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/ab/84/02fc1827e8cdded4aa65baef11296a9bbe595c474f0d6d758af082d849fd/execnet-2.1.2-py3-none-any.whl",
+"sha256": "67fba928dd5a544b783f6056f449e5e3931a5c378b128bc18501f7ea79e296ec",
+"size": 40708
+},
+{
+"path": "tests/wheels/idna-3.22-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+"sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+"size": 70668
+},
+{
+"path": "tests/wheels/iniconfig-2.3.1-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl",
+"sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+"size": 7552
+},
+{
+"path": "tests/wheels/packaging-26.4-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+"sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+"size": 140049
+},
+{
+"path": "tests/wheels/pip-26.3.1-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/81/58/267b69da183283de67d6f1567dca30b7725f556a5a96451a096e426097e4/pip-26.3.1-py3-none-any.whl",
+"sha256": "5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb",
+"size": 1951159
+},
+{
+"path": "tests/wheels/pluggy-1.7.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl",
+"sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+"size": 27082
+},
+{
+"path": "tests/wheels/pygments-2.21.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl",
+"sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+"size": 1250147
+},
+{
+"path": "tests/wheels/pytest-9.2.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl",
+"sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+"size": 411776
+},
+{
+"path": "tests/wheels/pytest_dependency-0.6.1.tar.gz",
+"url": "https://files.pythonhosted.org/packages/c2/ea/84509533e0f6477960b8a9179d240d93c909c6543e4dd8209932026d7815/pytest_dependency-0.6.1.tar.gz",
+"sha256": "246c24d2a5fc743a942cec4408853640e56a05ba58d46e5b213a1d4b738a2464",
+"size": 20837
+},
+{
+"path": "tests/wheels/pytest_rerunfailures-16.4-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/ce/93/3cdcc4033444e822e01b573414b03fd37fd5533070c750477b8f5fa5224b/pytest_rerunfailures-16.4-py3-none-any.whl",
+"sha256": "f69b5beb39622c90d1e44bd945d826eff6db545dcf0b68f52b7e4ad15eaf6d6c",
+"size": 16955
+},
+{
+"path": "tests/wheels/pytest_timeout-2.4.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/fa/b6/3127540ecdf1464a00e5a01ee60a1b09175f6913f0644ac748494d9c4b21/pytest_timeout-2.4.0-py3-none-any.whl",
+"sha256": "c42667e5cdadb151aeb5b26d114aff6bdf5a907f176a007a30b940d3d865b5c2",
+"size": 14382
+},
+{
+"path": "tests/wheels/pytest_xdist-3.9.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/65/9e/9993bf7c539a34201a31328348358bab41816f938a448eb59f25b31a2f73/pytest_xdist-3.9.0-py3-none-any.whl",
+"sha256": "e382b84c0dbd00d6183b03ca2e10a1f39778e0fadc9f36a50096417bbb577186",
+"size": 48406
+},
+{
+"path": "tests/wheels/requests-2.34.2-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+"sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+"size": 73075
+},
+{
+"path": "tests/wheels/setuptools-84.2.1-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+"sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+"size": 876263
+},
+{
+"path": "tests/wheels/soupsieve-2.10-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/66/87/5ed59e1d0290564e2027ed066c52b059892c4637741337fc0967183c8d4d/soupsieve-2.10-py3-none-any.whl",
+"sha256": "8596eb8967d744174820280fa62b4542a2e955bfaccca73ed8a13c6eb8e9b502",
+"size": 38019
+},
+{
+"path": "tests/wheels/tomli-2.5.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/60/3f/3e3f8fd0919249b0200c80fbc4f9a1e70be19f9883da71dfb7f8b9ab8aca/tomli-2.5.0-py3-none-any.whl",
+"sha256": "32a7b79ac57a2e83670ce329ccf675798bc5a2094783a63676866b70503f2e2b",
+"size": 14765
+},
+{
+"path": "tests/wheels/typing_extensions-4.16.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+"sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+"size": 45571
+},
+{
+"path": "tests/wheels/urllib3-2.8.0-py3-none-any.whl",
+"url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
+"sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+"size": 135717
+}
+]

@@ -1,0 +1,13 @@
+{
+ "task": "parqeye",
+ "runs": 1,
+ "tests": 479,
+ "left_out": 1,
+ "share_passed": 0.9979,
+ "fits": true,
+ "not_passed": {
+  "0b731ce2b49c": [
+   "tests.test_error_handling.test_directory_instead_of_file"
+  ]
+ }
+}

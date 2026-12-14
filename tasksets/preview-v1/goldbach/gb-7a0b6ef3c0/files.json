@@ -1,0 +1,20 @@
+[
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/PolyIntLinearTwoIrreducibles.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/PolyIntLinearTwoIrreducibles.lean",
+"sha256": "5aafab536102e9bbd00ba93ee18be0acc411f5f42f72232d7e8df75e26fbcc59",
+"size": 1769
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/PolyIntTwoIrreducibles.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/PolyIntTwoIrreducibles.lean",
+"sha256": "298a447b5a1ddd76dd1f03d09870ea47ce15d8264a4985666d00b6713516f6ca",
+"size": 15049
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/PolyNoetherianTwoIrreducibles.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/PolyNoetherianTwoIrreducibles.lean",
+"sha256": "e0ef8cdfc9987f4c73b9490f535dc999b3d35b0dc7655a3091d4b9db9cbb9d97",
+"size": 27512
+}
+]

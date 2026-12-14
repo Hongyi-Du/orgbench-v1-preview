@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/samtools"
+description = "Rebuild samtools/samtools from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "samtools__samtools.aa823b5"
+repo = "samtools/samtools"
+commit = "aa823b5a608f33a3e5311dc0eec587dd00661420"
+language = "c"
+difficulty = ""
+tests = 1425
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/samtools_1776_samtools.aa823b5@sha256:84075d383bf6739b03ac126f170445f319155038cdfaa8aaf7ddaad8ed36bccc"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/samtools_1776_samtools.aa823b5@sha256:84075d383bf6739b03ac126f170445f319155038cdfaa8aaf7ddaad8ed36bccc"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 7
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "18be9b2d3fed75a5e81e3684c585318f726efb26d138196ecdb61e6092e37d67"

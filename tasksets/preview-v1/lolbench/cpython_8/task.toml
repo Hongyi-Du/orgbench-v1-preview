@@ -1,0 +1,76 @@
+schema_version = "1.3"
+
+[task]
+name = "lolbench/cpython_8"
+description = "Implement PEP 701 \u2014 Syntactic formalization of f-strings."
+authors = [{ name = "LoLBench maintainers" }]
+keywords = ["lolbench", "coding-agent", "cpython", "python"]
+
+[metadata]
+instance_id = "cpython_8"
+source_instance_id = "CPython_PEP-701_Syntactic-formalization-of-f-strings_PR-102855"
+source_slug = "CPython_PEP-701_Syntactic-formalization-of-f-strings_PR-102855"
+docker_slug = "CPython_PEP-701_Syntactic-formalization-of-f-strings_PR-102855"
+dockerhub_image = "smartdub26/lolbench-linux:cpython_8-1.0.0"
+project = "cpython"
+repo = "python/cpython"
+requirement_doc = "https://peps.python.org/pep-0701/"
+pr_link = "https://github.com/python/cpython/pull/102855"
+base_commit = "a6b07b5a345f7f54ee9f6d75e81d2fb55971b35c"
+merge_commit = "1ef61cf71a218c71860ff6aecf0fd51edb8b65dc"
+test_level = "public-api"
+source_history_policy = "ancestors-only"
+lolbench_test_modes = ["orig", "aug", "union"]
+default_lolbench_suite = "union"
+canonical_lolbench_suite = "union"
+augmentation_available = true
+verifier_network_policy = "public"
+verifier_network_reason = "The Harbor verifier runs in a separate container and may use network access; migrated LoLBench verifier assets are mounted only in the verifier phase."
+
+[environment]
+workdir = "/workspace/cpython"
+build_timeout_sec = 3600.0
+docker_image = "smartdub26/lolbench-linux@sha256:15cb16a79df2bac865b3c3f350a5d49009fa513237d3ad1d29077ba6e4890b4b"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 7168
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 7200.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+LOLBENCH_SUITE = "union"
+
+[verifier.environment]
+docker_image = "smartdub26/lolbench-linux@sha256:15cb16a79df2bac865b3c3f350a5d49009fa513237d3ad1d29077ba6e4890b4b"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 7168
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "cd /workspace/cpython && { [ -s /logs/artifacts/solution.patch ] || lolbench-submit; }"
+timeout_sec = 900.0
+user = "agent"
+
+[metadata.orgbench_port]
+source = "huggingface.co/datasets/lolbench26/LoLBench"
+revision = "058ab63ebdd62f9e6b5f012f244e6a25abf181c5"
+repository = "/workspace/cpython"
+forbidden_commits = ["13f942ac16ef53d2c7add6f299eddcaf9ad0dda5", "1ef61cf71a218c71860ff6aecf0fd51edb8b65dc"]
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "7309741110b12c5ee893942608d034859cd074ab838433c515d0b9063f2da8c8"

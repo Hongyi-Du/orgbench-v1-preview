@@ -1,0 +1,33 @@
+{
+ "task": "xh",
+ "runs": 1,
+ "tests": 1171,
+ "left_out": 21,
+ "share_passed": 0.9821,
+ "fits": true,
+ "not_passed": {
+  "06aaf86cdfa9": [
+   "tests.test_error_reporting.test_http_404_exit_code_4",
+   "tests.test_error_reporting.test_http_500_exit_code_5",
+   "tests.test_error_reporting.test_multiple_4xx_status_codes_all_exit_4",
+   "tests.test_error_reporting.test_multiple_5xx_status_codes_all_exit_5",
+   "tests.test_error_reporting.test_redirect_count_boundary_at_limit",
+   "tests.test_error_reporting.test_timeout_error_exit_code_2",
+   "tests.test_error_reporting.test_timeout_with_connect_timeout_flag",
+   "tests.test_error_reporting.test_too_many_redirects_exit_code_6",
+   "tests.test_http_features.test_accept_encoding_header_automatic",
+   "tests.test_http_features.test_check_status_default_enabled",
+   "tests.test_http_features.test_cross_scheme_redirect_http_to_https",
+   "tests.test_http_features.test_download_flag_enables_follow_automatically",
+   "tests.test_http_features.test_http_version_1_0",
+   "tests.test_http_features.test_http_version_1_1_default",
+   "tests.test_http_features.test_relative_redirect_location",
+   "tests.test_http_features.test_status_code_4xx_with_check_status",
+   "tests.test_http_features.test_status_code_5xx_with_check_status",
+   "tests.test_http_features.test_status_code_without_check_status",
+   "tests.test_http_features.test_stream_flag_chunked_transfer",
+   "tests.test_http_features.test_zero_timeout_means_no_timeout",
+   "tests.test_request_basics.test_https_url_scheme"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+[
+{
+"path": "environment/Dockerfile",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/environment/Dockerfile",
+"sha256": "b6cd76e598846562922c3ef99a686326860c4df0dad367f1244f0989d85aa9aa",
+"size": 368
+},
+{
+"path": "instruction.md",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/instruction.md",
+"sha256": "2d6d250a8fe0e6929d59d854123fca6ad4a5178fbd73d7cb1c9afdde3547e7fc",
+"size": 10991
+},
+{
+"path": "solution/changes.patch",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/solution/changes.patch",
+"sha256": "315084ddbece9ba8adf58515acaa76a645f6db8ce72286fe908c23917c9b6019",
+"size": 99962
+},
+{
+"path": "solution/solve.sh",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/solution/solve.sh",
+"sha256": "407a1ef2431cd622db8e3889cdff3047b89ca44949cb0091c27cddab8b5873e9",
+"size": 54
+},
+{
+"path": "tests/test.sh",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/tests/test.sh",
+"sha256": "747440fe9377677bf389a68ab3444f8daf3d834b296bf4ceb02d5067b6e7127a",
+"size": 1911
+},
+{
+"path": "tests/test_01_bulk_submission.cpp",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/tests/test_01_bulk_submission.cpp",
+"sha256": "af5dc14a59b0e59676126027863f0de46a23c045ff749bb58ef5016504869be8",
+"size": 5543
+},
+{
+"path": "tests/test_02_move_only_function.cpp",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/tests/test_02_move_only_function.cpp",
+"sha256": "3b8e0c35f4bd63fa4407ce1b3bb2a19df03576f278ea5ce38eb3cf140ed66ff6",
+"size": 5005
+},
+{
+"path": "tests/test_03_enum_class_tp.cpp",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/tests/test_03_enum_class_tp.cpp",
+"sha256": "75742f496737321619055762c9d8d15ee484458bc9ada20a059fc91e10129876",
+"size": 5299
+},
+{
+"path": "tests/test_04_wait_until_clock.cpp",
+"url": "https://huggingface.co/datasets/UnipatAI/RoadmapBench/resolve/59184e779909300a5a0150b06b945d39da81a099/tpl-5.1.0-roadmap/tests/test_04_wait_until_clock.cpp",
+"sha256": "b27b269e5b6bf6f9230da75e8cec18ff898d3936cc1989334391f5ac84389a3c",
+"size": 4779
+}
+]

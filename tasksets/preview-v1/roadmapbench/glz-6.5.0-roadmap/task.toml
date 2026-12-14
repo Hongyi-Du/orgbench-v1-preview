@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "glz-6.5.0-roadmap"
+description = "Implement streaming I/O support, TOML datetime types, and linear search option"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-glz-6.5.0-roadmap@sha256:c4218321d72543dcb0e8e713d0c607cd5e6d42fb5ed4bc4cc1b38be5dc1671f7"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

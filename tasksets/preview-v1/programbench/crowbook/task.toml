@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/crowbook"
+description = "Rebuild crowdagger/crowbook from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "crowdagger__crowbook.ea214d7"
+repo = "crowdagger/crowbook"
+commit = "ea214d75469357d305594e879124c57af9843849"
+language = "rs"
+difficulty = "medium"
+tests = 807
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/crowdagger_1776_crowbook.ea214d7@sha256:101ae969bc8831f9a8a1c20794a3f48ee6becaaca2669235ef9da9fc2fbd964b"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/crowdagger_1776_crowbook.ea214d7@sha256:101ae969bc8831f9a8a1c20794a3f48ee6becaaca2669235ef9da9fc2fbd964b"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 6
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "f13829727ac9de2c522ad3f79a01fc0634deba45e7b305e1fb099f0ee4231d26"

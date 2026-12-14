@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/run"
+description = "Rebuild Esubaalew/run from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "esubaalew__run.0fb9dec"
+repo = "Esubaalew/run"
+commit = "0fb9dec5f5ab862ec7edf13f5b5ccf0cc87f3a79"
+language = "rs"
+difficulty = "medium"
+tests = 1212
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/esubaalew_1776_run.0fb9dec@sha256:b94f4bb708d437e029ff82a932f421deb762a977739ba428ebbc55681ddbb410"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/esubaalew_1776_run.0fb9dec@sha256:b94f4bb708d437e029ff82a932f421deb762a977739ba428ebbc55681ddbb410"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "d5edc90b1c16daa0a98d2333dba6ae0227c1b8410e5f675c5be7dac3a5e1ab79"

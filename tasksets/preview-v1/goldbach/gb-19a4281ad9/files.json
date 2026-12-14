@@ -1,0 +1,20 @@
+[
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenMovingFixedFrequencyCorrection.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenMovingFixedFrequencyCorrection.lean",
+"sha256": "338a8e106ec2c76f6ad076c04d364f5a7056b0f3a9ae1e141b20f4f08b3f9d4b",
+"size": 34102
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenMovingMellinEnvelope.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenMovingMellinEnvelope.lean",
+"sha256": "43cd3380d54d6c1b9bc05fd1540dbba7c7a664bd07608ec27fabdd7e7c90da96",
+"size": 43237
+},
+{
+"path": "solution/answer.tar.gz!lean/Conjectures/Goldbach/FixedEvenMovingWeightedExceptionalMeasure.lean",
+"url": "https://raw.githubusercontent.com/CGandGameEngineLearner/goldbach-proofs/dad2881e1598894d36fc555ea15650d76770f461/lean/Conjectures/Goldbach/FixedEvenMovingWeightedExceptionalMeasure.lean",
+"sha256": "b9b0afcbe3643c561980b8d4f8d202332ac69599a5517094d7d1c27a5560fcf8",
+"size": 9474
+}
+]

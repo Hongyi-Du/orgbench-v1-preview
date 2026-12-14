@@ -1,0 +1,76 @@
+schema_version = "1.3"
+
+[task]
+name = "lolbench/datafusion_2"
+description = "Implement Apache DataFusion."
+authors = [{ name = "LoLBench maintainers" }]
+keywords = ["lolbench", "coding-agent", "apache", "datafusion", "rust"]
+
+[metadata]
+instance_id = "datafusion_2"
+source_instance_id = "Apache-DataFusion_Extension-Type-Registry_PR-20312"
+source_slug = "Apache-DataFusion_Extension-Type-Registry_PR-20312"
+docker_slug = "Apache-DataFusion_Extension-Type-Registry_PR-20312"
+dockerhub_image = "smartdub26/lolbench-linux:datafusion_2-1.0.0"
+project = "datafusion"
+repo = "apache/datafusion"
+requirement_doc = "https://github.com/apache/datafusion/pull/20312"
+pr_link = "https://github.com/apache/datafusion/pull/20312"
+base_commit = "5fccac12cc6cfa2c10ce231f8486896f0e3fc115"
+merge_commit = "36ea22784b56ca3a2e0c5edd3e2df2ceaac3ca65"
+test_level = "system"
+source_history_policy = "ancestors-only"
+lolbench_test_modes = ["orig", "aug", "union"]
+default_lolbench_suite = "union"
+canonical_lolbench_suite = "union"
+augmentation_available = true
+verifier_network_policy = "public"
+verifier_network_reason = "The Harbor verifier runs in a separate container and may use network access; migrated LoLBench verifier assets are mounted only in the verifier phase."
+
+[environment]
+workdir = "/workspace/datafusion"
+build_timeout_sec = 3600.0
+docker_image = "smartdub26/lolbench-linux@sha256:8d7f33d342ca9c21d4932ff8f6cae0a1ba49475e724b924d4b6b24f6d9a56a23"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 14336
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 3600.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+LOLBENCH_SUITE = "union"
+
+[verifier.environment]
+docker_image = "smartdub26/lolbench-linux@sha256:8d7f33d342ca9c21d4932ff8f6cae0a1ba49475e724b924d4b6b24f6d9a56a23"
+network_mode = "no-network"
+os = "linux"
+cpus = 4
+memory_mb = 14336
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "cd /workspace/datafusion && { [ -s /logs/artifacts/solution.patch ] || lolbench-submit; }"
+timeout_sec = 900.0
+user = "agent"
+
+[metadata.orgbench_port]
+source = "huggingface.co/datasets/lolbench26/LoLBench"
+revision = "058ab63ebdd62f9e6b5f012f244e6a25abf181c5"
+repository = "/workspace/datafusion"
+forbidden_commits = ["36ea22784b56ca3a2e0c5edd3e2df2ceaac3ca65"]
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "112e0d0b86cb367c9d8fe2c1bdb6964339c3e86b335d3f40d017d3fa77605e5d"

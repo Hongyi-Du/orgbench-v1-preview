@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/halite"
+description = "Rebuild HaliteChallenge/Halite from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "halitechallenge__halite.822cfb6"
+repo = "HaliteChallenge/Halite"
+commit = "822cfb6938437ae8fd607dc5cc0d1b5a62394289"
+language = "cpp"
+difficulty = "medium"
+tests = 275
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/halitechallenge_1776_halite.822cfb6@sha256:61d56c66d171ae71237dcc5fc2124f0d26c1e544831892e30f90619365911333"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/halitechallenge_1776_halite.822cfb6@sha256:61d56c66d171ae71237dcc5fc2124f0d26c1e544831892e30f90619365911333"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "7b0b25c84872aed5f83c191252208fa01760872f9bba91649bf642d459027d51"

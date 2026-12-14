@@ -1,0 +1,25 @@
+{
+ "task": "git-trim",
+ "runs": 1,
+ "tests": 509,
+ "left_out": 13,
+ "share_passed": 0.9745,
+ "fits": true,
+ "not_passed": {
+  "df37316a82f6": [
+   "tests.test_cli.test_conflicting_confirm_flags",
+   "tests.test_cli.test_conflicting_detach_flags",
+   "tests.test_cli.test_conflicting_update_flags",
+   "tests.test_errors.test_conflicting_confirm_flags",
+   "tests.test_errors.test_conflicting_detach_flags",
+   "tests.test_errors.test_conflicting_update_flags",
+   "tests.test_errors.test_invalid_ref_name_in_bases",
+   "tests.test_main_errors.test_explicit_update_flag_forces_fetch",
+   "tests.test_main_errors.test_old_fetch_head_with_prune_enabled",
+   "tests.test_main_errors.test_should_update_missing_fetch_head",
+   "tests.test_main_errors.test_should_update_with_fetch_prune_disabled",
+   "tests.test_main_errors.test_should_update_with_zero_interval",
+   "tests.test_subprocess.test_remote_update_unreachable"
+  ]
+ }
+}

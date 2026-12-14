@@ -1,0 +1,64 @@
+schema_version = "1.3"
+
+[task]
+name = "programbench/hexyl"
+description = "Rebuild sharkdp/hexyl from its executable and documentation."
+authors = [{ name = "ProgramBench authors" }]
+keywords = ["programbench", "coding-agent"]
+
+[metadata]
+instance_id = "sharkdp__hexyl.2e26437"
+repo = "sharkdp/hexyl"
+commit = "2e2643782d6ced9b5ac75596169a79127d8e535a"
+language = "rs"
+difficulty = "medium"
+tests = 906
+
+[environment]
+workdir = "/workspace"
+build_timeout_sec = 3600.0
+docker_image = "programbench/sharkdp_1776_hexyl.2e26437@sha256:7122034cf2cd85eeb9e55def4a47131ea5472a5f2b650fed50b61b381d6cde39"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[agent]
+timeout_sec = 21600.0
+user = "agent"
+network_mode = "no-network"
+
+[verifier]
+timeout_sec = 14400.0
+user = "root"
+environment_mode = "separate"
+network_mode = "no-network"
+
+[verifier.env]
+ORGBENCH_TEST_WORKERS = "8"
+
+[verifier.environment]
+docker_image = "programbench/sharkdp_1776_hexyl.2e26437@sha256:7122034cf2cd85eeb9e55def4a47131ea5472a5f2b650fed50b61b381d6cde39"
+network_mode = "no-network"
+os = "linux"
+cpus = 8
+memory_mb = 16384
+storage_mb = 20480
+
+[[verifier.collect]]
+command = "tar --warning=no-file-changed -czf /logs/artifacts/submission.tar.gz --exclude=./executable -C /workspace . || [ $? -eq 1 ]"
+timeout_sec = 900.0
+user = "root"
+
+[metadata.orgbench_port]
+source = "github.com/facebookresearch/ProgramBench"
+revision = "895f65916bc5ba34a915d36da321fde0301125ad"
+tests_revision = "5954a1957b5e0d770ec2c5523506abd212806315"
+repository = "/workspace"
+forbidden_commits = []
+
+[metadata.orgbench_parts]
+parts = 5
+written_by = "gemini-4-hydrogen-high"
+list_sha256 = "a6849d311896f52656c9677b9647534dc230b7e86bdacee32c90973cbbf322ac"

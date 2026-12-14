@@ -1,0 +1,9 @@
+{
+ "task": "halite",
+ "runs": 1,
+ "tests": 275,
+ "left_out": 0,
+ "share_passed": 1.0,
+ "fits": true,
+ "not_passed": {}
+}

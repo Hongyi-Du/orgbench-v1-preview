@@ -1,0 +1,21 @@
+version = "1"
+
+[metadata]
+name        = "glz-6.4.0-roadmap"
+description = "Implement CBOR and MessagePack binary formats, precision-preserving generic JSON types, runtime JSON manipulation APIs, and templated HTTP router"
+category    = "software_engineering"
+difficulty  = "hard"
+
+[verifier]
+timeout_sec = 1800
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+network_mode = "no-network"
+docker_image = "znpt/roadmapbench-glz-6.4.0-roadmap@sha256:2cca25f5a0e191ea7e270567b211a4fdec616bcb2ce19d7ea5051159f9c92657"
+build_timeout_sec = 600
+cpus       = 2
+memory_mb  = 4096
+storage_mb = 10240

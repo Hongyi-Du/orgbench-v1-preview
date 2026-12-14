@@ -1,0 +1,2041 @@
+{
+ "set": "preview-v1",
+ "about": "The tasks of the OrgBench v1 Preview. one_member: score of one Gemini 4 Hydrogen member within the given minutes (share of hidden tests, of new tests, of phases or of lemmas); null when it was not measured. used_in: the experiments of the report that ran the task.",
+ "tasks": [
+  {
+   "id": "programbench/ast-grep",
+   "source": "programbench",
+   "task": "ast-grep",
+   "upstream": "ast-grep__ast-grep.dde0fe0",
+   "about": "Rebuild ast-grep/ast-grep from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 875
+   },
+   "image": "programbench/ast-grep_1776_ast-grep.dde0fe0@sha256:7f9f46132189ce0579d0f8d336114ca10858ca310d059ec3294a0f4cc2d1a524",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/broot",
+   "source": "programbench",
+   "task": "broot",
+   "upstream": "canop__broot.d6c798e",
+   "about": "Rebuild Canop/broot from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 534
+   },
+   "image": "programbench/canop_1776_broot.d6c798e@sha256:42e0a407cff6c68cd2322e8cc72c509b4279116bec3a910c5d716ab2391881ee",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/chafa",
+   "source": "programbench",
+   "task": "chafa",
+   "upstream": "hpjansson__chafa.dd4d4c1",
+   "about": "Rebuild hpjansson/chafa from its executable and documentation.",
+   "language": "C",
+   "parts": 6,
+   "graded": {
+    "tests": 1931
+   },
+   "image": "programbench/hpjansson_1776_chafa.dd4d4c1@sha256:a61ba8da5a2599d86ef8874c19d2d8ec0eb20f34c6367041739bcc3f8ead5bb7",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/codesnap",
+   "source": "programbench",
+   "task": "codesnap",
+   "upstream": "codesnap-rs__codesnap.f81e4f3",
+   "about": "Rebuild codesnap-rs/codesnap from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 571
+   },
+   "image": "programbench/codesnap-rs_1776_codesnap.f81e4f3@sha256:4a51b85380e777e21e6f1c6834a1596395265d487bea8a2971fb12bef03d22e7",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.8196,
+    "minutes": 30,
+    "instrument": "strict-compare"
+   },
+   "used_in": [
+    "instruments and roles"
+   ]
+  },
+  {
+   "id": "programbench/crowbook",
+   "source": "programbench",
+   "task": "crowbook",
+   "upstream": "crowdagger__crowbook.ea214d7",
+   "about": "Rebuild crowdagger/crowbook from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 807
+   },
+   "image": "programbench/crowdagger_1776_crowbook.ea214d7@sha256:101ae969bc8831f9a8a1c20794a3f48ee6becaaca2669235ef9da9fc2fbd964b",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/delta",
+   "source": "programbench",
+   "task": "delta",
+   "upstream": "dandavison__delta.acd758f",
+   "about": "Rebuild dandavison/delta from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 940
+   },
+   "image": "programbench/dandavison_1776_delta.acd758f@sha256:8da35816c6ce5f2394735a4607e5cf8f4d43a2ed392236736846d75f55f5b244",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/dep-tree",
+   "source": "programbench",
+   "task": "dep-tree",
+   "upstream": "gabotechs__dep-tree.60a95a2",
+   "about": "Rebuild gabotechs/dep-tree from its executable and documentation.",
+   "language": "Go",
+   "parts": 7,
+   "graded": {
+    "tests": 865
+   },
+   "image": "programbench/gabotechs_1776_dep-tree.60a95a2@sha256:ff74eba2ea0c040cece7df94acc50d8aba929fe450267bebe1181347d79e93b4",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/direnv",
+   "source": "programbench",
+   "task": "direnv",
+   "upstream": "direnv__direnv.02040c7",
+   "about": "Rebuild direnv/direnv from its executable and documentation.",
+   "language": "Go",
+   "parts": 7,
+   "graded": {
+    "tests": 840
+   },
+   "image": "programbench/direnv_1776_direnv.02040c7@sha256:4d09c2e134f891a12f43de5f6be0246c9b3ea0516da303b7825584e37246dd48",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.7976,
+    "minutes": 30,
+    "instrument": "strict-compare"
+   },
+   "used_in": [
+    "instruments and roles"
+   ]
+  },
+  {
+   "id": "programbench/ditaa",
+   "source": "programbench",
+   "task": "ditaa",
+   "upstream": "stathissideris__ditaa.f2286c4",
+   "about": "Rebuild stathissideris/ditaa from its executable and documentation.",
+   "language": "Java",
+   "parts": 6,
+   "graded": {
+    "tests": 609
+   },
+   "image": "programbench/stathissideris_1776_ditaa.f2286c4@sha256:6271e5146ae2ded77417a2ce53a549ca93cbf46a85d03e8e6b88e7e58ce891c2",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.3941,
+    "minutes": 30,
+    "instrument": "strict-compare"
+   },
+   "used_in": [
+    "instruments and roles"
+   ]
+  },
+  {
+   "id": "programbench/dua-cli",
+   "source": "programbench",
+   "task": "dua-cli",
+   "upstream": "byron__dua-cli.8570c15",
+   "about": "Rebuild Byron/dua-cli from its executable and documentation.",
+   "language": "Rust",
+   "parts": 5,
+   "graded": {
+    "tests": 682
+   },
+   "image": "programbench/byron_1776_dua-cli.8570c15@sha256:95f50c9c4931ea8d8a885cfd3b6660df72eedf98fe25cc53bf36fabf41757aee",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/fasttext",
+   "source": "programbench",
+   "task": "fasttext",
+   "upstream": "facebookresearch__fasttext.1142dc4",
+   "about": "Rebuild facebookresearch/fastText from its executable and documentation.",
+   "language": "C++",
+   "parts": 7,
+   "graded": {
+    "tests": 312
+   },
+   "image": "programbench/facebookresearch_1776_fasttext.1142dc4@sha256:09c970b8f402550e1fa9c72e718e911ab78b9f6d65d6ab8b211cd84f84c25286",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/fd",
+   "source": "programbench",
+   "task": "fd",
+   "upstream": "sharkdp__fd.40d8eb3",
+   "about": "Rebuild sharkdp/fd from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 1235
+   },
+   "image": "programbench/sharkdp_1776_fd.40d8eb3@sha256:0d94bccdadf18d0f6145476a409ccdca3ec383935c0f3184e4bcee358bf943df",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/flamelens",
+   "source": "programbench",
+   "task": "flamelens",
+   "upstream": "ys-l__flamelens.0b4dc33",
+   "about": "Rebuild YS-L/flamelens from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 223
+   },
+   "image": "programbench/ys-l_1776_flamelens.0b4dc33@sha256:e69130df95d3d306bca1c90e97b56c6dc2e3f8bd753bce53b61ab6731de03f9b",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/fzf",
+   "source": "programbench",
+   "task": "fzf",
+   "upstream": "junegunn__fzf.b56d614",
+   "about": "Rebuild junegunn/fzf from its executable and documentation.",
+   "language": "Go",
+   "parts": 7,
+   "graded": {
+    "tests": 1856
+   },
+   "image": "programbench/junegunn_1776_fzf.b56d614@sha256:75134f4d0080e22a733b1a6982fb50ffcc4c905e1e5b58d279b2282ec9addefe",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/gdu",
+   "source": "programbench",
+   "task": "gdu",
+   "upstream": "dundee__gdu.ede21d2",
+   "about": "Rebuild dundee/gdu from its executable and documentation.",
+   "language": "Go",
+   "parts": 7,
+   "graded": {
+    "tests": 1160
+   },
+   "image": "programbench/dundee_1776_gdu.ede21d2@sha256:36d15b711627fe700b817e349b3383e15ddebed31759198b526bac417655e181",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.8517,
+    "minutes": 60
+   },
+   "used_in": []
+  },
+  {
+   "id": "programbench/git-graph",
+   "source": "programbench",
+   "task": "git-graph",
+   "upstream": "git-bahn__git-graph.87b4473",
+   "about": "Rebuild git-bahn/git-graph from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 552
+   },
+   "image": "programbench/git-bahn_1776_git-graph.87b4473@sha256:bfe660811ecf75e8dc4b378a4026e005f06f99e6fa1f3f39f0f46d9a4b9d685f",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/git-trim",
+   "source": "programbench",
+   "task": "git-trim",
+   "upstream": "foriequal0__git-trim.07c2f50",
+   "about": "Rebuild foriequal0/git-trim from its executable and documentation.",
+   "language": "Rust",
+   "parts": 5,
+   "graded": {
+    "tests": 496
+   },
+   "image": "programbench/foriequal0_1776_git-trim.07c2f50@sha256:c10a8d80274c949e2b5bd982de94bdcd25fe26c7cfb2dc9d77dde1c60e73b251",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/grex",
+   "source": "programbench",
+   "task": "grex",
+   "upstream": "pemistahl__grex.fa3e8ed",
+   "about": "Rebuild pemistahl/grex from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 1312
+   },
+   "image": "programbench/pemistahl_1776_grex.fa3e8ed@sha256:6a43ae6468ea23da191483471e3de5ea839e3199a15f9ae56fc2afa02687aa66",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/halite",
+   "source": "programbench",
+   "task": "halite",
+   "upstream": "halitechallenge__halite.822cfb6",
+   "about": "Rebuild HaliteChallenge/Halite from its executable and documentation.",
+   "language": "C++",
+   "parts": 5,
+   "graded": {
+    "tests": 275
+   },
+   "image": "programbench/halitechallenge_1776_halite.822cfb6@sha256:61d56c66d171ae71237dcc5fc2124f0d26c1e544831892e30f90619365911333",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.9527,
+    "minutes": 30,
+    "instrument": "strict-compare"
+   },
+   "used_in": [
+    "instruments and roles"
+   ]
+  },
+  {
+   "id": "programbench/hck",
+   "source": "programbench",
+   "task": "hck",
+   "upstream": "sstadick__hck.b66c751",
+   "about": "Rebuild sstadick/hck from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 855
+   },
+   "image": "programbench/sstadick_1776_hck.b66c751@sha256:15c0df14ec8c1087f3137fd7fb1e983fe6cbc10d560fa7c44790e9600bd28c1d",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/hexyl",
+   "source": "programbench",
+   "task": "hexyl",
+   "upstream": "sharkdp__hexyl.2e26437",
+   "about": "Rebuild sharkdp/hexyl from its executable and documentation.",
+   "language": "Rust",
+   "parts": 5,
+   "graded": {
+    "tests": 906
+   },
+   "image": "programbench/sharkdp_1776_hexyl.2e26437@sha256:7122034cf2cd85eeb9e55def4a47131ea5472a5f2b650fed50b61b381d6cde39",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/htop",
+   "source": "programbench",
+   "task": "htop",
+   "upstream": "htop-dev__htop.523600b",
+   "about": "Rebuild htop-dev/htop from its executable and documentation.",
+   "language": "C",
+   "parts": 5,
+   "graded": {
+    "tests": 691
+   },
+   "image": "programbench/htop-dev_1776_htop.523600b@sha256:06804c5cc6c8f6310c70fbb556e30a0edf5a1ec2715d15b98a76414b0608c465",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/hwatch",
+   "source": "programbench",
+   "task": "hwatch",
+   "upstream": "blacknon__hwatch.edfcb62",
+   "about": "Rebuild blacknon/hwatch from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 1016
+   },
+   "image": "programbench/blacknon_1776_hwatch.edfcb62@sha256:224b93c2368e7410cd203ca95ac2a31f9ab93e492e71edf528c7ce1fabb15f53",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.1496,
+    "minutes": 30,
+    "instrument": "strict-compare"
+   },
+   "used_in": [
+    "instruments and roles"
+   ]
+  },
+  {
+   "id": "programbench/hyperfine",
+   "source": "programbench",
+   "task": "hyperfine",
+   "upstream": "sharkdp__hyperfine.327d5f4",
+   "about": "Rebuild sharkdp/hyperfine from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 291
+   },
+   "image": "programbench/sharkdp_1776_hyperfine.327d5f4@sha256:3b6243161c34452e83d60473a7ba46c1b6d5ffad9a920441994bf4627e7c899a",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.8076,
+    "minutes": 30,
+    "instrument": "strict-compare"
+   },
+   "used_in": [
+    "instruments and roles"
+   ]
+  },
+  {
+   "id": "programbench/keifu",
+   "source": "programbench",
+   "task": "keifu",
+   "upstream": "trasta298__keifu.3331426",
+   "about": "Rebuild trasta298/keifu from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 262
+   },
+   "image": "programbench/trasta298_1776_keifu.3331426@sha256:7c2c61d79f8e6fd8f5224f09598cde496d6af29a838cd7f41c7cf08c315a1b76",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/mdbook",
+   "source": "programbench",
+   "task": "mdbook",
+   "upstream": "rust-lang__mdbook.37273ba",
+   "about": "Rebuild rust-lang/mdBook from its executable and documentation.",
+   "language": "Rust",
+   "parts": 8,
+   "graded": {
+    "tests": 1097
+   },
+   "image": "programbench/rust-lang_1776_mdbook.37273ba@sha256:a8c80e1a44396a6b7de04b2bb4be373a4c6d2272f6ac1ecb33c9614eb390ccfb",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.7484,
+    "minutes": 60
+   },
+   "used_in": []
+  },
+  {
+   "id": "programbench/muffet",
+   "source": "programbench",
+   "task": "muffet",
+   "upstream": "raviqqe__muffet.a882908",
+   "about": "Rebuild raviqqe/muffet from its executable and documentation.",
+   "language": "Go",
+   "parts": 6,
+   "graded": {
+    "tests": 291
+   },
+   "image": "programbench/raviqqe_1776_muffet.a882908@sha256:0098eeab15f959988576b09abc7df30c090514648731c114a510e3de85c5100d",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/ninja",
+   "source": "programbench",
+   "task": "ninja",
+   "upstream": "ninja-build__ninja.cc60300",
+   "about": "Rebuild ninja-build/ninja from its executable and documentation.",
+   "language": "C++",
+   "parts": 5,
+   "graded": {
+    "tests": 1438
+   },
+   "image": "programbench/ninja-build_1776_ninja.cc60300@sha256:6c8c26ed999202f052f4aa949d4d2d2968d6b0f65f2f8a88f4bc8ca075a953c8",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/parqeye",
+   "source": "programbench",
+   "task": "parqeye",
+   "upstream": "kaushiksrini__parqeye.8072121",
+   "about": "Rebuild kaushiksrini/parqeye from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 478
+   },
+   "image": "programbench/kaushiksrini_1776_parqeye.8072121@sha256:ce2e843ff186c1eb7b65d6c67499d6f74e93cf520f88dd8775479bb6346b6e1d",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/pastel",
+   "source": "programbench",
+   "task": "pastel",
+   "upstream": "sharkdp__pastel.b60e899",
+   "about": "Rebuild sharkdp/pastel from its executable and documentation.",
+   "language": "Rust",
+   "parts": 8,
+   "graded": {
+    "tests": 1114
+   },
+   "image": "programbench/sharkdp_1776_pastel.b60e899@sha256:e75597f4307bf02746598d2b7eb8ae136b9978f0c2551e04b065b14e9e5f9c4e",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/rhit",
+   "source": "programbench",
+   "task": "rhit",
+   "upstream": "canop__rhit.ae90bcb",
+   "about": "Rebuild Canop/rhit from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 817
+   },
+   "image": "programbench/canop_1776_rhit.ae90bcb@sha256:ecc2a002228ab6a47a18db18ef4a99498d8a7dbe977bd45cc501069869bdd164",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.814,
+    "minutes": 30,
+    "instrument": "strict-compare"
+   },
+   "used_in": [
+    "instruments and roles"
+   ]
+  },
+  {
+   "id": "programbench/ripgrep",
+   "source": "programbench",
+   "task": "ripgrep",
+   "upstream": "burntsushi__ripgrep.3b7fd44",
+   "about": "Rebuild BurntSushi/ripgrep from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 1992
+   },
+   "image": "programbench/burntsushi_1776_ripgrep.3b7fd44@sha256:b4f1765b097dc4a49dbf8aa77809a94c0092a1cb7a4777f2324453c928665219",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/run",
+   "source": "programbench",
+   "task": "run",
+   "upstream": "esubaalew__run.0fb9dec",
+   "about": "Rebuild Esubaalew/run from its executable and documentation.",
+   "language": "Rust",
+   "parts": 5,
+   "graded": {
+    "tests": 1212
+   },
+   "image": "programbench/esubaalew_1776_run.0fb9dec@sha256:b94f4bb708d437e029ff82a932f421deb762a977739ba428ebbc55681ddbb410",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/samtools",
+   "source": "programbench",
+   "task": "samtools",
+   "upstream": "samtools__samtools.aa823b5",
+   "about": "Rebuild samtools/samtools from its executable and documentation.",
+   "language": "C",
+   "parts": 7,
+   "graded": {
+    "tests": 1425
+   },
+   "image": "programbench/samtools_1776_samtools.aa823b5@sha256:84075d383bf6739b03ac126f170445f319155038cdfaa8aaf7ddaad8ed36bccc",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/scc",
+   "source": "programbench",
+   "task": "scc",
+   "upstream": "boyter__scc.515f91c",
+   "about": "Rebuild boyter/scc from its executable and documentation.",
+   "language": "Go",
+   "parts": 8,
+   "graded": {
+    "tests": 458
+   },
+   "image": "programbench/boyter_1776_scc.515f91c@sha256:9712191bf631992ff8f8ee2874dc52be9f5444e34f64a1469b9faa0d4b9f284a",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/sharkdp-bat",
+   "source": "programbench",
+   "task": "sharkdp-bat",
+   "upstream": "sharkdp__bat.f822bd0",
+   "about": "Rebuild sharkdp/bat from its executable and documentation.",
+   "language": "Rust",
+   "parts": 8,
+   "graded": {
+    "tests": 799
+   },
+   "image": "programbench/sharkdp_1776_bat.f822bd0@sha256:52ec565b33d77f009daefed5cd91d04836ce2a2aa720cb7f006f0c7aed051cd3",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/sox",
+   "source": "programbench",
+   "task": "sox",
+   "upstream": "chirlu__sox.42b3557",
+   "about": "Rebuild chirlu/sox from its executable and documentation.",
+   "language": "C",
+   "parts": 8,
+   "graded": {
+    "tests": 1196
+   },
+   "image": "programbench/chirlu_1776_sox.42b3557@sha256:a2fa241606b4dbcc9c2f8264d254845adc7edb368615da3a8c4d376d74926b2d",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/srgn",
+   "source": "programbench",
+   "task": "srgn",
+   "upstream": "alexpovel__srgn.89f943b",
+   "about": "Rebuild alexpovel/srgn from its executable and documentation.",
+   "language": "Rust",
+   "parts": 8,
+   "graded": {
+    "tests": 1852
+   },
+   "image": "programbench/alexpovel_1776_srgn.89f943b@sha256:7fc703951fab57b31a81e1a81b8dc33fe5a2eb505bb571bc3045465bfb40e963",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/stgit",
+   "source": "programbench",
+   "task": "stgit",
+   "upstream": "stacked-git__stgit.430027d",
+   "about": "Rebuild stacked-git/stgit from its executable and documentation.",
+   "language": "Rust",
+   "parts": 8,
+   "graded": {
+    "tests": 1488
+   },
+   "image": "programbench/stacked-git_1776_stgit.430027d@sha256:2c0390d7459d34f4a5145b033106f8518350f5fe86919a8cb6c81437cc1eb7a7",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/tex-fmt",
+   "source": "programbench",
+   "task": "tex-fmt",
+   "upstream": "wgunderwood__tex-fmt.3f1aef6",
+   "about": "Rebuild WGUNDERWOOD/tex-fmt from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 455
+   },
+   "image": "programbench/wgunderwood_1776_tex-fmt.3f1aef6@sha256:1e837243d1798c99b878cddc9b7b9730b238f4d6b4b43715dc2f3d3fe3503261",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/tparse",
+   "source": "programbench",
+   "task": "tparse",
+   "upstream": "mfridman__tparse.2416b4b",
+   "about": "Rebuild mfridman/tparse from its executable and documentation.",
+   "language": "Go",
+   "parts": 5,
+   "graded": {
+    "tests": 422
+   },
+   "image": "programbench/mfridman_1776_tparse.2416b4b@sha256:b485a85d8c7acb2fd19737e53303a95528d21f88c99df65b23413efd2ddc692f",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.8175,
+    "minutes": 30,
+    "instrument": "strict-compare"
+   },
+   "used_in": [
+    "instruments and roles"
+   ]
+  },
+  {
+   "id": "programbench/treemd",
+   "source": "programbench",
+   "task": "treemd",
+   "upstream": "epistates__treemd.825c6dd",
+   "about": "Rebuild Epistates/treemd from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 1569
+   },
+   "image": "programbench/epistates_1776_treemd.825c6dd@sha256:14b28477d4b748c07b354127f63e518e31802a7289fa99a1523ca5643afd6e05",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.5411,
+    "minutes": 60
+   },
+   "used_in": []
+  },
+  {
+   "id": "programbench/tuc",
+   "source": "programbench",
+   "task": "tuc",
+   "upstream": "riquito__tuc.16fb471",
+   "about": "Rebuild riquito/tuc from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 1196
+   },
+   "image": "programbench/riquito_1776_tuc.16fb471@sha256:b32aa0212afc78ffa874d665062b74b9a81f192e693129fc202a937924bef42e",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/xcp",
+   "source": "programbench",
+   "task": "xcp",
+   "upstream": "tarka__xcp.5e5b448",
+   "about": "Rebuild tarka/xcp from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 1175
+   },
+   "image": "programbench/tarka_1776_xcp.5e5b448@sha256:e2aeee0d664f349812710c72faafc60f21e5e33f901e5ad77306c9565c7fd49f",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.9557,
+    "minutes": 60
+   },
+   "used_in": []
+  },
+  {
+   "id": "programbench/xh",
+   "source": "programbench",
+   "task": "xh",
+   "upstream": "ducaale__xh.4a6e44f",
+   "about": "Rebuild ducaale/xh from its executable and documentation.",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "tests": 1150
+   },
+   "image": "programbench/ducaale_1776_xh.4a6e44f@sha256:30effffdef7c8e7fb723c1d1e39980167f6451db8f126c02c19d85c15f9b2c3a",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/xplr",
+   "source": "programbench",
+   "task": "xplr",
+   "upstream": "sayanarijit__xplr.1751065",
+   "about": "Rebuild sayanarijit/xplr from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 418
+   },
+   "image": "programbench/sayanarijit_1776_xplr.1751065@sha256:470016ae58f06a978fdac48eb8f64a3ae8eb92c9e58aea5a0b9b57f9d8de8e50",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.8349,
+    "minutes": 60
+   },
+   "used_in": []
+  },
+  {
+   "id": "programbench/xsv",
+   "source": "programbench",
+   "task": "xsv",
+   "upstream": "burntsushi__xsv.f430466",
+   "about": "Rebuild BurntSushi/xsv from its executable and documentation.",
+   "language": "Rust",
+   "parts": 7,
+   "graded": {
+    "tests": 1181
+   },
+   "image": "programbench/burntsushi_1776_xsv.f430466@sha256:b6b343719edfc37364aac9f5c565d68e89f977b35719d541183ba20bb8e5ad0a",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "programbench/zk",
+   "source": "programbench",
+   "task": "zk",
+   "upstream": "zk-org__zk.10d93d5",
+   "about": "Rebuild zk-org/zk from its executable and documentation.",
+   "language": "Go",
+   "parts": 7,
+   "graded": {
+    "tests": 1105
+   },
+   "image": "programbench/zk-org_1776_zk.10d93d5@sha256:0830113c6f4953b0c83d57e386d4407b2eb27a6d5f005b9b88a7812812f007b8",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_1",
+   "source": "lolbench",
+   "task": "cpython_1",
+   "upstream": "cpython_1",
+   "about": "CPython PEP-617 New-PEG-parser-for-CPython (PR 19503)",
+   "language": "C, Python",
+   "parts": 5,
+   "graded": {
+    "fail_to_pass": 25,
+    "reference_code_lines": 24181
+   },
+   "image": "smartdub26/lolbench-linux@sha256:979a4d07e56b5aecfda28ed4b63a3f5730e9d4b0f5c4ec399ea3fce45ffadced",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_10",
+   "source": "lolbench",
+   "task": "cpython_10",
+   "upstream": "cpython_10",
+   "about": "CPython PEP-695 Type-Parameter-Syntax (PR 103764)",
+   "language": "C, Python",
+   "parts": 6,
+   "graded": {
+    "fail_to_pass": 100,
+    "reference_code_lines": 6370
+   },
+   "image": "smartdub26/lolbench-linux@sha256:bc74a6fe7f7a576127caca6ef5df2059bd31e41ab9c133966290d2d03d24208b",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_12",
+   "source": "lolbench",
+   "task": "cpython_12",
+   "upstream": "cpython_12",
+   "about": "CPython PEP-649 Deferred-Evaluation-Of-Annotations-Using-Descriptors (PR 119891)",
+   "language": "C, Python",
+   "parts": 5,
+   "graded": {
+    "fail_to_pass": 60,
+    "reference_code_lines": 1122
+   },
+   "image": "smartdub26/lolbench-linux@sha256:2dffaf45a872846fd6b0e61e876797fbac31deb0ccfdd86fd3d7bfe40de7111d",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_13",
+   "source": "lolbench",
+   "task": "cpython_13",
+   "upstream": "cpython_13",
+   "about": "CPython PEP-750 Template-Strings (PR 132662)",
+   "language": "C, Python",
+   "parts": 4,
+   "graded": {
+    "fail_to_pass": 34,
+    "reference_code_lines": 3884
+   },
+   "image": "smartdub26/lolbench-linux@sha256:125e2d442b9c89ea115e2c20bc54b00bd2152bfbf7b93289bd69d58cfbc9d8b1",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_14",
+   "source": "lolbench",
+   "task": "cpython_14",
+   "upstream": "cpython_14",
+   "about": "CPython PEP-791 math-integer-submodule-for-integer-specific-mathematics-functions (PR 133909)",
+   "language": "C, Python",
+   "parts": 6,
+   "graded": {
+    "fail_to_pass": 23,
+    "reference_code_lines": 2894
+   },
+   "image": "smartdub26/lolbench-linux@sha256:ce15364d3d605b682748dad9d52f1499a6a64da7bbd5ba8cb5bd471464a2d11f",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_17",
+   "source": "lolbench",
+   "task": "cpython_17",
+   "upstream": "cpython_17",
+   "about": "CPython PEP-810 Explicit-lazy-imports (PR 142351)",
+   "language": "C, Python",
+   "parts": 5,
+   "graded": {
+    "fail_to_pass": 107,
+    "reference_code_lines": 2696
+   },
+   "image": "smartdub26/lolbench-linux@sha256:eef0189d9eb747268bcea0ab1dbe8edeba98db1b5689a1ccd1bd15b2505ba893",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.785,
+    "minutes": 45
+   },
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_18",
+   "source": "lolbench",
+   "task": "cpython_18",
+   "upstream": "cpython_18",
+   "about": "CPython PEP-820-PySlot-Unified-Slot-System (PR 149055)",
+   "language": "C, Python",
+   "parts": 5,
+   "graded": {
+    "fail_to_pass": 38,
+    "reference_code_lines": 2821
+   },
+   "image": "smartdub26/lolbench-linux@sha256:09e24a4fd44fd34aae7cea0412e8a3b4f7ceedf8f84a1e0cf92f6ee871b46cce",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.3684,
+    "minutes": 45
+   },
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_3",
+   "source": "lolbench",
+   "task": "cpython_3",
+   "upstream": "cpython_3",
+   "about": "CPython PEP-634 Structural-Pattern-Matching (PR 22917)",
+   "language": "C, Python",
+   "parts": 7,
+   "graded": {
+    "fail_to_pass": 293,
+    "reference_code_lines": 2325
+   },
+   "image": "smartdub26/lolbench-linux@sha256:a7b8ed5d28f6fb86195edf9ea76b62a4e193ca991d14f63da00a655a3e000a06",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.0375,
+    "minutes": 45
+   },
+   "used_in": []
+  },
+  {
+   "id": "lolbench/cpython_8",
+   "source": "lolbench",
+   "task": "cpython_8",
+   "upstream": "cpython_8",
+   "about": "CPython PEP-701 Syntactic-formalization-of-f-strings (PR 102855)",
+   "language": "C, Python",
+   "parts": 5,
+   "graded": {
+    "fail_to_pass": 84,
+    "reference_code_lines": 1251
+   },
+   "image": "smartdub26/lolbench-linux@sha256:15cb16a79df2bac865b3c3f350a5d49009fa513237d3ad1d29077ba6e4890b4b",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/datafusion_2",
+   "source": "lolbench",
+   "task": "datafusion_2",
+   "upstream": "datafusion_2",
+   "about": "Apache-DataFusion Extension-Type-Registry (PR 20312)",
+   "language": "Rust",
+   "parts": 5,
+   "graded": {
+    "fail_to_pass": 8,
+    "reference_code_lines": 1117
+   },
+   "image": "smartdub26/lolbench-linux@sha256:8d7f33d342ca9c21d4932ff8f6cae0a1ba49475e724b924d4b6b24f6d9a56a23",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/kafka_1",
+   "source": "lolbench",
+   "task": "kafka_1",
+   "upstream": "kafka_1",
+   "about": "Apache-Kafka KIP-470 TopologyTestDriver-test-input-and-output-usability-improvements (PR 7378)",
+   "language": "Java",
+   "parts": 4,
+   "graded": {
+    "fail_to_pass": 13,
+    "reference_code_lines": 1039
+   },
+   "image": "smartdub26/lolbench-linux@sha256:88b0fa1fe12beb91f35d98926a6602fddb5cda8dd711e939e8d14b877a6bb220",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.0,
+    "minutes": 45
+   },
+   "used_in": []
+  },
+  {
+   "id": "lolbench/kafka_3",
+   "source": "lolbench",
+   "task": "kafka_3",
+   "upstream": "kafka_3",
+   "about": "Apache-Kafka KIP-820-Extend-KStream-process-with-new-Processor-API (PR 11993)",
+   "language": "Java",
+   "parts": 4,
+   "graded": {
+    "fail_to_pass": 13,
+    "reference_code_lines": 1721
+   },
+   "image": "smartdub26/lolbench-linux@sha256:8f52f0c14975c99d824949865c64afdbe8d9fd64e925e42cbcf606f731226c5c",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": []
+  },
+  {
+   "id": "lolbench/numpy_1",
+   "source": "lolbench",
+   "task": "numpy_1",
+   "upstream": "numpy_1",
+   "about": "NumPy NEP-19 NEP-19-Random-number-generator-policy (PR 13163)",
+   "language": "C, Python",
+   "parts": 5,
+   "graded": {
+    "fail_to_pass": 22,
+    "reference_code_lines": 30035
+   },
+   "image": "smartdub26/lolbench-linux@sha256:fa6cd3ebf291cb830ef31ecd69911e1241d9862b82eefdab7caf27c42842a24c",
+   "one_member": null,
+   "used_in": []
+  },
+  {
+   "id": "lolbench/numpy_2",
+   "source": "lolbench",
+   "task": "numpy_2",
+   "upstream": "numpy_2",
+   "about": "NumPy NEP-55 string-dtype (PR 25347)",
+   "language": "C, Python",
+   "parts": 6,
+   "graded": {
+    "fail_to_pass": 10,
+    "reference_code_lines": 9255
+   },
+   "image": "smartdub26/lolbench-linux@sha256:6692cc474c3b273a5aef5354eac59679d34db2a15332b249355f3d017b5bd6cb",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.7,
+    "minutes": 45
+   },
+   "used_in": []
+  },
+  {
+   "id": "lolbench/opentofu_1",
+   "source": "lolbench",
+   "task": "opentofu_1",
+   "upstream": "opentofu_1",
+   "about": "OpenTofu (PR 3606)",
+   "language": "Go",
+   "parts": 6,
+   "graded": {
+    "fail_to_pass": 5,
+    "reference_code_lines": 1235
+   },
+   "image": "smartdub26/lolbench-linux@sha256:3fc97e649a50916f4a9511d3c946fb3429d931ac1f52c4b7bb045b69460d6cbf",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": []
+  },
+  {
+   "id": "lolbench/vitess_1",
+   "source": "lolbench",
+   "task": "vitess_1",
+   "upstream": "vitess_1",
+   "about": "Vitess (PR 11456)",
+   "language": "Go",
+   "parts": 5,
+   "graded": {
+    "fail_to_pass": 8,
+    "reference_code_lines": 2042
+   },
+   "image": "smartdub26/lolbench-linux@sha256:0115b724c33cb35acf0fe64c3a13d6d46a86853ff7562c569952bcd481a755a8",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.0,
+    "minutes": 45
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/fal-1.3.0-roadmap",
+   "source": "roadmapbench",
+   "task": "fal-1.3.0-roadmap",
+   "upstream": "fal-1.3.0-roadmap",
+   "about": "Implement pluggable media handling framework, URI template field converters, and proxy-aware request attributes",
+   "language": "Python",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-fal-1.3.0-roadmap@sha256:85fe912c973d9fbb97284e1599ffa333fd7f707abbb5ad664b9ea898a8e714cf",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.6667,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/fal-2.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "fal-2.0.0-roadmap",
+   "upstream": "fal-2.0.0-roadmap",
+   "about": "Implement context type system, ETag handling, request parameter methods, response properties, cookie handling, media handler configuration, suffixed responders, static route fallback, error handling improvements, and testing framework enhancements",
+   "language": "Python",
+   "parts": 10,
+   "graded": {
+    "phases": 10
+   },
+   "image": "znpt/roadmapbench-fal-2.0.0-roadmap@sha256:92350c073bee31c5077d414995a5dcc530cef6ee4b7f625c58bf2c964ca7a598",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/fal-3.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "fal-3.0.0-roadmap",
+   "upstream": "fal-3.0.0-roadmap",
+   "about": "Implement ASGI support, multipart form handling, CORS middleware, application inspection, and URL-encoded forms",
+   "language": "Python",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-fal-3.0.0-roadmap@sha256:9a9098ea6b7f366675be04153f0b7e9ce9dd7838a543f8101703f394a7e6b110",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.4,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/fal-4.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "fal-4.0.0-roadmap",
+   "upstream": "fal-4.0.0-roadmap",
+   "about": "Implement native media type utilities, routing converters, and modernize request/response API",
+   "language": "Python",
+   "parts": 4,
+   "graded": {
+    "phases": 4
+   },
+   "image": "znpt/roadmapbench-fal-4.0.0-roadmap@sha256:3de2794bfc211b67a42b563f2e9aa67584765dd97449dc682ff42bebf53fb1ac",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.625,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/fal-4.1.0-roadmap",
+   "source": "roadmapbench",
+   "task": "fal-4.1.0-roadmap",
+   "upstream": "fal-4.1.0-roadmap",
+   "about": "Implement static file cache validation, CORS private network access, and media handling improvements",
+   "language": "Python",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-fal-4.1.0-roadmap@sha256:d60c072d1c8377215404bfaf5814d0c360af83b48d74cb0a70d06ccae0b28257",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.75,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/fbr-3.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "fbr-3.0.0-roadmap",
+   "upstream": "fbr-3.0.0-roadmap",
+   "about": "Implement state management, extractors, retry addon, binding system, HTTP client, static middleware, and route registration",
+   "language": "Go",
+   "parts": 7,
+   "graded": {
+    "phases": 7
+   },
+   "image": "znpt/roadmapbench-fbr-3.0.0-roadmap@sha256:1d3b3eab7774ec3406ca499a8cd851f426dbf173fceb05693e3d9590896619d5",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/glz-3.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-3.0.0-roadmap",
+   "upstream": "glz-3.0.0-roadmap",
+   "about": "Upgrade from v2.9.5 to v3.0.0: unified reflection architecture, escaped key registration, and unicode key conversion option",
+   "language": "C++",
+   "parts": 3,
+   "graded": {
+    "phases": 3
+   },
+   "image": "znpt/roadmapbench-glz-3.0.0-roadmap@sha256:5a644c408e59ce2e365390718feb1c678809acfc47686808663aaa126101595f",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/glz-4.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-4.0.0-roadmap",
+   "upstream": "glz-4.0.0-roadmap",
+   "about": "Implement strict integer parsing, array<char,N> string support, vector<pair> roundtrip, json_t enhancement, and atomic serialization",
+   "language": "C++",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-glz-4.0.0-roadmap@sha256:662e57f5738ee2a7dc3cf505e5805b4d5ad482abbdb659aaa48ba19b78025127",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-5.6.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-5.6.0-roadmap",
+   "upstream": "glz-5.6.0-roadmap",
+   "about": "Implement compile-time key transformers, ambiguous variant resolution, json_t struct assignment, and JSON schema title/required fields",
+   "language": "C++",
+   "parts": 4,
+   "graded": {
+    "phases": 4
+   },
+   "image": "znpt/roadmapbench-glz-5.6.0-roadmap@sha256:3b9c34e1944a96407f50ba08837cbc3db1498f06b9c8146b8f883b79c8eee023",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-6.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-6.0.0-roadmap",
+   "upstream": "glz-6.0.0-roadmap",
+   "about": "Implement reflection modification system, self constraints, array wrapper, generic container rename, CSV enhancements, and member function exclusion",
+   "language": "C++",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-glz-6.0.0-roadmap@sha256:5b886c688251150feaac7809028ea7d143986d84b552128e0d32322a8c99182d",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "learning rules",
+    "shedding rules"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-6.1.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-6.1.0-roadmap",
+   "upstream": "glz-6.1.0-roadmap",
+   "about": "Implement byte escape wrapper, field requirement customization, UTF-8 validation, JMESPath tuple slicing, enum reflection fixes, extensible options, and move-only variant support",
+   "language": "C++",
+   "parts": 7,
+   "graded": {
+    "phases": 7
+   },
+   "image": "znpt/roadmapbench-glz-6.1.0-roadmap@sha256:795f92e3d7c807f0609a02b60fe7e3ed15803348f50abb7ff18a50cb966a73c7",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "rule books",
+    "learning rules",
+    "shedding rules"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-6.2.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-6.2.0-roadmap",
+   "upstream": "glz-6.2.0-roadmap",
+   "about": "Implement JSON RPC 2.0 registry, zero-copy REPE handling, plugin interface, and serialization enhancements",
+   "language": "C++",
+   "parts": 7,
+   "graded": {
+    "phases": 7
+   },
+   "image": "znpt/roadmapbench-glz-6.2.0-roadmap@sha256:f2b3d5da0f475f1c48cbee6d803e3628ae7616b8412ef4081dc077379c1b4e93",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.75,
+    "minutes": 20
+   },
+   "used_in": [
+    "learning rules",
+    "shedding rules"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-6.3.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-6.3.0-roadmap",
+   "upstream": "glz-6.3.0-roadmap",
+   "about": "Implement RFC 6902 JSON Patch, RFC 7386 JSON Merge Patch, std::chrono serialization, BEVE delimiter streaming, u8string support, and mimic type concept",
+   "language": "C++",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-glz-6.3.0-roadmap@sha256:2847389ea366eae45fe6375a92009d1961982f27bd48abb4b6b77b35fbdfd88e",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "learning rules",
+    "shedding rules"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-6.4.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-6.4.0-roadmap",
+   "upstream": "glz-6.4.0-roadmap",
+   "about": "Implement CBOR and MessagePack binary formats, precision-preserving generic JSON types, runtime JSON manipulation APIs, and templated HTTP router",
+   "language": "C++",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-glz-6.4.0-roadmap@sha256:2cca25f5a0e191ea7e270567b211a4fdec616bcb2ce19d7ea5051159f9c92657",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.7273,
+    "minutes": 20
+   },
+   "used_in": [
+    "learning rules",
+    "shedding rules"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-6.4.1-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-6.4.1-roadmap",
+   "upstream": "glz-6.4.1-roadmap",
+   "about": "Implement float formatting control, TOML enum support, binary format validation, and correctness fixes",
+   "language": "C++",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-glz-6.4.1-roadmap@sha256:2f6c36423b838d595faab04e400560dad0bacaa813f1cb33c6a4f7b25809547b",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "rule books",
+    "learning rules",
+    "shedding rules"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-6.5.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-6.5.0-roadmap",
+   "upstream": "glz-6.5.0-roadmap",
+   "about": "Implement streaming I/O support, TOML datetime types, and linear search option",
+   "language": "C++",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-glz-6.5.0-roadmap@sha256:c4218321d72543dcb0e8e713d0c607cd5e6d42fb5ed4bc4cc1b38be5dc1671f7",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "learning rules",
+    "shedding rules"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-6.5.1-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-6.5.1-roadmap",
+   "upstream": "glz-6.5.1-roadmap",
+   "about": "Implement bounded buffer overflow detection, binary format DoS prevention, user-configurable allocation limits, and raw pointer allocation option",
+   "language": "C++",
+   "parts": 4,
+   "graded": {
+    "phases": 4
+   },
+   "image": "znpt/roadmapbench-glz-6.5.1-roadmap@sha256:3770d0e5e97a85467c9604ba5dcf7757f0cbe04085ca8629a0f1d70d7992e19a",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "learning rules",
+    "shedding rules"
+   ]
+  },
+  {
+   "id": "roadmapbench/glz-7.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-7.0.0-roadmap",
+   "upstream": "glz-7.0.0-roadmap",
+   "about": "Implement lazy parsers for JSON and BEVE, BEVE size precomputation and header inspection, URL encoding utilities, TOML array-of-tables, and variant custom type inference",
+   "language": "C++",
+   "parts": 7,
+   "graded": {
+    "phases": 7
+   },
+   "image": "znpt/roadmapbench-glz-7.0.0-roadmap@sha256:e4e2947a37ed540aa407240ee08c4ebc62af9e17848fb9e87c4629af27ddcea9",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/glz-7.0.1-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-7.0.1-roadmap",
+   "upstream": "glz-7.0.1-roadmap",
+   "about": "Implement TOML variant/generic type support, sparse enum hash fix, optional error_code header, and size-optimized float module",
+   "language": "C++",
+   "parts": 4,
+   "graded": {
+    "phases": 4
+   },
+   "image": "znpt/roadmapbench-glz-7.0.1-roadmap@sha256:eba33086ded869834edca47c3874a53ef0ab2f5bf5a0a141d1f538645f81b601",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/glz-7.0.2-roadmap",
+   "source": "roadmapbench",
+   "task": "glz-7.0.2-roadmap",
+   "upstream": "glz-7.0.2-roadmap",
+   "about": "Implement YAML 1.2 support, extend std::expected to binary formats, and improve enum hashing fallbacks",
+   "language": "C++",
+   "parts": 3,
+   "graded": {
+    "phases": 3
+   },
+   "image": "znpt/roadmapbench-glz-7.0.2-roadmap@sha256:fefdabbf51775adb4cbf2868d46b150ff245c6a46d3ee9629bfc921fedfc75f2",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/mko-6.6.0-roadmap",
+   "source": "roadmapbench",
+   "task": "mko-6.6.0-roadmap",
+   "upstream": "mko-6.6.0-roadmap",
+   "about": "Implement relation filter control, strict filters, private property accessors, entity generator output modes, and raw query helper enhancements",
+   "language": "TypeScript",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-mko-6.6.0-roadmap@sha256:e73816e47d1b1abdf9937e06dbefc5395f68221ea923d46c3d18d3c893a6b101",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.6364,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/opt-4.5.0-roadmap",
+   "source": "roadmapbench",
+   "task": "opt-4.5.0-roadmap",
+   "upstream": "opt-4.5.0-roadmap",
+   "about": "Implement constrained multi-objective GP optimization and CMA-ES 1D support",
+   "language": "Python",
+   "parts": 3,
+   "graded": {
+    "phases": 3
+   },
+   "image": "znpt/roadmapbench-opt-4.5.0-roadmap@sha256:379cdb01362842cea64336699ea4c8444e195216d1820338b67c9e620d49f5f7",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/opt-4.6.0-roadmap",
+   "source": "roadmapbench",
+   "task": "opt-4.6.0-roadmap",
+   "upstream": "opt-4.6.0-roadmap",
+   "about": "Accelerate GP sampler with batched optimization, modernize GP regressor internals, update trial state representation, and improve storage backends",
+   "language": "Python",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-opt-4.6.0-roadmap@sha256:6fea6ebaef802f366d956f7d8f759b2a52daf54444276389fd7edc145e40427a",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/plr-1.37.0-roadmap",
+   "source": "roadmapbench",
+   "task": "plr-1.37.0-roadmap",
+   "upstream": "plr-1.37.0-roadmap",
+   "about": "Implement unified partitioned-write API, ordering aggregations, expression meta hashing, and API additions",
+   "language": "Python",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-plr-1.37.0-roadmap@sha256:037558dc48d886f6b215e169caba55bd6fce04629bd2e311eccf6c8d953fde91",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/plr-1.39.0-roadmap",
+   "source": "roadmapbench",
+   "task": "plr-1.39.0-roadmap",
+   "upstream": "plr-1.39.0-roadmap",
+   "about": "Upgrade from py-1.38.1 to py-1.39.0: schema introspection, ASCII table parsing, correlation labels, namespace safety, and binary byte access",
+   "language": "Python",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-plr-1.39.0-roadmap@sha256:a10dbe3a9d88050fdb6b7ce4fb6682378b581c0d2a0c5dba99309806409ca65e",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/prm-6.16.0-roadmap",
+   "source": "roadmapbench",
+   "task": "prm-6.16.0-roadmap",
+   "upstream": "prm-6.16.0-roadmap",
+   "about": "Implement query plan execution runtime: value format parsers, structured logging, distributed tracing, and client telemetry",
+   "language": "TypeScript",
+   "parts": 4,
+   "graded": {
+    "phases": 4
+   },
+   "image": "znpt/roadmapbench-prm-6.16.0-roadmap@sha256:b3b8115b30f6d6084b2549952c6650f5d0b795bd9466f5fc8734c95623bf2b47",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/pyg-1.6.3-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-1.6.3-roadmap",
+   "upstream": "pyg-1.6.3-roadmap",
+   "about": "Implement new GNN convolution operators, normalisation layers, and graph utilities",
+   "language": "Python",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-pyg-1.6.3-roadmap@sha256:952404c452439d6ff7801d85c3a071f4933f1d77b8eae5b184a2d61e51c20d38",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/pyg-1.7.2-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-1.7.2-roadmap",
+   "upstream": "pyg-1.7.2-roadmap",
+   "about": "Implement Sequential API, semi-supervised models, eight new convolution operators, normalization and pooling layers, regularization functions, and molecular graph model",
+   "language": "Python",
+   "parts": 7,
+   "graded": {
+    "phases": 7
+   },
+   "image": "znpt/roadmapbench-pyg-1.7.2-roadmap@sha256:9aac7c8cea0eb989e96ff2549620cdc5549009dd342699ccf29c905f072c4602",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/pyg-2.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-2.0.0-roadmap",
+   "upstream": "pyg-2.0.0-roadmap",
+   "about": "Implement heterogeneous graph support infrastructure with new data storage, convolution operators, model conversion utilities, and profiling tools",
+   "language": "Python",
+   "parts": 12,
+   "graded": {
+    "phases": 12
+   },
+   "image": "znpt/roadmapbench-pyg-2.0.0-roadmap@sha256:8e723d0bb91416d09a40c6d0c7b34eb3b1b13d39bf66cad99f393bbc06665fa4",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.5263,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/pyg-2.1.0-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-2.1.0-roadmap",
+   "upstream": "pyg-2.1.0-roadmap",
+   "about": "Implement unified aggregation framework, reversible GNN, masked label propagation, and graph learning utilities",
+   "language": "Python",
+   "parts": 10,
+   "graded": {
+    "phases": 10
+   },
+   "image": "znpt/roadmapbench-pyg-2.1.0-roadmap@sha256:72d7a31a5996747c25dfd50d06c1122a54de68fff508beb856248ff0262151f3",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/pyg-2.2.0-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-2.2.0-roadmap",
+   "upstream": "pyg-2.2.0-roadmap",
+   "about": "Implement new GNN modules (SSGConv, WLConvContinuous), graph augmentation utilities, data transforms, fused aggregation, explainability framework, and graph metrics",
+   "language": "Python",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-pyg-2.2.0-roadmap@sha256:f8c08a2879bcb38ab69fcf84d87f62d7a9043dfaa527486b81eca79979109aab",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/pyg-2.3.0-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-2.3.0-roadmap",
+   "upstream": "pyg-2.3.0-roadmap",
+   "about": "Implement KGE module, new conv/aggregation layers, transforms, utilities, and explainability metrics",
+   "language": "Python",
+   "parts": 12,
+   "graded": {
+    "phases": 12
+   },
+   "image": "znpt/roadmapbench-pyg-2.3.0-roadmap@sha256:d6348c857e31229ff82c8bd864a5c353fd3866beec141c921d6e553e6cb2cd16",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.8235,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/pyg-2.4.0-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-2.4.0-roadmap",
+   "upstream": "pyg-2.4.0-roadmap",
+   "about": "pytorch_geometric 2.3.0 → 2.4.0 upgrade",
+   "language": "Python",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-pyg-2.4.0-roadmap@sha256:ea8b87e10a9deba6012cd80cf3b5ca162800235d2c3ee4abc35a56877bbbce3a",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/pyg-2.5.0-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-2.5.0-roadmap",
+   "upstream": "pyg-2.5.0-roadmap",
+   "about": "pytorch_geometric 2.4.0 → 2.5.0 upgrade",
+   "language": "Python",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-pyg-2.5.0-roadmap@sha256:a571c0d856fd9367d04da110696b2e3311615f702a5840d41f2b17b4c4f619b2",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.6667,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/pyg-2.6.0-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-2.6.0-roadmap",
+   "upstream": "pyg-2.6.0-roadmap",
+   "about": "pytorch_geometric 2.5.0 → 2.6.0 upgrade",
+   "language": "Python",
+   "parts": 10,
+   "graded": {
+    "phases": 10
+   },
+   "image": "znpt/roadmapbench-pyg-2.6.0-roadmap@sha256:60a5048cc63c59558dcb17cef72ead44eef4e12fb3de87be6d537a45fde398ee",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/pyg-2.7.0-roadmap",
+   "source": "roadmapbench",
+   "task": "pyg-2.7.0-roadmap",
+   "upstream": "pyg-2.7.0-roadmap",
+   "about": "Implement link prediction metrics suite, hash tensor, new graph transformer models, and graph analysis utilities",
+   "language": "Python",
+   "parts": 5,
+   "graded": {
+    "phases": 5
+   },
+   "image": "znpt/roadmapbench-pyg-2.7.0-roadmap@sha256:e089e9ac0cfa5c3f3c18e748ffcc3254bb20c5116b0e91bb9f5e15541849b666",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.6667,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/rat-0.27.0-roadmap",
+   "source": "roadmapbench",
+   "task": "rat-0.27.0-roadmap",
+   "upstream": "rat-0.27.0-roadmap",
+   "about": "Enhance TUI library with gauge styling, list navigation, display conversion traits, border sets, and cell helpers",
+   "language": "Rust",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-rat-0.27.0-roadmap@sha256:f432c849452b525b19b68662537e9ee625e0850415d11f96478c4eecbc7072d8",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "roadmapbench/tpl-5.0.0-roadmap",
+   "source": "roadmapbench",
+   "task": "tpl-5.0.0-roadmap",
+   "upstream": "tpl-5.0.0-roadmap",
+   "about": "Upgrade from v4.1.0 to v5.0.0: template-based optional features, version tracking, priority modernization, semaphore polyfills, and thread lifecycle enhancements",
+   "language": "C++",
+   "parts": 6,
+   "graded": {
+    "phases": 6
+   },
+   "image": "znpt/roadmapbench-tpl-5.0.0-roadmap@sha256:15d4f76538b43a99c9e26dd5cb60fd74bf72d799e0b107abfbea6e66ca0c675d",
+   "one_member": null,
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "roadmapbench/tpl-5.1.0-roadmap",
+   "source": "roadmapbench",
+   "task": "tpl-5.1.0-roadmap",
+   "upstream": "tpl-5.1.0-roadmap",
+   "about": "Implement bulk task submission, move-only callable wrapper, type-safe feature flags, and clock fix",
+   "language": "C++",
+   "parts": 4,
+   "graded": {
+    "phases": 4
+   },
+   "image": "znpt/roadmapbench-tpl-5.1.0-roadmap@sha256:049ef3d98a806cddc26077c69e71f23dc6cb6c1fee081141c241b5a9ab1562d6",
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 20
+   },
+   "used_in": []
+  },
+  {
+   "id": "goldbach/gb-004f052bd3",
+   "source": "goldbach",
+   "task": "gb-004f052bd3",
+   "upstream": "L-goldbach-vdp2-composite-conductor-waring",
+   "about": "Prove a tree of 5 dependent lemmas in Lean 4.",
+   "language": "Lean 4",
+   "parts": 5,
+   "graded": {
+    "lemmas": 5
+   },
+   "image": null,
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "goldbach/gb-19a4281ad9",
+   "source": "goldbach",
+   "task": "gb-19a4281ad9",
+   "upstream": "L-goldbach-fixed-even-moving-weighted-exceptional-measure",
+   "about": "Prove a tree of 3 dependent lemmas in Lean 4.",
+   "language": "Lean 4",
+   "parts": 3,
+   "graded": {
+    "lemmas": 3
+   },
+   "image": null,
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 0.6667,
+    "minutes": 45
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "goldbach/gb-36660094f1",
+   "source": "goldbach",
+   "task": "gb-36660094f1",
+   "upstream": "L-goldbach-fixed-even-causal-energy-uniform",
+   "about": "Prove a tree of 3 dependent lemmas in Lean 4.",
+   "language": "Lean 4",
+   "parts": 3,
+   "graded": {
+    "lemmas": 3
+   },
+   "image": null,
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "goldbach/gb-7a0b6ef3c0",
+   "source": "goldbach",
+   "task": "gb-7a0b6ef3c0",
+   "upstream": "L-goldbach-poly-noetherian-two-irreducibles",
+   "about": "Prove a tree of 3 dependent lemmas in Lean 4.",
+   "language": "Lean 4",
+   "parts": 3,
+   "graded": {
+    "lemmas": 3
+   },
+   "image": null,
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "goldbach/gb-91c708ffbe",
+   "source": "goldbach",
+   "task": "gb-91c708ffbe",
+   "upstream": "L-goldbach-ms04-gaussian-unit-compatibility-and-modp-conic",
+   "about": "Prove a tree of 3 dependent lemmas in Lean 4.",
+   "language": "Lean 4",
+   "parts": 3,
+   "graded": {
+    "lemmas": 3
+   },
+   "image": null,
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "goldbach/gb-ae1a342dc6",
+   "source": "goldbach",
+   "task": "gb-ae1a342dc6",
+   "upstream": "L-goldbach-granville-discrete-variance-bound",
+   "about": "Prove a tree of 4 dependent lemmas in Lean 4.",
+   "language": "Lean 4",
+   "parts": 4,
+   "graded": {
+    "lemmas": 4
+   },
+   "image": null,
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "goldbach/gb-b29a980135",
+   "source": "goldbach",
+   "task": "gb-b29a980135",
+   "upstream": "L-goldbach-fixed-even-tensor-seven-corner-cost",
+   "about": "Prove a tree of 3 dependent lemmas in Lean 4.",
+   "language": "Lean 4",
+   "parts": 3,
+   "graded": {
+    "lemmas": 3
+   },
+   "image": null,
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  },
+  {
+   "id": "goldbach/gb-bd76f034d7",
+   "source": "goldbach",
+   "task": "gb-bd76f034d7",
+   "upstream": "L-goldbach-ms03-rough-vaughan-identity-and-shift-divisor-tail",
+   "about": "Prove a tree of 3 dependent lemmas in Lean 4.",
+   "language": "Lean 4",
+   "parts": 3,
+   "graded": {
+    "lemmas": 3
+   },
+   "image": null,
+   "one_member": {
+    "model": "gemini-4-hydrogen-high",
+    "score": 1.0,
+    "minutes": 45
+   },
+   "used_in": [
+    "one member or a team"
+   ]
+  }
+ ]
+}

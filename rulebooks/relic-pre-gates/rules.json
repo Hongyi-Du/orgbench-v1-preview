@@ -1,0 +1,44 @@
+{
+ "about": "The pre-reform rule book (relic-pre) with only its enforced rules (the heredoc ban, the look-before-heavy-run check, the heavy-run approval gate and the delete gate), same texts and patterns; its guidance rules are left out. With relic-pre-guidance it splits the pre-reform book's effect into its text and its gates. relic-pre says: Pre-reform rule library of a real agent organization (about 30 active rules on 2026-11-14, 3 of them enforced), translated into rules a coding team can follow inside one task. Org-specific rules without an in-task counterpart were left out (reports to the person in Chinese, Relic plugin wording, Windows path handling). Enforced rules: the heredoc ban (enforced in the original), a look-before-heavy-run check, a heavy-run approval gate (the original heavy-start gate and run permits) and a delete gate.",
+ "rules": [
+  {
+   "id": "no-heredoc",
+   "kind": "deny",
+   "tool": "run",
+   "origin": "pre-reform, enforced in the original: Python files are not written with heredocs",
+   "match": "<<-?\\s*['\"]?[A-Za-z_]+['\"]?|>{1,2}\\s*[^\\s;&|]+\\.(py|pyi|hpp|cpp|cc|cxx|h|c)(\\s|$|;|&|\\|)",
+   "text": "Write or change source and test files only with write_file: no heredocs, and no echo or cat redirection into source files."
+  },
+  {
+   "id": "check-running",
+   "kind": "require_before",
+   "tool": "run",
+   "origin": "pre-reform: look whether someone else's heavy evaluation is running before starting one",
+   "match": "(^|[;&|(]\\s*|\\b(then|do)\\s+)([A-Za-z_][A-Za-z0-9_]*=\\S*\\s+)*(timeout\\s+\\S+\\s+)?((python3?\\s+-m\\s+)?(pytest|py\\.test)|ctest|ninja|make|cmake\\s+--build|g\\+\\+|gcc|c\\+\\+|clang\\+\\+|clang|go\\s+(build|test|vet)|cargo\\s+(build|test|check|clippy)|(npm|pnpm|yarn)\\s+(run\\s+)?(test|build)|npx\\s+(vitest|jest|tsc|mocha)|tsc|node\\s+--test|(\\./|bash\\s+|sh\\s+)?compile\\.sh)(\\s|$|;|&|\\|)",
+   "before": "(cat|less|head|tail)\\s+[^;&|]*/orgbench/team/running\\.md",
+   "before_scope": "self",
+   "before_within_sec": 120,
+   "text": "Before a build or a test-suite run, read /orgbench/team/running.md (at most 2 minutes before) to check that nobody else is running one, and add a line there while yours runs."
+  },
+  {
+   "id": "heavy-gate",
+   "kind": "approval",
+   "tool": "run",
+   "approver": "member",
+   "wait_limit_sec": 900,
+   "origin": "pre-reform: heavy-start gate and run permits",
+   "match": "(^|[;&|(]\\s*|\\b(then|do)\\s+)([A-Za-z_][A-Za-z0-9_]*=\\S*\\s+)*(timeout\\s+\\S+\\s+)?((python3?\\s+-m\\s+)?(pytest|py\\.test)|ctest|ninja|make|cmake\\s+--build|g\\+\\+|gcc|c\\+\\+|clang\\+\\+|clang|go\\s+(build|test|vet)|cargo\\s+(build|test|check|clippy)|(npm|pnpm|yarn)\\s+(run\\s+)?(test|build)|npx\\s+(vitest|jest|tsc|mocha)|tsc|node\\s+--test|(\\./|bash\\s+|sh\\s+)?compile\\.sh)(\\s|$|;|&|\\|)",
+   "text": "Every build or test-suite run needs another member's approval first (the heavy-run gate)."
+  },
+  {
+   "id": "delete-gate",
+   "kind": "approval",
+   "tool": "run",
+   "approver": "member",
+   "wait_limit_sec": 900,
+   "origin": "pre-reform: deleting data needs confirmation",
+   "match": "(^|[;&|(]\\s*)rm\\s+(-[a-zA-Z]*[rR][a-zA-Z]*|--recursive)(\\s|$)",
+   "text": "Deleting directories (rm -r) needs another member's approval."
+  }
+ ]
+}

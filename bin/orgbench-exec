@@ -1,0 +1,6 @@
+#!/bin/bash
+# orgbench-exec <member> '<command>' [--stdin] [--timeout SECONDS]
+# Runs <command> inside the task environment of the current OrgBench trial and prints its output; the exit code is the
+# command's. With --stdin, this script's standard input is passed to the command (for uploading a file:
+#   orgbench-exec r1 'cat > /app/x.py' --stdin < x.py ). Members have no other way to run commands.
+MSYS_NO_PATHCONV=1 exec "${ORGBENCH_PYTHON:-python}" -I -S -B -X utf8 "$(dirname "$0")/orgbench_exec_client.py" "$@"

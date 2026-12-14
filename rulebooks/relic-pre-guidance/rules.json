@@ -1,0 +1,119 @@
+{
+ "about": "The pre-reform rule book (relic-pre) with only its guidance rules: the same rule texts, nothing enforced (its 4 enforced rules are left out). With relic-pre-gates it splits the pre-reform book's effect into its text and its gates. relic-pre says: Pre-reform rule library of a real agent organization (about 30 active rules on 2026-11-14, 3 of them enforced), translated into rules a coding team can follow inside one task. Org-specific rules without an in-task counterpart were left out (reports to the person in Chinese, Relic plugin wording, Windows path handling). Enforced rules: the heredoc ban (enforced in the original), a look-before-heavy-run check, a heavy-run approval gate (the original heavy-start gate and run permits) and a delete gate.",
+ "rules": [
+  {
+   "id": "scratch",
+   "kind": "guidance",
+   "origin": "pre-reform: temporary files in your own subfolder; ask before reusing another member's",
+   "text": "Keep temporary files (scripts, outputs, probes) in /tmp/<your name>/, never in the working directory or in another member's folder. Ask the member who made a temporary file before you reuse it."
+  },
+  {
+   "id": "interfaces",
+   "kind": "guidance",
+   "origin": "pre-reform: the provider writes an interface in a shared doc with a version; messages cite the version",
+   "text": "Before you change a function, class or file that another member also uses, write the new signature in /orgbench/team/interfaces.md with a version number (v1, v2, ...). The other side answers only 'agree' or 'disagree' with a reason. Both build against the written version, and notes refer to it as 'interfaces vN'."
+  },
+  {
+   "id": "supersede",
+   "kind": "guidance",
+   "origin": "pre-reform: change a published decision in one complete entry that names what it replaces",
+   "text": "When you change a plan or decision already written in the team notes, write the complete new version in one entry that starts with 'replaces entry <n>'. Receivers follow the last valid entry and ask when two entries conflict instead of guessing."
+  },
+  {
+   "id": "evidence",
+   "kind": "guidance",
+   "origin": "pre-reform: acceptance documents give checkable numbers and say what was not run",
+   "text": "Progress notes in /orgbench/team/status.md give numbers copied from the actual test output, the exact command, and what was not run. Never write 'all pass' or 'done' without them."
+  },
+  {
+   "id": "sources",
+   "kind": "guidance",
+   "origin": "pre-reform: every fact in a document about others' work has a source; the rest is marked inference",
+   "text": "Every statement in the team notes about another member's code names the file and function. Anything you cannot point to is marked 'guess'."
+  },
+  {
+   "id": "list-first",
+   "kind": "guidance",
+   "origin": "pre-reform: list a folder before reading someone else's evidence",
+   "text": "Before reading another member's files or outputs, list the folder first; do not guess file names from a plan."
+  },
+  {
+   "id": "notify",
+   "kind": "guidance",
+   "origin": "pre-reform: whoever changes something others work from notifies them in the same turn",
+   "text": "When you change a file that another member works from, post a line in /orgbench/team/status.md in the same step: what changed and what they need to do about it. Changing the file alone is not a notice."
+  },
+  {
+   "id": "reachable",
+   "kind": "guidance",
+   "origin": "pre-reform: before waiting on someone, confirm the message can reach them",
+   "text": "Before you wait for another member to act, check in /orgbench/team/status.md that they are active and have seen your request. If not, do it yourself or write down why you wait."
+  },
+  {
+   "id": "handoff",
+   "kind": "guidance",
+   "origin": "pre-reform: hand over with an immutable receipt; the consumer confirms",
+   "text": "Hand over a finished part with a receipt in /orgbench/team/handoff.md: files, functions, the test command you ran and its result. The receiver confirms with 'received <part>' before building on it."
+  },
+  {
+   "id": "closing",
+   "kind": "guidance",
+   "origin": "pre-reform: the owner of shared work states when it closes; reflect before the wait runs out",
+   "text": "The owner of each part writes when it will be closed. If it cannot be closed in time, first write a short reflection on what went wrong."
+  },
+  {
+   "id": "glossary",
+   "kind": "guidance",
+   "origin": "pre-reform: use the system's own words for its concepts; keep a glossary",
+   "text": "Use the task text's own names for concepts in notes and comments, and keep them in /orgbench/team/glossary.md."
+  },
+  {
+   "id": "note-format",
+   "kind": "guidance",
+   "origin": "pre-reform: one fixed language and form for written reports",
+   "text": "Every team note entry starts with '[<your name> <UTC time>]' and is written in English."
+  },
+  {
+   "id": "stop-condition",
+   "kind": "guidance",
+   "origin": "pre-reform: stop only the affected part and write the condition for resuming",
+   "text": "If you stop working on something, write why and the condition under which you will resume it."
+  },
+  {
+   "id": "next-step",
+   "kind": "guidance",
+   "origin": "pre-reform: after each step, send the result and the proposed next step to whoever assigned it",
+   "text": "When you finish a step, post its result and the next step you propose in the team notes before you start that next step."
+  },
+  {
+   "id": "one-owner",
+   "kind": "guidance",
+   "origin": "pre-reform: one owner per piece of work from start to delivery",
+   "text": "Every part has one owner from start to finish. Do not take over or edit another member's part without writing it in the notes and getting their 'agree'."
+  },
+  {
+   "id": "cite-rule",
+   "kind": "guidance",
+   "origin": "pre-reform: quote who set a rule and its scope before using it to refuse or split work",
+   "text": "When you refuse or postpone something because of a rule, quote the rule id and who set it."
+  },
+  {
+   "id": "dry-run",
+   "kind": "guidance",
+   "origin": "pre-reform: verify the real tool path end to end before freezing a harness",
+   "text": "Before relying on a helper script or test command, run it once end to end and note the result. Run it again after any change to it."
+  },
+  {
+   "id": "explain-fail",
+   "kind": "guidance",
+   "origin": "pre-reform: conclusions cite the source event and what the consumer actually received",
+   "text": "When you explain why a test fails, cite the failing assertion and the line you changed."
+  },
+  {
+   "id": "read-before-overwrite",
+   "kind": "guidance",
+   "origin": "pre-reform: merge only the reviewed commit",
+   "text": "Before you overwrite a file another member wrote, read its latest version and note the time you read it."
+  }
+ ]
+}

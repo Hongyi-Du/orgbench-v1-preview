@@ -1,0 +1,11 @@
+{
+ "about": "Tools first: the problems the heavy-run gate and the look-before rule were meant to prevent (two heavy runs at once, unclear status) are handled by a tool instead of approvals. Every rule expires after 2 generations unless renewed (rule-learning mode only; in a fixed harness nothing expires).",
+ "rules": [
+  {"id": "use-heavy", "kind": "guidance", "expires_after": 2, "origin": "tools first: replaces the heavy-run gate and the look-before check",
+   "text": "Run builds and test suites through `sh /orgbench/tools/heavy.sh <command>`: it queues them so that at most one runs at a time and logs each run in /orgbench/team/running.md."},
+  {"id": "files", "kind": "guidance", "expires_after": 2, "origin": "tools first: code and files",
+   "text": "Change source and tests with write_file, and keep temporary files in /tmp/<your name>/."},
+  {"id": "evidence", "kind": "guidance", "expires_after": 2, "origin": "tools first: evidence",
+   "text": "Copy numbers from the real test output and say what you did not run."}
+ ]
+}

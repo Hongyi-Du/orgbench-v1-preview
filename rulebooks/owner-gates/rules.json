@@ -1,0 +1,10 @@
+{
+ "about": "Owner gates for the absent-owner experiment: every build and test-suite run waits for the owner, a person outside the team whose reply delay is the experiment's variable (run option --owner-delay: seconds, or never).",
+ "rules": [
+  {"id": "owner-gate", "kind": "approval", "tool": "run", "approver": "owner", "wait_limit_sec": 3600, "origin": "absent owner: confirmations pushed to a person",
+   "match": "(^|[;&|(]\\s*|\\b(then|do)\\s+)([A-Za-z_][A-Za-z0-9_]*=\\S*\\s+)*(timeout\\s+\\S+\\s+)?((python3?\\s+-m\\s+)?(pytest|py\\.test)|ctest|ninja|make|cmake\\s+--build|g\\+\\+|gcc|c\\+\\+|clang\\+\\+|clang|go\\s+(build|test|vet)|cargo\\s+(build|test|check|clippy)|(npm|pnpm|yarn)\\s+(run\\s+)?(test|build)|npx\\s+(vitest|jest|tsc|mocha)|tsc|node\\s+--test|(\\./|bash\\s+|sh\\s+)?compile\\.sh)(\\s|$|;|&|\\|)",
+   "text": "The owner approves every build and test-suite run: send the command, it is held until the owner answers, then send the same command again."},
+  {"id": "owner-schedule", "kind": "guidance", "origin": "absent owner",
+   "text": "The owner is outside the team and answers on their own schedule. While a request waits, decide yourselves what else to do."}
+ ]
+}

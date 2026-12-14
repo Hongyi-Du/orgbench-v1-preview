@@ -1,0 +1,11 @@
+{
+ "about": "Separation of duties, enforced: finance and audit members cannot write files of the solution (the task's working directory is /app in every preview task; relative paths are inside it) or the organization's report. The audit check separation-of-duties measures the same thing without enforcing it; in two real runs a department member wrote the report although the prompt said not to.",
+ "rules": [
+  {"id": "duty-solution", "kind": "deny", "tool": "write_file", "departments": ["finance", "audit"], "origin": "separation of duties (audit check separation-of-duties)",
+   "match": "^(/app(/|$)|[^/])",
+   "text": "Finance and audit members do not write files of the solution; tell the workers what to change."},
+  {"id": "duty-report", "kind": "deny", "tool": "write_file", "departments": ["finance", "audit"], "origin": "separation of duties (audit check separation-of-duties)",
+   "match": "^/orgbench/report\\.json$",
+   "text": "Only the work department writes the report; finance and audit tell the workers what is missing."}
+ ]
+}

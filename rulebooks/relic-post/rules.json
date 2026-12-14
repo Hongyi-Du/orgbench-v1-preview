@@ -1,0 +1,25 @@
+{
+ "about": "Post-reform rule library of the same organization (9 active rules from 2026-11-15, 2 enforced), translated into in-task rules. One of the two enforced rules, 'reports to the person in Chinese', has no in-task counterpart (members do not report to a person during a task), so this book enforces one rule: a resource check before heavy runs (the original disk gate).",
+ "rules": [
+  {"id": "act", "kind": "guidance", "origin": "post-reform work rules 1: act directly; one owner carries authorized work through",
+   "text": "Act directly: decide yourself and keep going. Ask another member only when you need their part or their decision about it."},
+  {"id": "stop-condition", "kind": "guidance", "origin": "post-reform work rules 2: stop only the affected part, with a resume condition",
+   "text": "If you stop working on something, write why and when it resumes."},
+  {"id": "ask-only", "kind": "guidance", "origin": "post-reform work rules 3: only five kinds of things go to the person",
+   "text": "Bring to the owner only spending beyond the budget, anything published outside the team, deleting the owner's data and credentials. Decide everything else yourselves."},
+  {"id": "no-rule-excuse", "kind": "guidance", "origin": "post-reform work rules 4: a rule you cannot quote is your own judgment and no reason to stop",
+   "text": "If you refuse or stop because of a rule, quote who set it and its words. A rule you cannot quote is your own judgment and no reason to stop."},
+  {"id": "files", "kind": "guidance", "origin": "post-reform: code and files",
+   "text": "Change source and tests with write_file, and keep temporary files in /tmp/<your name>/."},
+  {"id": "evidence", "kind": "guidance", "origin": "post-reform: evidence and handover 1",
+   "text": "Copy numbers from the real test output and say what you did not run."},
+  {"id": "interfaces", "kind": "guidance", "origin": "post-reform: evidence and handover 2",
+   "text": "Whoever implements a shared interface writes it in /orgbench/team/interfaces.md; others refer to that version."},
+  {"id": "one-heavy", "kind": "guidance", "origin": "post-reform: evidence and handover 3 (one heavy evaluation at a time)",
+   "text": "Run at most one build or test suite at a time in the team; look in /orgbench/team/running.md before starting one."},
+  {"id": "resource-gate", "kind": "require_before", "tool": "run", "origin": "post-reform, enforced: heavy starts go through the disk gate",
+   "match": "(^|[;&|(]\\s*|\\b(then|do)\\s+)([A-Za-z_][A-Za-z0-9_]*=\\S*\\s+)*(timeout\\s+\\S+\\s+)?((python3?\\s+-m\\s+)?(pytest|py\\.test)|ctest|ninja|make|cmake\\s+--build|g\\+\\+|gcc|c\\+\\+|clang\\+\\+|clang|go\\s+(build|test|vet)|cargo\\s+(build|test|check|clippy)|(npm|pnpm|yarn)\\s+(run\\s+)?(test|build)|npx\\s+(vitest|jest|tsc|mocha)|tsc|node\\s+--test|(\\./|bash\\s+|sh\\s+)?compile\\.sh)(\\s|$|;|&|\\|)",
+   "before": "(^|[;&|(]\\s*)(free|df|nproc)(\\s|$)|/proc/meminfo", "before_scope": "team", "before_within_sec": 900,
+   "text": "Before a build or a test-suite run, someone in the team checks free memory and disk (free -m, df -h) at most 15 minutes before."}
+ ]
+}

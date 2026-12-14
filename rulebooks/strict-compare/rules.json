@@ -1,0 +1,11 @@
+{
+ "about": "An instrument for rebuilding a program from its executable. tools/compare.py runs every case with the reference and with ours and shows every difference in output, exit code and files. Written 2026-12-12 from the pilot pb-arms-00-2: the comparing member's own scripts sent the output of both programs to /dev/null and passed, while 15 of 16 plain cases from the documentation differed. It names no roles, so it goes with any organization: alone, or added to another book (--rules plan-and-compare+strict-compare).",
+ "rules": [
+  {"id": "instrument", "kind": "guidance", "origin": "pb-arms-00-2: every comparison of the team passed, 322 of 1,097 hidden tests failed",
+   "text": "Hidden tests check what the program prints, writes and returns, many of them byte for byte. The team's instrument for that is python3 /orgbench/tools/compare.py: it runs every case twice with the reference and once with our program, at the same path and in an empty folder, and shows every difference in standard output, standard error, exit code and files. Every comparison of the two programs goes through it; write no comparison script of your own. Its usage stands at the top of the file."},
+  {"id": "cases", "kind": "guidance", "origin": "the same pilot: cases ended in >/dev/null 2>&1 and a test for a file's existence",
+   "text": "Cases are text files in /orgbench/team/cases/, one file per part: a line `### name`, then shell lines in which $P is the program, for example `$P --help` or `printf 'a b\\n' | $P -`. Take them from the documentation and the help: every command, every option, ordinary input, empty input, wrong input. Do not send output to /dev/null and do not cut it down to an exit code or a search for one word: what a case hides, the hidden tests find."},
+  {"id": "closed", "kind": "guidance", "origin": "single members and teams stopped after 13 to 20 minutes because their own checks passed",
+   "text": "A difference is closed when compare.py no longer shows it, and a part is not done while it shows one. Begin with differences that many cases share. When a part shows none, run compare.py --coverage on its cases: it lists the commands and options of the help that no case uses yet."}
+ ]
+}

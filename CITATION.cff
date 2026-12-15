@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Du"
     given-names: "Hongyi"
-  - name: "Agentic Sociology Team"
+    affiliation: "Agentic Sociology Team"
 license: MIT
 repository-code: "https://github.com/Hongyi-Du/orgbench-v1-preview"
 preferred-citation:
@@ -14,7 +14,7 @@ preferred-citation:
   authors:
     - family-names: "Du"
       given-names: "Hongyi"
-    - name: "Agentic Sociology Team"
+      affiliation: "Agentic Sociology Team"
   year: 2026
   notes: "Technical Report, v1 Preview"
   url: "https://github.com/Hongyi-Du/orgbench-v1-preview"

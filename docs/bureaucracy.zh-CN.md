@@ -9,7 +9,6 @@
 | `ladder`（成熟度阶梯） | 组织带着什么规矩上场 | 规矩书：没有规矩 / 改革前的真实规矩库 / 改革后的规矩 / 工具优先 | `solve`，各组按题交替跑 |
 | `rule-learning`（学规矩的学习循环） | 组织怎么学规矩 | 学法：不学 / 学了一直留 / 学了带有效期 / 先修工具 | `joint-clear`（题与题之间只留 harness），各组按题交替（先做题、再改进），每道题轮换先后 |
 | `owner-wait`（负责人不在） | 负责人回复有延迟 | 负责人回复延迟：马上回 / 一小时后回 / 不回 | `solve`，规矩书 `owner-gates` |
-| `relic-cuts`（真实组织的规矩：改革前后） | 真实组织的规矩原件上场，不是翻译 | 规矩的时间点：不带规矩 / 改革前一秒 / 改革后 | `solve`，各组按题交替跑；见下文「真实组织的规矩原件」 |
 | `shed`（卸规矩） | 组织能不能卸掉一套代价已经测过的规矩 | 不带规矩（参照）/ 随改进方增删 / 增删且每代告诉改进方实测代价 / 每条规矩只活一代、要留就得续期 | `joint-clear`，各组按题交替、每道题轮换先后；规矩书用 `--rules`，代价说明用 `--improver-brief` |
 
 文档里的第四个实验「改革还是修补」（两种坏 harness × 有没有重构许可）还没有做成模式。
@@ -99,66 +98,9 @@ harness 里多了一个可选的 `rules.json`：
 翻译的说明：
 - 翻译是一种解读。原来的规矩管的是一个研究组织怎么协作，这里管的是做题团队怎么协作。每条规矩的 `origin` 写了它对应原来的哪一类规矩。
 - 原组织里在题内没有对应场景的规矩没有翻，包括：给人汇报用中文（改革前后都是强制规矩之一）、插件用词、Windows 路径。所以 `relic-post` 只有 1 条强制规矩，原来是 2 条。
-- 原规矩库的全文（脱敏版）在 `bureaucracy-kit/` 里，可以不翻译、原样上场，见下一节。
 - 判断「编译和跑测试」的正则认的是一条命令里打头的命令词（行首，或者 `;`、`&&`、`||`、`|`、`(` 之后，前面可以带环境变量赋值和 `timeout N`）：`pytest`、`python -m pytest`、`ctest`、`make`、`ninja`、`cmake --build`、`g++`、`gcc`、`c++`、`clang`、`clang++`、`go build/test/vet`、`cargo build/test/check/clippy`、`npm/pnpm/yarn test/build`（含 `run`）、`npx vitest/jest/tsc/mocha`、`tsc`、`node --test`。`grep pytest`、`which g++`、`cmake -S . -B build`、`go mod tidy`、`npm install` 这类不算。
 - 12 月 1 日改过一次：试点里 Haiku 成员编 Glaze 只用 `timeout 120 g++ …`、`cd /app && g++ …`，旧的正则只认 `pytest`、`ctest`、`make`、`ninja`、`cmake --build`，所以编译审批一次都没触发过。几本规矩书里的编译和测试门禁用的是同一个正则，测试 `test_every_gate_uses_the_same_pattern` 会核对这一点。
 - 12 月 12 日又改过一次：ProgramBench 每道题的编译命令 `./compile.sh`（前面带 `bash`、`sh` 也算）现在算编译。之前 `relic-pre` 团队在 mdbook 上的 171 次编译里，有 55 次走这条命令绕过了审批。别的来源没有这个文件，以前的结果不受影响。
-
-## 真实组织的规矩原件（`--relic-cut`，bureaucracy-kit）
-
-上面的 `relic-pre`、`relic-post` 是翻译版。这个开关让那个真实组织（Relic）的规矩原样上场：成员坐进它的真实席位，带着那一刻的固定上下文，命令由组织自己写的判别程序和规则来判。组织包本身见 [bureaucracy-kit/README.zh-CN.md](../bureaucracy-kit/README.zh-CN.md)。
-
-**默认关。** 打开以后，每个坐席位的成员会多两样东西：
-
-- **hook。** 成员的 Claude Code 进程通过 `--settings` 挂上组织包的 hook（`bureaucracy-kit/orgkit/hook.py`），席位写在 `ORGKIT_*` 环境变量里。
-- **一段说明。** 成员的题面里多一节「The organization you work in」：坐的是哪个席位，规矩怎么执行。
-
-hook 做三件事，和 Relic 当时一样：
-
-- **每次提示前注入席位的固定上下文**：身份、组织、那一刻在生效的规矩。按 Relic 原来的 9500 字截断，所以改革前有些席位看不到结尾那几条上级规矩，和当时一样。
-- **每次工具调用前过闸门**：成员的 `run` 算 Bash，`write_file` 算 Write，由组织自己的判别程序和规则来判。被拦的调用不会到达命令通道，理由原样退给成员。
-- **回合结束时检查回复**：比如秘书处 P2 规定「给人汇报一律用简体中文」，英文回复会被打回，成员要重写。
-
-| 选项 | 含义 |
-|---|---|
-| `--relic-cut` | 时间点：`before-evening`（28 条）、`before`（30 条，人下令改革前一秒）、`after-reform`（9 条）、`after-p12`（9 条）、`now`。不写或写 `none` 就是关 |
-| `--relic-seats` | 谁坐哪个席位，有三种写法：<br>• 组织号：做题部成员按名册顺序坐这个组织的席位，r1 坐第一个；<br>• 席位按成员顺序列出：`org_2ca112/benchlead,org_f3a376/research-head`；<br>• `成员=席位` 成对写：`r1=org_2ca112/lead,f1=org_b70cd1/chief`，这是让财务部、审计部成员也坐席位的唯一写法。<br>默认 `org_2ca112`（OrgBench 搭建组，7 个席位）。没分到席位的成员照原样跑 |
-| `--relic-mode` | `enforce`：照拦。`shadow`：只判、只记、不拦，上下文里规矩只当文本，并量出它本来会拦多少 |
-| `--relic-context` | 上下文：`enforced`、`text-only` 或 `none`。默认跟着方式走：`enforce` 用 `enforced`，`shadow` 用 `text-only` |
-
-```bash
-$PY -m orgbench_preview run --mode solve --tasks tasks/toy-stats --members 2 --relic-cut before
-$PY -m orgbench_preview run --mode relic-cuts --tasks tasks/toy-stats tasks/toy-text --members 2   # 三组：none、before、after-reform
-$PY -m orgbench_preview run --mode relic-cuts --arms before,after-reform --relic-mode shadow ...   # 只判不拦
-```
-
-直接用 Harbor 时：`--ak relic_cut=before --ak relic_seats=org_2ca112`。
-
-**和翻译版的区别：**
-
-- 规矩是原件，包括判别程序。改革前的强制规矩有 3 条：
-  - OrgBench 搭建组 P7：不许用 heredoc 写 Python 文件；
-  - 秘书处 P2：回复用中文；
-  - 科研部 P6 v3：磁盘门禁，拦直接起 Docker 和 WSL 的命令。
-- 改革后剩 2 条：秘书处 P2 和科研部 P6 v3；P12 生效后，P6 换成 P8 v4。
-- 磁盘门禁针对的是原来那台机器上的命令，在题目容器里很少碰上。照原样保留：它是原组织的规矩，碰不上本身就是一种结果。
-
-**记什么：**
-
-- 每个成员的判定和操作记录在 Harbor 任务目录的 `agent/relic/<成员>/` 里（`decisions-*.jsonl`、`activity-*.jsonl`）。
-- `attempts.jsonl` 的 `relic` 字段汇总了以下数字：
-  - 规矩判过的调用、判拒绝、真拦下；
-  - 判过的回复和打回的回复；
-  - 判别程序出错的次数；
-  - 每条规矩判过几次、拦下几次。
-- 报告里有「真实组织的规矩」一节，对比模式还有各组合计。
-
-**限制：**
-
-- 成员同时有两个身份：做题团队里叫 r1、r2，席位上下文里是原组织的成员名。题面那一节专门说明了这一点。
-- 固定上下文沿用 Relic 原话，提到的 Relic 工具（`message`、`status` 等）在这里没有。
-- 审批类规矩（require_review）在组织包里用本地文件批，preview 里还没有对应的批准工具。导出的规矩里没有这一类。
-- 离线演练（`--dry`）时，替身成员会照真 CLI 的方式调用 hook：会话开始一次，每条命令前后各一次，结束回复一次。r1 还会试一次用 heredoc 写 Python 文件，被拦就改用 `write_file`。替身的英文回复会被打回，改写成中文。
 
 ## 记什么
 

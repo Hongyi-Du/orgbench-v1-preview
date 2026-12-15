@@ -43,7 +43,7 @@
 
 ## 四、现在的结果（静态部分，2026-12-02）
 
-`python scripts/admission_static.py <题源列表.json> <输出目录>`，结果在 `S:/Codex/Outputs/orgbench-formal-v1-intake-20261201/admission-static/`。
+`python scripts/admission_static.py <题源列表.json> <输出目录>`，结果在我们的收题记录里（不随仓库发布）。
 
 | 题源 | 许可 | 题数 | 静态全过 | 没过的条件 | 网络（题目声明的） | 分数分级 |
 |---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@
 
 ### 动态第一轮（2026-12-02）
 
-断网，每道题参考解和空白提交各跑一次，共 42 道：RoadmapBench 8 个仓库（tpl、plr、opt、mko、prm、fbr、ktx、rat）各取最新的两个版本，共 16 道；Terminal-Bench 4.1 第一批 26 道（只用 CPU、内存不超过 8 GB、专家用时不超过 4 小时、每个类别最多 4 道、不含 Epoch 点名有问题的题）。结果在 `S:/Codex/Outputs/orgbench-formal-v1-intake-20261201/admission-dynamic-02/`。
+断网，每道题参考解和空白提交各跑一次，共 42 道：RoadmapBench 8 个仓库（tpl、plr、opt、mko、prm、fbr、ktx、rat）各取最新的两个版本，共 16 道；Terminal-Bench 4.1 第一批 26 道（只用 CPU、内存不超过 8 GB、专家用时不超过 4 小时、每个类别最多 4 道、不含 Epoch 点名有问题的题）。结果在我们的收题记录里（不随仓库发布）。
 
 | 题源 | 题数 | 通过 | 没过（第 5 条）：做题或评分时要联网装包 | 没过（第 5 条）：多服务断网起不来 | 没过（第 6 条）：其他 | 我们检查脚本的毛病，要重查 |
 |---|---|---|---|---|---|---|

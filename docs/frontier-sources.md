@@ -72,7 +72,7 @@ Its pull-request sequences have the right shape: 40 to 380 small requirements a 
 author's text. One requirement asks to restore the default volume to 50 %; its test wants the source to contain
 `volume: 0.5, // 50%`, comment included. The share is 91 % and 95 % in the two Jenkins segments, up to 65 % in Navidrome,
 and at most 6 % in eight of the nine ECharts segments.
-Figures: `S:/Codex/Outputs/orgbench-frontier-intake-20261211/loopsbench-text-tests.json`.
+The counts are in our intake records (not part of this repository).
 
 ## 3. LoLBench: names nobody told the solver
 

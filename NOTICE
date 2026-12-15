@@ -1,0 +1,22 @@
+OrgBench v1 Preview
+Copyright (c) 2026 The OrgBench authors (Agentic Sociology Team). The code of this repository is under the MIT License.
+
+The tasks of the v1 Preview are adapted from the following sources. This repository does not copy their content:
+tasksets/preview-v1/ names each of their files by its official address, a fixed revision and a SHA-256, and
+scripts/get_tasks.py downloads it from there. The files that OrgBench adds (part lists, task settings and the grading harness
+of the lemma trees) are under the MIT License of this repository. Credit for the tasks belongs to their authors.
+
+- ProgramBench (arXiv:2605.03546), MIT License: 48 tasks (tasksets/preview-v1/programbench).
+- LoLBench (arXiv:2609.37143), MIT License: 16 tasks (tasksets/preview-v1/lolbench).
+- RoadmapBench (arXiv:2605.15846), MIT License: 39 tasks (tasksets/preview-v1/roadmapbench).
+- goldbach-proofs, the community library of Lean 4 lemmas of goldbach.tech
+  (https://github.com/CGandGameEngineLearner/goldbach-proofs), Apache License 2.0: 8 lemma trees
+  (tasksets/preview-v1/goldbach). The community's proofs of the lemmas in a tree are removed from the library that members see.
+
+The open-source projects inside these tasks (for example CPython, Apache Kafka, Glaze, PyTorch Geometric, mdBook) keep their
+own licenses. The container images are pulled from their publishers by digest and are not part of this repository.
+
+The rule books relic-pre and relic-post translate the standing rules of Relic (arXiv:2609.32965), an organization of agents,
+before and after it cut back its rules.
+
+Harbor (https://github.com/harbor-framework/harbor) runs the tasks and is installed as a dependency under its own license.

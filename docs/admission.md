@@ -82,8 +82,8 @@ Not listed: DeepSWE is gated and states no license (condition 1).
 
 Offline, one reference run and one empty run per task, on 42 tasks: the 16 tasks of the two newest releases of eight
 RoadmapBench repositories (tpl, plr, opt, mko, prm, fbr, ktx, rat) and 26 Terminal-Bench 4.1 tasks (subset 1: CPU only,
-at most 8 GB of memory, expert time at most 4 h, at most 4 per category, none of the tasks Epoch flagged). Results in
-`S:/Codex/Outputs/orgbench-formal-v1-intake-20261201/admission-dynamic-02/`.
+at most 8 GB of memory, expert time at most 4 h, at most 4 per category, none of the tasks Epoch flagged). Results are in
+our intake records (not part of this repository).
 
 | Source | Tasks | Pass | Fail (condition 5): packages fetched while solving or grading | Fail (condition 5): several services offline | Fail (condition 6): other | Rerun after a bug in our check |
 |---|---|---|---|---|---|---|

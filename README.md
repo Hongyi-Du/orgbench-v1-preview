@@ -19,6 +19,9 @@ The Preview is not a leaderboard. No organization has been run on all 111 tasks 
 run per cell. Technical report: *OrgBench: Benchmarking Organizations of AI Agents on Long Engineering and Proof Tasks*
 (arXiv link to follow).
 
+OrgBench is part of the Agentic Sociology research series: *Agentic Sociology: Relations and Institutions for Productive
+Agent Systems* (Du and You, 2026, [doi:10.5281/zenodo.24875903](https://doi.org/10.5281/zenodo.24875903)).
+
 中文说明：[README.zh-CN.md](README.zh-CN.md).
 
 ## Requirements

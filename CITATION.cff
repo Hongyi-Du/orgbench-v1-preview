@@ -3,6 +3,8 @@ message: "If you use OrgBench, please cite the technical report."
 title: "OrgBench v1 Preview"
 type: software
 authors:
+  - family-names: "Du"
+    given-names: "Hongyi"
   - name: "Agentic Sociology Team"
 license: MIT
 repository-code: "https://github.com/Hongyi-Du/orgbench-v1-preview"
@@ -10,7 +12,9 @@ preferred-citation:
   type: report
   title: "OrgBench: Benchmarking Organizations of AI Agents on Long Engineering and Proof Tasks"
   authors:
+    - family-names: "Du"
+      given-names: "Hongyi"
     - name: "Agentic Sociology Team"
   year: 2026
-  notes: "Technical report, v1 Preview"
+  notes: "Technical Report, v1 Preview"
   url: "https://github.com/Hongyi-Du/orgbench-v1-preview"

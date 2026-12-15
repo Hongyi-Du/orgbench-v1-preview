@@ -121,10 +121,10 @@ $PY -m orgbench_preview run --mode solve --tasks tasks-preview/programbench/mdbo
 
 ```bibtex
 @misc{orgbench2026preview,
-  title  = {OrgBench: Benchmarking Organizations of AI Agents on Long Engineering and Proof Tasks},
-  author = {{Agentic Sociology Team}},
+  title  = {{OrgBench}: Benchmarking Organizations of {AI} Agents on Long Engineering and Proof Tasks},
+  author = {Du, Hongyi and {Agentic Sociology Team}},
   year   = {2026},
-  note   = {Technical report, v1 Preview},
+  note   = {Technical Report, v1 Preview},
   url    = {https://github.com/Hongyi-Du/orgbench-v1-preview}
 }
 ```

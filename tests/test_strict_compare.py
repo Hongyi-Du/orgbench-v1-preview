@@ -75,6 +75,9 @@ class BookTest(unittest.TestCase):
             repo = Path(folder) / 'harness'
             repo.mkdir()
             harness.git(repo, 'init', '-q')
+            # as harness.init does: a fresh machine (a CI runner) has no global git identity, and commit needs one
+            for key, value in (('user.name', 'improver'), ('user.email', 'improver@localhost')):
+                harness.git(repo, 'config', key, value)
             harness.install_rulebook(repo, book)
             tools = sorted(p.name for p in (repo / 'tools').rglob('*')) if (repo / 'tools').exists() else []
             return harness.read_folder(repo), tools

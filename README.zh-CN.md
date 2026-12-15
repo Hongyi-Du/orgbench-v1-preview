@@ -14,7 +14,8 @@
 - **实验工具**：各组同时跑的登记式对照，以及报告用到的统计脚本。
 
 Preview 不是排行榜。目前还没有任何组织跑完全部 111 道题，报告里多数对照每格只跑了一次。技术报告：*OrgBench: Benchmarking
-Organizations of AI Agents on Long Engineering and Proof Tasks*（arXiv 链接稍后补上）。
+Organizations of AI Agents on Long Engineering and Proof Tasks*（[PDF](https://www.hongyidu.ai/orgbench/OrgBench-v1-preview.pdf)，arXiv
+链接稍后补上）。主页：<https://www.hongyidu.ai/orgbench/zh/>。
 
 OrgBench 属于 Agentic Sociology 研究系列，系列的立场论文是 *Agentic Sociology: Relations and Institutions for Productive Agent
 Systems*（Du and You, 2026，[doi:10.5281/zenodo.24875903](https://doi.org/10.5281/zenodo.24875903)）。

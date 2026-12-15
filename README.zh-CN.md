@@ -1,7 +1,9 @@
 # OrgBench v1 Preview
 
-**OrgBench 评测的是 AI 智能体组成的组织。** 模型、题目、容器和时间全部固定，只改变组织：几个成员同时干活、谁负责什么、
-受哪些常设规矩约束、共用哪些工具，以及这些东西在题与题之间怎么变。交上来的成果由程序评分。
+**OrgBench 评测的是 AI 智能体组成的组织。** 模型、题目、容器和时间全部固定，只改变组织。组织分几个部门：**做题部**负责解题，
+**改进部**（递归自我改进，RSI）在题与题之间修改组织，可选的**财务部**和**审计部**让组织守预算、守审计规则。各部门之间还有分工、
+共用工具和**规矩书**，也就是组织的官僚体系，里面的常设规矩对每条命令都生效。交上来的成果由程序评分；预算和审计的结论再把分数
+变成合规分。
 
 本仓库是技术报告描述的 v1 Preview：
 
@@ -81,6 +83,8 @@ $PY -m orgbench_preview run --mode solve --tasks tasks-preview/programbench/mdbo
 可以改变的东西：
 
 - **成员**：`--members N`，或者在 harness 的 `pipeline.json` 里写带分工的团队；
+- **部门**：`--departments finance,audit`，配合 `--budget memory_mb=…,cpu_sec=…,disk_mb=…,gpu_sec=…,tokens=…` 和 `--audit on`；
+  `org-structure` 模式在同一预算下比较只有做题部、加财务部、加审计部、两个都加四种结构（[docs/organization.zh-CN.md](docs/organization.zh-CN.md)）；
 - **规矩书**：`--rules 名字[+名字]`，取自 `rulebooks/`：`relic-pre` 和 `relic-post`（一个真实智能体组织改革前后的规矩，
   翻译成编程团队可用的形式）、`relic-pre-guidance` 和 `relic-pre-gates`（改革前那本只留指导、只留强制的两半）、`tools-first`、
   `plan-and-compare`、`plan-and-check`、`strict-compare`、`owner-gates`、`finance-gates`、`separation-of-duties`。

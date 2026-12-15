@@ -1,8 +1,11 @@
 # OrgBench v1 Preview
 
 **OrgBench benchmarks organizations of AI agents.** It holds the model, the task, the container and the clock fixed and
-varies the organization: how many members work at the same time, who owns what, which standing rules bind them, which
-instruments they share, and how all of this changes from one task to the next. A program grades what the organization hands in.
+varies the organization. An organization is layered into departments: a **work department** that solves the task, an
+**improvement department** (recursive self-improvement) that edits the organization between tasks, and optional **finance**
+and **audit** departments that hold it to a budget and to audit rules. Across them it has roles, shared instruments and a
+**rule book**, its bureaucracy, whose standing rules are enforced on every command. A program grades what the organization
+hands in; budget and audit verdicts turn the score into a compliant score.
 
 This repository is the v1 Preview that the technical report describes:
 
@@ -85,6 +88,9 @@ The same with Claude Code members: leave out `--member-cli agy` and give a Claud
 What can vary:
 
 - **members**: `--members N`, or a team with roles in the harness (`pipeline.json`);
+- **departments**: `--departments finance,audit` with `--budget memory_mb=…,cpu_sec=…,disk_mb=…,gpu_sec=…,tokens=…` and
+  `--audit on`; the mode `org-structure` compares the work department alone, with finance, with audit and with both under one
+  budget ([docs/organization.md](docs/organization.md));
 - **rule books**: `--rules NAME[+NAME]` from `rulebooks/`: `relic-pre` and `relic-post` (a real agent organization's rules
   before and after its reform, translated for coding teams), `relic-pre-guidance` and `relic-pre-gates` (its guidance and its
   enforced rules alone), `tools-first`, `plan-and-compare`, `plan-and-check`, `strict-compare`, `owner-gates`,
